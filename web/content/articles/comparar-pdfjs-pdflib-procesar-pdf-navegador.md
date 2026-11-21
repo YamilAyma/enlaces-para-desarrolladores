@@ -4,12 +4,16 @@ copy: "Comparo PDF.js y pdf-lib según su propósito, operaciones habituales y l
 category: "PDF y JavaScript"
 date: "2026-11-21"
 published: true
+tldr:
+  - "PDF.js sirve para representar páginas de un PDF; pdf-lib se enfoca en crear y modificar documentos."
+  - "Si necesito ambas funciones, puedo utilizar las dos bibliotecas en una misma aplicación."
+  - "Que el procesamiento ocurra en el navegador depende también de la aplicación: conviene revisar las solicitudes de red."
 imageAlt: "Comparativa de bibliotecas JavaScript para archivos PDF"
 ---
 
-Un PDF puede parecer un solo problema hasta que intento hacer algo con él. Mostrar sus páginas dentro de una aplicación y añadir una página nueva al documento exigen operaciones distintas. Para lo primero revisé PDF.js; para lo segundo, pdf-lib. Comparé sus funciones documentadas para averiguar dónde encaja cada una.
+Un PDF puede parecer un solo problema hasta que intento :mark[hacer algo con él]. Mostrar sus páginas dentro de una aplicación y añadir una página nueva al documento exigen :large[operaciones distintas]. Para lo primero revisé PDF.js; para lo segundo, pdf-lib. Comparé sus funciones documentadas para averiguar dónde encaja cada una.
 
-## ¿Qué puedo hacer con PDF.js y qué puedo hacer con pdf-lib?
+## PDF.js y pdf-lib: dos trabajos distintos
 
 [PDF.js](https://mozilla.github.io/pdf.js/) es un proyecto de Mozilla orientado a interpretar y representar documentos PDF. Su caso de uso típico es construir un visor. [pdf-lib](https://pdf-lib.js.org/) permite crear y modificar documentos PDF desde JavaScript; resulta más apropiada para formularios, combinación de páginas y generación de archivos.
 
@@ -24,17 +28,17 @@ Un PDF puede parecer un solo problema hasta que intento hacer algo con él. Most
 
 La tabla compara el propósito documentado de ambos proyectos; no representa una prueba de rendimiento.
 
-## ¿Cuál elegiría para mostrar un PDF en mi web?
+## ¿Qué usar para mostrar páginas PDF en mi web?
 
 Empezaría por PDF.js. Su documentación cubre el renderizado de páginas en el navegador; para construir un visor con navegación, zoom o búsqueda todavía tendría que decidir qué componentes reutilizar. No daría por hecho que una biblioteca que dibuja páginas ya resuelve toda la experiencia del lector.
 
-## ¿Y si necesito agregar páginas o rellenar formularios?
+## Para agregar páginas o rellenar formularios
 
 Ahí miraría pdf-lib. Tiene APIs para crear documentos, trabajar con páginas y manejar formularios. Si el requisito fuera editar el texto existente de cualquier PDF como en un procesador de textos, no prometería que pueda hacerlo: esa tarea requiere otra evaluación.
 
-## ¿El archivo permanece en el dispositivo?
+## ¿Dónde se procesa realmente el archivo?
 
-Que una biblioteca pueda ejecutarse en el navegador no garantiza por sí solo que la aplicación conserve la privacidad. Si la web envía el archivo a una API, deja de ser procesamiento exclusivamente local. Para comprobarlo, inspeccionaría la pestaña Network del navegador mientras cargo y proceso un PDF de prueba que no contenga datos sensibles.
+Que una biblioteca pueda ejecutarse en el navegador no garantiza por sí solo que la aplicación conserve la :shine[privacidad]. Si la web envía el archivo a una API, deja de ser procesamiento exclusivamente local. Para comprobarlo, inspeccionaría la pestaña Network del navegador mientras cargo y proceso un PDF de prueba que no contenga datos sensibles.
 
 ## ¿Puedo construir un visor y un editor sencillo con ambas?
 
