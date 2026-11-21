@@ -440,10 +440,10 @@ export function GalleryClientSide({ initialCategories }: { initialCategories: Ca
 
       {/* Acción IA: reutiliza Mi Toolkit, sin una segunda selección paralela */}
       {isLoaded && favorites.length > 0 && (
-        <div className="sticky bottom-4 z-40 mx-auto flex w-fit max-w-full items-center gap-3 rounded-full border border-zinc-700 bg-zinc-950/95 px-3 py-2 shadow-xl backdrop-blur-md">
+        <div className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 z-40 flex w-max max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-3 rounded-full border border-zinc-700 bg-zinc-950/95 px-3 py-2 shadow-[0_12px_40px_rgba(0,0,0,0.65)] backdrop-blur-md">
           <span className="hidden sm:inline text-xs text-zinc-400">{favorites.length} en Mi Toolkit</span>
           <button type="button" onClick={() => setAiExplorerOpen(true)} className="inline-flex items-center gap-2 rounded-full bg-[var(--primary)] px-4 py-2 text-xs font-bold text-black transition-all hover:brightness-110">
-            <Sparkles className="h-3.5 w-3.5" /> Explorar con IA
+            <Sparkles className="h-3.5 w-3.5" /> Consultar con IA
           </button>
         </div>
       )}
