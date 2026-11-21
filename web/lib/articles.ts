@@ -102,7 +102,7 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
     const renderer = new Renderer();
     renderer.heading = function ({ text, depth, tokens }) {
       const label = text.replace(/<[^>]+>/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "");
-      const base = label.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "seccion";
+      const base = label.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "seccion";
       const count = seen.get(base) || 0;
       seen.set(base, count + 1);
       const id = count ? `${base}-${count + 1}` : base;
