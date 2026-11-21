@@ -287,6 +287,7 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
             border: none;
             color: #e4e4e7;
           }
+          .prose-custom .editorial-table-scroll { overflow-x: auto; margin: 1.5rem 0; border-radius: .5rem; }
           .prose-custom table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: .875rem; }
           .prose-custom th, .prose-custom td { border: 1px solid #3f3f46; padding: .75rem; text-align: left; vertical-align: top; }
           .prose-custom th { background: #18181b; color: #fff; }
