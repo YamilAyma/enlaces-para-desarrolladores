@@ -7,11 +7,11 @@ published: true
 imageAlt: "Comparativa de clientes HTTP para probar APIs"
 ---
 
-Cuando comparo clientes HTTP, intento separar dos necesidades que suelen mezclarse: enviar solicitudes mientras desarrollo y mantener colecciones que pueda compartir con un equipo. La interfaz importa, pero también dónde quedan guardadas las solicitudes y cómo se revisan los cambios.
+Una colección de peticiones puede terminar siendo parte del proyecto: alguien modifica una ruta, otra persona actualiza una variable y de pronto hay dos versiones de la misma API. Para comparar Bruno, Hoppscotch e Insomnia, me fijé especialmente en cómo encajan las colecciones en el trabajo diario y qué tendría que comprobar antes de adoptarlos.
 
-Para esta selección revisé tres proyectos: [Bruno](https://www.usebruno.com/), [Hoppscotch](https://hoppscotch.io/) e [Insomnia](https://insomnia.rest/). Sus planes, funciones de colaboración y licencias pueden cambiar, así que conviene comprobar las condiciones vigentes antes de adoptar uno en un equipo.
+Revisé la documentación pública de [Bruno](https://www.usebruno.com/), [Hoppscotch](https://hoppscotch.io/) e [Insomnia](https://insomnia.rest/). No ejecuté un benchmark. El objetivo aquí es acotar una prueba que revele diferencias útiles para un equipo.
 
-## Comparación rápida
+## ¿Qué cambia entre Bruno, Hoppscotch e Insomnia?
 
 | Herramienta | Enfoque que conviene investigar | Pregunta clave antes de adoptarla |
 | --- | --- | --- |
@@ -21,41 +21,41 @@ Para esta selección revisé tres proyectos: [Bruno](https://www.usebruno.com/),
 
 Esta tabla es una guía de evaluación, no un benchmark. No he medido rendimiento ni verificado en este artículo cada función de los planes actuales.
 
-## Si las colecciones viven junto al código
+## ¿Cuál encaja si guardo las colecciones en Git?
 
-Me interesaría evaluar Bruno. Guardar definiciones de solicitudes como archivos permite revisar cambios con herramientas conocidas, aunque todavía tendría que comprobar cómo se gestionan secretos, entornos y convenciones del equipo.
+Probaría Bruno primero. Su enfoque de colecciones guardadas como archivos abre la posibilidad de revisar cambios junto al código. Antes de adoptarlo comprobaría qué se versiona realmente y cómo evitar que secretos o tokens acaben en el repositorio.
 
-## Si quiero empezar desde el navegador
+## ¿Qué opción revisaría si trabajo desde el navegador?
 
-Revisaría Hoppscotch. Antes de elegirlo para un proyecto real, comprobaría cómo se manejan autenticación, solicitudes a servicios con CORS y opciones de colaboración.
+Hoppscotch sería mi siguiente candidato. Haría una prueba con una API que requiera autenticación y otra con restricciones CORS: ahí suelen aparecer las diferencias entre una demo rápida y un flujo de trabajo que se mantiene.
 
-## Si prefiero una aplicación de escritorio
+## ¿Qué revisaría si prefiero una aplicación de escritorio?
 
-Insomnia entra en la lista. Para decidir, compararía exportación de colecciones, manejo de variables y compatibilidad con los flujos que ya utilizo.
+Evaluaría Insomnia con las mismas solicitudes. Me interesaría ver cómo exporta el proyecto, dónde conserva variables y qué necesita otra persona para continuar el trabajo en su equipo.
 
-## Una prueba justa entre las tres
+## ¿Cómo compararía los tres clientes sin inventar un ganador?
 
-Usaría la misma API de prueba, las mismas solicitudes GET y POST, una variable de entorno y una colección compartible. Registraría cuánto trabajo exige configurar el proyecto, cómo se guardan los datos y qué sucede cuando otro desarrollador lo abre. Sin esa prueba, evitaría declarar un ganador.
+Prepararía una colección con GET y POST, una variable de entorno y una autenticación ficticia. La abriría en los tres clientes, exportaría los resultados y pediría a otra persona que los reproduzca. Así podría contrastar los flujos con evidencia en lugar de elegir por capturas de pantalla.
 
-## Pruébalo con tu IA
+## ¿Cómo puedo preparar la prueba con ayuda de una IA?
 
 ```prompt
 Quiero evaluar Bruno, Hoppscotch e Insomnia para un equipo pequeño que desarrolla una API REST con Node.js. Diseña una prueba comparativa reproducible de 30 minutos usando una API pública de demostración. Incluye solicitudes GET y POST, variables de entorno, organización de colecciones, exportación y manejo seguro de credenciales ficticias. Entrega una tabla de criterios con puntuación explicada, enlaces a documentación oficial y advertencias sobre funciones que dependan del plan o de la versión. No inventes resultados de pruebas: prepara el protocolo para ejecutarlas.
 ```
 
-## Preguntas frecuentes
+## Preguntas frecuentes sobre clientes HTTP
 
 ### ¿Necesito una cuenta para probar una API?
 
-Depende del cliente y de las funciones que quiera utilizar. Hay que distinguir el envío de solicitudes de la sincronización o colaboración.
+No necesariamente para enviar solicitudes básicas. Las opciones de sincronización, equipos y colaboración pueden imponer requisitos distintos; revisaría cada plan vigente antes de dar una respuesta universal.
 
 ### ¿Cuál es mejor para trabajar con Git?
 
-Bruno merece una evaluación inicial por su enfoque de colecciones basadas en archivos. La elección final depende del flujo del equipo.
+Empezaría evaluando Bruno porque guarda colecciones como archivos. Después comprobaría cómo se gestionan las variables y los secretos, que no deberían terminar dentro del historial de Git.
 
 ### ¿Puedo migrar colecciones de Postman?
 
-Antes de migrar, revisaría las opciones de importación de la versión actual de cada cliente y probaría una colección pequeña con autenticación y variables.
+Probaría con una colección pequeña que incluya variables y autenticación. Una importación que funciona con un GET simple todavía puede perder detalles importantes.
 
 ## Referencias
 
