@@ -3,7 +3,7 @@ title: "PDF.js o pdf-lib: cuál usar para trabajar con PDF en el navegador"
 copy: "Comparo PDF.js y pdf-lib según su propósito, operaciones habituales y límites, con ejemplos y un prompt listo para probar."
 category: "PDF y JavaScript"
 date: "2026-11-21"
-published: false
+published: true
 imageAlt: "Comparativa de bibliotecas JavaScript para archivos PDF"
 ---
 
