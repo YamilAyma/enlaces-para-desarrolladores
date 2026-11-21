@@ -1,7 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import matter from "gray-matter";
-import { marked } from "marked";
+import { Marked, Renderer } from "marked";
 import DOMPurify from "isomorphic-dompurify";
 
 export interface Article {
@@ -15,6 +15,9 @@ export interface Article {
   published: boolean;
   content: string;
   rawContent: string;
+  updated?: string;
+  toc: { id: string; text: string; level: number }[];
+  faq: { question: string; answer: string }[];
 }
 
 const articlesDirectory = path.join(process.cwd(), "content", "articles");
@@ -51,6 +54,9 @@ export async function getAllArticles(): Promise<Article[]> {
         published: typeof data.published === "boolean" ? data.published : false,
         content: "",
         rawContent: content,
+        updated: data.updated ? String(data.updated) : undefined,
+        toc: [],
+        faq: [],
       };
     });
 
@@ -91,8 +97,34 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       }
     }
 
-    const rawHtml = await marked.parse(content);
+    const toc: { id: string; text: string; level: number }[] = [];
+    const seen = new Map<string, number>();
+    const renderer = new Renderer();
+    renderer.heading = function ({ text, depth, tokens }) {
+      const label = text.replace(/<[^>]+>/g, "").replace(/\\[([^\\]]+)\\]\\([^)]*\\)/g, "$1").replace(/[*_`]/g, "");
+      const base = label.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "seccion";
+      const count = seen.get(base) || 0;
+      seen.set(base, count + 1);
+      const id = count ? `${base}-${count + 1}` : base;
+      if (depth === 2 || depth === 3) toc.push({ id, text: label, level: depth });
+      return `<h${depth} id="${id}">${this.parser.parseInline(tokens)}</h${depth}>`;
+    };
+    renderer.code = function ({ text, lang }) {
+      const escaped = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      if (lang === "prompt") return `<div class="editorial-prompt"><div class="editorial-prompt-header"><span>Pruébalo con tu IA</span><button type="button" data-copy-prompt aria-label="Copiar prompt">Copiar prompt</button></div><pre><code>${escaped}</code></pre></div>`;
+      return `<pre><code class="language-${(lang || "text").replace(/[^a-z0-9-]/gi, "")}">${escaped}</code></pre>`;
+    };
+    const parser = new Marked({ renderer });
+    const rawHtml = await parser.parse(content);
     const processedContent = DOMPurify.sanitize(rawHtml);
+    const faq: { question: string; answer: string }[] = [];
+    const faqStart = toc.findIndex((item) => item.level === 2 && /preguntas frecuentes/i.test(item.text));
+    if (faqStart >= 0) {
+      for (const heading of toc.slice(faqStart + 1)) {
+        if (heading.level === 2) break;
+        if (heading.level === 3) faq.push({ question: heading.text, answer: "" });
+      }
+    }
 
     return {
       slug,
@@ -109,6 +141,9 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       published: typeof data.published === "boolean" ? data.published : false,
       content: processedContent,
       rawContent: content,
+      updated: data.updated ? String(data.updated) : undefined,
+      toc,
+      faq,
     };
   } catch (error) {
     if ((error as { code?: string }).code !== "ENOENT") {
