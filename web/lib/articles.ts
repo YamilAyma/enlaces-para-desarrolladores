@@ -133,9 +133,13 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
         level: "inline" as const,
         start: (src: string) => src.indexOf(`:${kind}[`),
         tokenizer(src: string) {
-          const match = new RegExp(`^:${kind}\\\\[([^\\\\]\\\\n]{1,100})\\\\]`).exec(src);
-          if (!match) return;
-          return { type: `editorial-${kind}`, raw: match[0], text: match[1] };
+          const prefix = `:${kind}[`;
+          if (!src.startsWith(prefix)) return;
+          const end = src.indexOf("]", prefix.length);
+          if (end < 0) return;
+          const label = src.slice(prefix.length, end);
+          if (!label || label.length > 100 || label.includes("[") || label.includes("\n")) return;
+          return { type: `editorial-${kind}`, raw: src.slice(0, end + 1), text: label };
         },
         renderer(token: { text: string }) {
           return `<span class="editorial-${kind}">${escapeHtml(token.text)}</span>`;
