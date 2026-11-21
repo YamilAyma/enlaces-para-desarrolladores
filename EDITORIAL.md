@@ -53,6 +53,17 @@ Ejemplo listo para copiar:
 Compara tres formas de procesar archivos PDF en el navegador sin subir el documento a un servidor: PDF.js, pdf-lib y una herramienta web con procesamiento local. Explica qué permite hacer cada opción, sus límites y cómo verificar si realmente procesa archivos en el dispositivo. Presenta una tabla con privacidad, funciones, licencia y facilidad de integración. Distingue hechos documentados de suposiciones, incluye enlaces oficiales verificables y recomienda una opción para leer PDFs y otra para editarlos. Si no puedes comprobar un dato, indícalo.
 ```
 
+## Encabezados que respondan a preguntas
+- Preferir preguntas concretas en H2/H3 cuando permitan anticipar una duda real: «¿Qué cambia entre Bruno e Insomnia?» o «¿Qué ocurre con un PDF que se procesa localmente?».
+- No forzar todos los títulos a preguntas; una sección de referencias o una tabla descriptiva puede tener un título informativo.
+- Cada sección debe responder lo que su encabezado promete, evitando párrafos intercambiables entre herramientas.
+
+## Revisión automatizada
+- Ejecutar `cd web && npm run lint:editorial` sobre los artículos piloto; admite rutas Markdown como argumentos.
+- El validador marca fórmulas genéricas y alerta si faltan encabezados interrogativos; falla cuando detecta campos por rellenar en prompts.
+- No pretende identificar quién escribió un texto ni emite porcentajes de IA: requiere una revisión humana posterior.
+- Se puede ampliar el control con un motor como [textlint](https://github.com/textlint/textlint) y reglas propias para español.
+
 ## Revisión de estilo antes de publicar
 1. Entrar directamente en el problema, una observación verificable o una decisión; quitar aperturas tipo «En el mundo actual» y preámbulos vacíos.
 2. Sustituir afirmaciones amplias («revolucionario», «imprescindible», «potente», «lleva al siguiente nivel») por una función, condición o limitación concreta.
