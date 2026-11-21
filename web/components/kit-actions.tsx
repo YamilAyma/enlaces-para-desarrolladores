@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, CheckCircle2, Clipboard, Copy, Share2, Sparkles, Star, X } from "lucide-react";
+import { Check, Copy, Share2, Sparkles, Star } from "lucide-react";
 import { AiExplorer } from "@/components/ai-explorer";
 import type { ResolvedKit } from "@/lib/kits";
 
