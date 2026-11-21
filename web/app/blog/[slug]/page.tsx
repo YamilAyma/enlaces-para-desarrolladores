@@ -214,7 +214,7 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
 
         {/* Stylesheet inline para formatear el Markdown de forma premium y limpia */}
         <style dangerouslySetInnerHTML={{ __html: `
-          .prose-custom h2, .prose-custom h3 { scroll-margin-top: 7rem; }
+          .prose-custom h2, .prose-custom h3 { scroll-margin-top: 7rem; font-family: var(--font-space-grotesk), sans-serif; }
           .prose-custom h2 {
             font-size: 1.5rem;
             font-weight: 800;
