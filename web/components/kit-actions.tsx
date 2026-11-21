@@ -61,13 +61,13 @@ export function KitActions({ kit }: { kit: ResolvedKit }) {
 
   return (
     <>
-      <div className="flex flex-wrap gap-2">
-        <button type="button" onClick={saveToToolkit} disabled={saved} className="inline-flex items-center gap-2 rounded-full bg-[#CAFC00] px-5 py-3 text-sm font-bold text-black transition-colors hover:bg-lime-200 disabled:cursor-default disabled:bg-zinc-800 disabled:text-zinc-400">
+      <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-stretch">
+        <button type="button" onClick={saveToToolkit} disabled={saved} className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-[#CAFC00] px-4 py-3 text-sm font-bold leading-5 text-black transition-colors hover:bg-lime-200 disabled:cursor-default disabled:bg-zinc-800 disabled:text-zinc-400 sm:w-auto sm:rounded-full sm:px-5">
           {saved ? <Check className="h-4 w-4" /> : <Star className="h-4 w-4"/>}{saved ? "En Mi Toolkit" : "Guardar herramientas"}
         </button>
-        <button type="button" onClick={()=>setAiOpen(true)} className="inline-flex items-center gap-2 rounded-full border border-zinc-600 bg-zinc-900 px-5 py-3 text-sm font-semibold text-white hover:border-[#CAFC00]"><Sparkles className="h-4 w-4 text-[#CAFC00]"/> Explorar con IA</button>
-        <button type="button" onClick={share} className="inline-flex items-center gap-2 rounded-full border border-zinc-700 px-4 py-3 text-sm text-zinc-300 hover:text-white"><Share2 className="h-4 w-4"/> Compartir</button>
-        <button type="button" onClick={copyLink} title="Copiar enlace" aria-label="Copiar enlace del kit" className="inline-flex items-center justify-center rounded-full border border-zinc-700 px-4 py-3 text-zinc-300 hover:text-white"><Copy className="h-4 w-4"/></button>
+        <button type="button" onClick={()=>setAiOpen(true)} className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[#CAFC00]/55 bg-[#CAFC00]/10 px-4 py-3 text-sm font-semibold leading-5 text-white transition-colors hover:bg-[#CAFC00]/20 sm:w-auto sm:rounded-full sm:px-5"><Sparkles className="h-4 w-4 text-[#CAFC00]"/> Explorar con IA</button>
+        <button type="button" onClick={share} className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-zinc-700 px-4 py-3 text-sm font-medium leading-5 text-zinc-300 hover:border-zinc-500 hover:text-white sm:w-auto sm:rounded-full"><Share2 className="h-4 w-4"/> Compartir</button>
+        <button type="button" onClick={copyLink} title="Copiar enlace" aria-label="Copiar enlace del kit" className="inline-flex min-h-12 w-full items-center justify-center rounded-xl border border-zinc-700 px-4 py-3 text-zinc-300 hover:border-zinc-500 hover:text-white sm:w-12 sm:rounded-full sm:px-0"><Copy className="h-4 w-4"/></button>
       </div>
       {message && <p role="status" className="mt-3 text-xs text-[#CAFC00]">{message}</p>}
       <div className="mt-14 border-t border-zinc-800 pt-8">
@@ -94,7 +94,7 @@ export function KitActions({ kit }: { kit: ResolvedKit }) {
                   <div className="w-full shrink-0 rounded-xl border border-zinc-800 bg-zinc-950 p-4 md:w-56">
                     <div className="text-sm font-semibold text-white">{step.resource.title}</div>
                     <p className="mt-2 line-clamp-3 text-xs leading-5 text-zinc-500">{step.resource.description || "Recurso del catálogo"}</p>
-                    <a href={step.resource.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-xs font-semibold text-[#CAFC00] hover:underline">Abrir herramienta ↗</a>
+                    <a href={step.resource.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-[#CAFC00] px-3 py-2 text-sm font-bold text-black transition-colors hover:bg-lime-200">Abrir herramienta ↗</a>
                     <label className="mt-4 flex cursor-pointer items-center gap-2 border-t border-zinc-800 pt-4 text-xs text-zinc-400">
                       <input type="checkbox" checked={done} onChange={()=>toggle(index)} className="accent-[#CAFC00]" /> Ya la exploré
                     </label>
