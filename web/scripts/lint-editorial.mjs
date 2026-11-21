@@ -32,7 +32,6 @@ for (const filename of files) {
   const lines = markdown.split(/\r?\n/);
   let fence = null;
   let promptCount = 0;
-  let questionHeadings = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     const marker = line.match(/^\s*```(\w*)/);
@@ -58,7 +57,6 @@ for (const filename of files) {
     }
   }
   if (promptCount === 0) { console.warn(`AVISO ${filename}: sin bloques de prompt`); warnings++; }
-  if (questionHeadings < 2) { console.warn(`AVISO ${filename}: usar preguntas en los encabezados cuando expliquen decisiones reales`); warnings++; }
 }
 console.log(`Revisión editorial: ${files.length} archivo(s), ${errors} errores, ${warnings} avisos.`);
 process.exitCode = errors ? 1 : 0;
