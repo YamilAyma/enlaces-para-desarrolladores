@@ -45,7 +45,7 @@ export default async function KitsPage() {
                 <p className="mt-5 max-w-sm text-sm leading-7 text-zinc-400">{kit.description}</p>
               </div>
               <div className="relative mt-9 flex items-end justify-between border-t border-white/10 pt-5">
-                <div><span className="block text-xs text-zinc-500">{kit.duration} · Recorrido guiado</span><span className="mt-2 block text-sm text-zinc-300">{kit.steps.map(s=>s.title.split(" ")[0]).slice(0,3).join(" / ")}</span></div>
+                <div><span className="block text-xs text-zinc-500">{kit.duration} · Recorrido guiado</span><span className="mt-2 block text-sm text-zinc-300">{kit.steps.slice(0,3).map(s=>s.resource.title).join(" / ")}</span></div>
                 <span className="flex h-11 w-11 items-center justify-center rounded-full border border-zinc-600 bg-zinc-900 text-white transition-colors group-hover:border-[#CAFC00] group-hover:bg-[#CAFC00] group-hover:text-black"><ArrowUpRight className="h-5 w-5"/></span>
               </div>
             </Link>
