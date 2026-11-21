@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Kits de herramientas para desarrollar proyectos",
-  description: "Rutas cortas de herramientas verificadas del catálogo: interfaces, APIs y proyectos open source. Descubre por dónde empezar y qué usar después.",
+  description: "Kits para construir interfaces, probar APIs, generar PDFs, automatizar tests, documentar arquitecturas y mantener proyectos.",
   alternates: { canonical: `${SITE_CONFIG.url}/kits` },
   openGraph: { title: "Kits | Enlaces para Desarrolladores", description: "Menos pestañas abiertas. Un camino concreto para construir.", url: `${SITE_CONFIG.url}/kits` },
 };
@@ -31,22 +31,26 @@ export default async function KitsPage() {
           </div>
           <div className="border-t border-zinc-700 pt-5 lg:border-l lg:border-t-0 lg:pl-6">
             <div className="font-heading text-5xl font-semibold tracking-tight text-white">{String(kits.length).padStart(2,"0")}</div>
-            <p className="mt-2 text-sm text-zinc-400">Rutas iniciales, escritas a mano. Cada una propone un orden y explica por qué.</p>
+            <p className="mt-2 text-sm text-zinc-400">Kits curados a mano. Mira el resultado, elige una ruta y empieza.</p>
           </div>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2">
           {kits.map((kit, index) => (
-            <Link key={kit.slug} href={`/kits/${kit.slug}`} className={`group relative flex min-h-[385px] flex-col justify-between overflow-hidden rounded-[1.65rem] border border-zinc-800 bg-[#101112] p-7 transition-colors ${borders[kit.accent]} sm:p-8`}>
-              <div className="absolute -right-8 -top-8 h-48 w-48 rounded-full border border-white/[.05] transition-transform duration-500 group-hover:scale-125" aria-hidden="true"><div className="absolute inset-5 rounded-full border border-white/[.05]"/><div className="absolute inset-11 rounded-full border border-white/[.05]"/></div>
+            <Link key={kit.slug} href={`/kits/${kit.slug}`} className={`group relative flex min-h-[342px] flex-col justify-between overflow-hidden rounded-[1.6rem] border border-zinc-800 bg-[#101112] p-6 transition-colors ${borders[kit.accent]} sm:p-8`}>
+              <div className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full border border-white/[.045] transition-transform duration-500 group-hover:scale-110" aria-hidden="true"><div className="absolute inset-6 rounded-full border border-white/[.045]"/><div className="absolute inset-12 rounded-full border border-white/[.045]"/></div>
               <div className="relative">
-                <div className="mb-9 flex items-center justify-between"><span className={`font-mono text-[11px] tracking-[.16em] ${accents[kit.accent]}`}>{kit.eyebrow}</span><span className="font-mono text-xs text-zinc-600">/{String(index+1).padStart(2,"0")}</span></div>
-                <h2 className="max-w-xs font-heading text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">{kit.title}</h2>
-                <p className="mt-5 max-w-sm text-sm leading-7 text-zinc-400">{kit.description}</p>
+                <div className="mb-7 flex items-center justify-between gap-3"><span className={`font-mono text-[11px] tracking-[.12em] ${accents[kit.accent]}`}>{kit.eyebrow}</span><span className="font-mono text-xs text-zinc-600">{String(index+1).padStart(2,"0")} / {String(kits.length).padStart(2,"0")}</span></div>
+                <h2 className="max-w-md font-heading text-3xl font-semibold leading-tight tracking-tight text-white sm:text-[2.15rem]">{kit.title}</h2>
+                <p className="mt-4 max-w-lg text-sm leading-6 text-zinc-400">{kit.description}</p>
+                <div className="mt-6 rounded-xl border border-[#CAFC00]/20 bg-[#CAFC00]/[.055] px-4 py-3">
+                  <span className="font-mono text-[10px] uppercase tracking-[.13em] text-[#CAFC00]">LO QUE CONSIGUES</span>
+                  <p className="mt-1 font-heading text-base font-semibold leading-6 text-white">{kit.result}</p>
+                </div>
               </div>
-              <div className="relative mt-9 flex items-end justify-between border-t border-white/10 pt-5">
-                <div><span className="block text-xs text-zinc-500">{kit.duration} · Recorrido guiado</span><span className="mt-2 block text-sm text-zinc-300">{kit.steps.slice(0,3).map(s=>s.resource.title).join(" / ")}</span></div>
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-zinc-600 bg-zinc-900 text-white transition-colors group-hover:border-[#CAFC00] group-hover:bg-[#CAFC00] group-hover:text-black"><ArrowUpRight className="h-5 w-5"/></span>
+              <div className="relative mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5">
+                <div className="min-w-0 flex-1"><span className="block text-xs text-zinc-500">{kit.duration} · Herramientas incluidas</span><span className="mt-1.5 block text-xs leading-5 text-zinc-300">{kit.steps.map(s=>s.resource.title).join(" · ")}</span></div>
+                <span className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#CAFC00] px-5 text-sm font-bold text-black transition-colors group-hover:bg-lime-200">Explorar kit <ArrowUpRight className="h-4 w-4"/></span>
               </div>
             </Link>
           ))}
@@ -54,7 +58,7 @@ export default async function KitsPage() {
 
         <section className="mt-20 flex flex-col gap-7 border-y border-zinc-800 py-10 md:flex-row md:items-center md:justify-between">
           <div className="flex items-start gap-4"><Compass className="mt-1 h-6 w-6 shrink-0 text-[#CAFC00]" /><div><h2 className="font-heading text-xl font-semibold">¿No encuentras tu recorrido?</h2><p className="mt-2 max-w-lg text-sm leading-6 text-zinc-400">Puedes seguir explorando el catálogo completo. Los kits no sustituyen la búsqueda: organizan una selección para tareas específicas.</p></div></div>
-          <Link href="/" className="inline-flex shrink-0 items-center gap-2 rounded-full border border-zinc-700 px-5 py-3 text-sm font-semibold text-white hover:border-[#CAFC00] hover:text-[#CAFC00]">Ver todas las herramientas <ArrowRight className="h-4 w-4"/></Link>
+          <Link href="/" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-[#CAFC00] px-5 py-3 text-sm font-semibold text-[#CAFC00] hover:bg-[#CAFC00] hover:text-black">Ver todas las herramientas <ArrowRight className="h-4 w-4"/></Link>
         </section>
       </div>
       <SiteFooter />
