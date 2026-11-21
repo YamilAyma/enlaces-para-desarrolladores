@@ -4,14 +4,18 @@ copy: "Una comparación práctica de clientes HTTP para probar APIs, centrada en
 category: "APIs"
 date: "2026-11-21"
 published: true
+tldr:
+  - "Bruno es un candidato natural si quiero revisar colecciones de peticiones junto al código."
+  - "Hoppscotch merece atención si el equipo busca una experiencia web; Insomnia si prioriza un cliente de escritorio."
+  - "Sin ejecutar el mismo protocolo de prueba en los tres, no elegiría un ganador."
 imageAlt: "Comparativa de clientes HTTP para probar APIs"
 ---
 
-Una colección de peticiones puede terminar siendo parte del proyecto: alguien modifica una ruta, otra persona actualiza una variable y de pronto hay dos versiones de la misma API. Para comparar Bruno, Hoppscotch e Insomnia, me fijé especialmente en cómo encajan las colecciones en el trabajo diario y qué tendría que comprobar antes de adoptarlos.
+Una colección de peticiones puede terminar siendo :mark[parte del proyecto]: alguien modifica una ruta, otra persona actualiza una variable y de pronto hay dos versiones de la misma API. Para comparar Bruno, Hoppscotch e Insomnia, me fijé especialmente en :large[cómo encajan las colecciones] en el trabajo diario y qué tendría que comprobar antes de adoptarlos.
 
 Revisé la documentación pública de [Bruno](https://www.usebruno.com/), [Hoppscotch](https://hoppscotch.io/) e [Insomnia](https://insomnia.rest/). No ejecuté un benchmark. El objetivo aquí es acotar una prueba que revele diferencias útiles para un equipo.
 
-## ¿Qué cambia entre Bruno, Hoppscotch e Insomnia?
+## Tres clientes HTTP, tres enfoques de trabajo
 
 | Herramienta | Enfoque que conviene investigar | Pregunta clave antes de adoptarla |
 | --- | --- | --- |
@@ -21,19 +25,19 @@ Revisé la documentación pública de [Bruno](https://www.usebruno.com/), [Hopps
 
 Esta tabla es una guía de evaluación, no un benchmark. No he medido rendimiento ni verificado en este artículo cada función de los planes actuales.
 
-## ¿Cuál encaja si guardo las colecciones en Git?
+## Colecciones cerca del código: Bruno
 
 Probaría Bruno primero. Su enfoque de colecciones guardadas como archivos abre la posibilidad de revisar cambios junto al código. Antes de adoptarlo comprobaría qué se versiona realmente y cómo evitar que secretos o tokens acaben en el repositorio.
 
-## ¿Qué opción revisaría si trabajo desde el navegador?
+## ¿Y si quiero trabajar desde el navegador?
 
 Hoppscotch sería mi siguiente candidato. Haría una prueba con una API que requiera autenticación y otra con restricciones CORS: ahí suelen aparecer las diferencias entre una demo rápida y un flujo de trabajo que se mantiene.
 
-## ¿Qué revisaría si prefiero una aplicación de escritorio?
+## Insomnia como cliente de escritorio
 
 Evaluaría Insomnia con las mismas solicitudes. Me interesaría ver cómo exporta el proyecto, dónde conserva variables y qué necesita otra persona para continuar el trabajo en su equipo.
 
-## ¿Cómo compararía los tres clientes sin inventar un ganador?
+## Una prueba reproducible para comparar los tres
 
 Prepararía una colección con GET y POST, una variable de entorno y una autenticación ficticia. La abriría en los tres clientes, exportaría los resultados y pediría a otra persona que los reproduzca. Así podría contrastar los flujos con evidencia en lugar de elegir por capturas de pantalla.
 
