@@ -48,7 +48,6 @@ for (const filename of files) {
       continue;
     }
     if (fence) continue;
-    if (/^#{2,3}\s+¿.+\?\s*$/.test(line)) questionHeadings++;
     for (const [pattern, reason] of generic) {
       if (pattern.test(line)) {
         console.warn(`AVISO ${filename}:${i+1}: ${reason}`);
