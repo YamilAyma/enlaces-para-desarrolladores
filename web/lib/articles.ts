@@ -141,8 +141,8 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
           if (!label || label.length > 100 || label.includes("[") || label.includes("\n")) return;
           return { type: `editorial-${kind}`, raw: src.slice(0, end + 1), text: label };
         },
-        renderer(token: { text: string }) {
-          return `<span class="editorial-${kind}">${escapeHtml(token.text)}</span>`;
+        renderer(token) {
+          return `<span class="editorial-${kind}">${escapeHtml(String(token.text ?? ""))}</span>`;
         },
       })),
     });
