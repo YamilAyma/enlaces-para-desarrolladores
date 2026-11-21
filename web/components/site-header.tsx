@@ -88,7 +88,7 @@ function SiteHeaderContent() {
       <div />
 
       <div className="flex items-center gap-3">
-        <Link href="/kits" className="inline-flex md:hidden items-center gap-1.5 rounded-full border border-[#CAFC00]/25 px-3 py-2 text-xs font-semibold text-[#CAFC00]"><Layers3 className="h-4 w-4" /><span className="hidden sm:inline">Kits</span></Link>
+        <Link href="/kits" className="hidden sm:inline-flex md:hidden items-center gap-1.5 rounded-full border border-[#CAFC00]/25 px-3 py-2 text-xs font-semibold text-[#CAFC00]"><Layers3 className="h-4 w-4" /><span className="hidden sm:inline">Kits</span></Link>
         <div className="relative hidden sm:block group">
             <div className="absolute left-3 top-1/2 -translate-y-1/2 text-zinc-500 group-focus-within:text-[var(--primary)] transition-colors">
                 {isPending ? <Loader2 className="h-4 w-4 animate-spin text-[var(--primary)]" /> : <Search className="h-4 w-4" />}
