@@ -41,22 +41,35 @@ Publicar contenido técnico de alta calidad que ayude a desarrolladores a entend
 ## Bloques de prompts
 Cada prompt debe:
 - Tener un objetivo claro y una etiqueta «Copiar prompt» en la interfaz si existe soporte.
-- Ser autocontenido y editable; incluir marcadores como [MI STACK], [OBJETIVO] o [RESTRICCIONES].
+- Ser autocontenido, listo para copiar y probar tal cual, sin variables, corchetes, huecos ni datos que el lector deba completar antes de usarlo.
+- Proponer una tarea concreta con contexto y herramientas ya mencionadas en el artículo. Si necesita datos personales o del proyecto, pedirlos conversacionalmente después de la primera respuesta, sin bloquear la primera ejecución.
 - Pedir a la IA que contraste documentación, indique incertidumbres y no invente compatibilidad ni licencias.
 - Evitar solicitar secretos, credenciales o información sensible.
 - Incluir una nota breve de que las respuestas de la IA requieren verificación.
 
-Ejemplo:
+Ejemplo listo para copiar:
 
 ```text
-Actúa como un desarrollador que me ayuda a elegir herramientas para [OBJETIVO].
-Mi stack: [MI STACK].
-Mis restricciones: [PRESUPUESTO, LICENCIA, PRIVACIDAD, HOSTING].
-Compara estas opciones: [HERRAMIENTAS Y ENLACES].
-Entrega una tabla con ventajas, limitaciones, compatibilidad y casos de uso.
-Distingue lo verificado de lo que necesita comprobación y enlaza documentación oficial.
-Termina con una recomendación condicionada a mis restricciones.
+Compara tres formas de procesar archivos PDF en el navegador sin subir el documento a un servidor: PDF.js, pdf-lib y una herramienta web con procesamiento local. Explica qué permite hacer cada opción, sus límites y cómo verificar si realmente procesa archivos en el dispositivo. Presenta una tabla con privacidad, funciones, licencia y facilidad de integración. Distingue hechos documentados de suposiciones, incluye enlaces oficiales verificables y recomienda una opción para leer PDFs y otra para editarlos. Si no puedes comprobar un dato, indícalo.
 ```
+
+## Revisión de estilo antes de publicar
+1. Entrar directamente en el problema, una observación verificable o una decisión; quitar aperturas tipo «En el mundo actual» y preámbulos vacíos.
+2. Sustituir afirmaciones amplias («revolucionario», «imprescindible», «potente», «lleva al siguiente nivel») por una función, condición o limitación concreta.
+3. Evitar fórmulas repetidas como «no es X, sino Y», «no solo X, también Y» y tríadas decorativas; conservar contrastes cuando expliquen una diferencia real.
+4. No abusar de guiones largos, dos puntos dramáticos, negritas, preguntas retóricas o frases de una sola línea. Dar a cada recurso tipográfico un motivo.
+5. Variar longitud de oraciones y párrafos de forma natural; no imponer el mismo número de apartados ni una tabla en todas las secciones.
+6. Conectar párrafos por causa, consecuencia, ejemplo, objeción o excepción. Evitar listas de afirmaciones independientes sin hilo.
+7. Eliminar conectores de relleno («Además», «Cabe destacar», «En definitiva») cuando no agregan una relación necesaria.
+8. No atribuir valor a algo por el simple hecho de existir. Explicar qué resuelve, para quién y bajo qué condiciones.
+9. No simular entusiasmo, frustración, descubrimientos ni pruebas personales. La primera persona debe tener sustento documental o experimental.
+10. Usar ejemplos concretos, nombres de funciones, comandos y resultados solo cuando puedan verificarse. Si falta evidencia, investigar o recortar la afirmación.
+11. No cerrar con un resumen ritual ni una invitación genérica. Terminar con una decisión útil, un límite pendiente o el siguiente paso concreto.
+12. Leer el texto en voz alta: corregir frases que suenen a presentación corporativa o que podrían insertarse en cualquier artículo cambiando solo el nombre de la herramienta.
+13. Revisar si la tabla o lista ayuda a decidir; quitar columnas repetitivas, clasificaciones artificiales y comparaciones sin evidencia.
+14. Comprobar que cada prompt se pueda pegar y ejecutar inmediatamente, sin campos por rellenar, y que produzca un resultado útil por sí solo.
+
+Estas reglas son criterios de edición, no prohibiciones mecánicas. No sacrificar precisión ni naturalidad para cumplir un detector.
 
 ## Evidencia y calidad antes de publicar
 - Verificar enlaces y documentación primaria.
