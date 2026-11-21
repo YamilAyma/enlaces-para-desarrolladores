@@ -18,6 +18,7 @@ export interface Article {
   updated?: string;
   toc: { id: string; text: string; level: number }[];
   faq: { question: string; answer: string }[];
+  tldr: string[];
 }
 
 const articlesDirectory = path.join(process.cwd(), "content", "articles");
@@ -57,6 +58,7 @@ export async function getAllArticles(): Promise<Article[]> {
         updated: data.updated ? String(data.updated) : undefined,
         toc: [],
         faq: [],
+        tldr: Array.isArray(data.tldr) ? data.tldr.filter((item: unknown): item is string => typeof item === "string" && item.trim().length > 0) : [],
       };
     });
 
@@ -119,7 +121,27 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       if (lang === "prompt") return `<div class="editorial-prompt"><div class="editorial-prompt-header"><span>Pruébalo con tu IA</span><button type="button" data-copy-prompt aria-label="Copiar prompt">Copiar prompt</button></div><pre><code>${escaped}</code></pre></div>`;
       return `<pre><code class="language-${(lang || "text").replace(/[^a-z0-9-]/gi, "")}">${escaped}</code></pre>`;
     };
+    // Directivas editoriales de Markdown, restringidas a texto simple y una palabra/frase corta.
+    // No ejecutan JSX, JavaScript ni HTML escrito por autores.
+    const escapeHtml = (value: string) =>
+      value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const editorialKinds = ["shine", "large", "mark"] as const;
     const parser = new Marked({ renderer });
+    parser.use({
+      extensions: editorialKinds.map((kind) => ({
+        name: `editorial-${kind}`,
+        level: "inline" as const,
+        start: (src: string) => src.indexOf(`:${kind}[`),
+        tokenizer(src: string) {
+          const match = new RegExp(`^:${kind}\\\\[([^\\\\]\\\\n]{1,100})\\\\]`).exec(src);
+          if (!match) return;
+          return { type: `editorial-${kind}`, raw: match[0], text: match[1] };
+        },
+        renderer(token: { text: string }) {
+          return `<span class="editorial-${kind}">${escapeHtml(token.text)}</span>`;
+        },
+      })),
+    });
     const rawHtml = await parser.parse(content);
     const processedContent = DOMPurify.sanitize(rawHtml);
     const faq: { question: string; answer: string }[] = [];
@@ -149,6 +171,7 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       updated: data.updated ? String(data.updated) : undefined,
       toc,
       faq,
+      tldr: Array.isArray(data.tldr) ? data.tldr.filter((item: unknown): item is string => typeof item === "string" && item.trim().length > 0) : [],
     };
   } catch (error) {
     if ((error as { code?: string }).code !== "ENOENT") {
