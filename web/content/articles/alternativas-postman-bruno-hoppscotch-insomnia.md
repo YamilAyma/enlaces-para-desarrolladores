@@ -3,7 +3,7 @@ title: "Bruno, Hoppscotch e Insomnia: cómo elegir una alternativa a Postman"
 copy: "Una comparación práctica de clientes HTTP para probar APIs, centrada en colaboración, almacenamiento y flujo de trabajo."
 category: "APIs"
 date: "2026-11-21"
-published: false
+published: true
 imageAlt: "Comparativa de clientes HTTP para probar APIs"
 ---
 
