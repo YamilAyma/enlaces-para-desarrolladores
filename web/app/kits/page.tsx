@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, ArrowRight, Blocks, Compass, Layers3, Sparkles } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Compass } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { getKits } from "@/lib/kits";
