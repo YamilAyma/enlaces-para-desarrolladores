@@ -101,13 +101,18 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
     const seen = new Map<string, number>();
     const renderer = new Renderer();
     renderer.heading = function ({ text, depth, tokens }) {
-      const label = text.replace(/<[^>]+>/g, "").replace(/\\[([^\\]]+)\\]\\([^)]*\\)/g, "$1").replace(/[*_`]/g, "");
+      const label = text.replace(/<[^>]+>/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "");
       const base = label.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "seccion";
       const count = seen.get(base) || 0;
       seen.set(base, count + 1);
       const id = count ? `${base}-${count + 1}` : base;
       if (depth === 2 || depth === 3) toc.push({ id, text: label, level: depth });
       return `<h${depth} id="${id}">${this.parser.parseInline(tokens)}</h${depth}>`;
+    };
+    renderer.table = function (token) {
+      const header = token.header.map((cell) => `<th scope="col">${this.parser.parseInline(cell.tokens)}</th>`).join("");
+      const rows = token.rows.map((row) => `<tr>${row.map((cell) => `<td>${this.parser.parseInline(cell.tokens)}</td>`).join("")}</tr>`).join("");
+      return `<div class="editorial-table-scroll" role="region" aria-label="Tabla comparativa" tabindex="0"><table><thead><tr>${header}</tr></thead><tbody>${rows}</tbody></table></div>`;
     };
     renderer.code = function ({ text, lang }) {
       const escaped = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
