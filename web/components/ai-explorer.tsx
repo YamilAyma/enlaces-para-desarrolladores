@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy, Sparkles, X } from "lucide-react";
+import { Check, Copy, Sparkles, X, GitCompareArrows, BookOpen, ShieldCheck, Wrench } from "lucide-react";
 
 export interface AiResource {
   title: string;
@@ -55,8 +55,8 @@ export function AiExplorer({ resources, onClose }: { resources: AiResource[]; on
         <div className="flex items-start justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 text-[var(--primary)]"><Sparkles className="h-4 w-4" /><span className="text-xs font-mono">EXPLORAR CON IA</span></div>
-            <h2 id="ai-explorer-title" className="mt-2 text-xl font-semibold text-white">Lleva tu toolkit a tu asistente</h2>
-            <p className="mt-1 text-sm text-zinc-400">{resources.length} {resources.length === 1 ? "recurso seleccionado" : "recursos seleccionados"}. Prepara un prompt para ChatGPT, Claude, Gemini u otra IA.</p>
+            <h2 id="ai-explorer-title" className="mt-2 text-xl font-semibold text-white">Tu toolkit + IA</h2>
+            <p className="mt-1 text-sm text-zinc-400">{resources.length} {resources.length === 1 ? "recurso seleccionado" : "recursos seleccionados"}. Listo para tu asistente favorito.</p>
           </div>
           <button type="button" onClick={onClose} aria-label="Cerrar" className="rounded-md p-2 text-zinc-400 hover:bg-white/10 hover:text-white"><X className="h-5 w-5" /></button>
         </div>
@@ -64,33 +64,33 @@ export function AiExplorer({ resources, onClose }: { resources: AiResource[]; on
           {resources.map((resource) => <span key={resource.url} className="max-w-full truncate rounded-md border border-zinc-800 bg-zinc-900 px-2.5 py-1 text-xs text-zinc-300">{resource.title}</span>)}
         </div>
         <fieldset className="mt-6">
-          <legend className="mb-3 text-sm font-semibold text-zinc-200">¿Qué quieres hacer?</legend>
+          <legend className="mb-3 text-sm font-semibold text-zinc-200">¿Para qué lo usarás?</legend>
           <div className="grid grid-cols-2 gap-2">
             {([
-              ["compare", "Comparar"],
-              ["learn", "Aprender"],
-              ["evaluate", "Evaluar"],
-              ["build", "Crear un proyecto"],
-            ] as const).map(([value, label]) => (
+              ["compare", "Comparar", GitCompareArrows],
+              ["learn", "Aprender", BookOpen],
+              ["evaluate", "Evaluar", ShieldCheck],
+              ["build", "Crear", Wrench],
+            ] as const).map(([value, label, Icon]) => (
               <label key={value} className={`cursor-pointer rounded-lg border px-3 py-2.5 text-sm transition-colors ${goal === value ? "border-[var(--primary)] bg-[var(--primary)]/10 text-white" : "border-zinc-800 bg-zinc-900/50 text-zinc-400 hover:border-zinc-600"}`}>
                 <input type="radio" name="ai-goal" value={value} checked={goal === value} onChange={() => { setGoal(value); setCopied(false); }} className="sr-only" />
-                {label}
+                <span className="flex items-center gap-2"><Icon className="h-4 w-4 shrink-0" />{label}</span>
               </label>
             ))}
           </div>
         </fieldset>
-        <label htmlFor="ai-context" className="mt-5 block text-sm font-semibold text-zinc-200">Tu contexto <span className="font-normal text-zinc-500">(opcional)</span></label>
+        <label htmlFor="ai-context" className="mt-5 block text-sm font-semibold text-zinc-200">Contexto <span className="font-normal text-zinc-500">(opcional)</span></label>
         <textarea id="ai-context" value={context} onChange={(event) => { setContext(event.target.value); setCopied(false); }} maxLength={2000} rows={3} placeholder="Ej.: Estoy creando una app con Next.js y necesito opciones gratuitas..." className="mt-2 w-full resize-y rounded-lg border border-zinc-800 bg-black p-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:ring-1 focus:ring-[var(--primary)]" />
         <details className="mt-4 rounded-lg border border-zinc-800 bg-black/40 p-3">
-          <summary className="cursor-pointer text-xs font-mono text-zinc-400">Vista previa del prompt</summary>
+          <summary className="cursor-pointer text-xs font-mono text-zinc-400">Ver prompt</summary>
           <pre className="mt-3 whitespace-pre-wrap break-words text-xs leading-relaxed text-zinc-300">{prompt}</pre>
         </details>
         {error && <p role="alert" className="mt-3 text-xs text-red-400">No se pudo copiar automáticamente. Selecciona el texto de la vista previa para copiarlo manualmente.</p>}
-        <button type="button" onClick={copyPrompt} className="mt-5 flex w-full items-center justify-center gap-2 rounded-lg bg-[var(--primary)] px-4 py-3 text-sm font-bold text-black hover:brightness-110">
+        <button type="button" onClick={copyPrompt} className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-[var(--primary)] px-4 py-4 text-base font-extrabold text-black shadow-[0_0_28px_rgba(202,252,0,0.22)] transition-all hover:brightness-110 hover:shadow-[0_0_36px_rgba(202,252,0,0.36)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
           {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
-          {copied ? "Prompt copiado" : "Copiar prompt para mi IA"}
+          {copied ? "Prompt copiado" : "Copiar prompt"}
         </button>
-        <p className="mt-3 text-center text-xs text-zinc-500">No se envían datos a servicios de IA desde esta página.</p>
+        <p className="mt-3 text-center text-xs text-zinc-500">Solo se copia el texto. No enviamos datos a una IA.</p>
       </section>
     </div>
   );
