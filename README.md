@@ -441,6 +441,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Material for MkDocs](https://github.com/squidfunk/mkdocs-material): Framework sobre MkDocs para crear sitios de documentación desde Markdown con búsqueda, diseño adaptable y opciones de personalización.
 - [Vitest](https://github.com/vitest-dev/vitest): Framework de pruebas integrado con Vite que incluye soporte para TypeScript y JSX, cobertura de código, mocks y pruebas de componentes en el navegador.
+- [fast-check](https://fast-check.dev/): Librería de JavaScript y TypeScript para pruebas basadas en propiedades que genera casos automáticamente y reduce los fallos a contraejemplos pequeños y reproducibles.
 - [Hurl](https://github.com/Orange-OpenSource/hurl): Herramienta de línea de comandos para ejecutar y encadenar peticiones HTTP definidas en texto plano y comprobar sus respuestas.
 
 - [Caddy](https://github.com/caddyserver/caddy): Servidor web extensible con HTTPS automático, soporte para HTTP/1.1, HTTP/2 y HTTP/3 y configuración mediante Caddyfile o JSON.
