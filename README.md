@@ -1327,6 +1327,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📒 CURSOS:
 
+- [Production Agentic RAG Course](https://github.com/jamwithai/production-agentic-rag-course): Curso práctico para construir un asistente de investigación con búsqueda híbrida, RAG, FastAPI y LangGraph.
+
 - [The Odin Project](https://www.theodinproject.com/): Formación gratuita y colaborativa para aprender desarrollo web.
 
 - [CSS mediante lecciones](https://anchoreum.com/#es): Plataforma educativa interactiva para aprender CSS a través de desafíos prácticos.
@@ -1569,6 +1571,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [AG Kit](https://github.com/vudovn/ag-kit): Kit de ingeniería de agentes para Google Antigravity con reglas, skills, memoria persistente y orquestación.
+
 - [Translate Book](https://github.com/deusyu/translate-book): Skill para traducir libros PDF, DOCX y EPUB mediante subagentes en paralelo.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents): Colección de agentes especializados en distintos roles de desarrollo y producto.
 - [Stitch SDK](https://github.com/google-labs-code/stitch-sdk): Genera pantallas a partir de instrucciones de texto y extrae HTML y capturas mediante código.
@@ -1764,6 +1768,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [ai-photo-to-video-prompt-recipes](https://siuserxiaowei.github.io/ai-photo-to-video-prompt-recipes/es/): Guía interactiva de código abierto (MIT) en español con benchmark de 480 pruebas y 12 recetas de prompts en 2 pasos (Nano Banana 2 + Kling 2.5 Turbo) para animar fotos en video sin deformar rostros ni vehículos.
 
 #### 🧠 Modelos y Datos
+
+- [GLM-OCR](https://github.com/zai-org/GLM-OCR): Modelo multimodal de reconocimiento óptico de caracteres para documentos complejos, tablas y fórmulas.
 
 - [Kev](https://github.com/jaredpalmer/kev): Familia de modelos pequeños de decisión basados en Qwen3.5.
 - [OpenArch](https://github.com/anuj0456/OpenArch): Implementaciones educativas en PyTorch de arquitecturas modernas de modelos de lenguaje.
