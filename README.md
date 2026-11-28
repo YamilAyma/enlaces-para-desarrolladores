@@ -904,6 +904,18 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Babylon.js](https://github.com/BabylonJS/Babylon.js): Motor abierto de videojuegos y renderizado en JavaScript.
+- [Vento](https://github.com/ventojs/vento): Motor de plantillas ligero para Deno, Node.js, Bun y navegadores.
+- [vgpu](https://github.com/vercel-labs/vgpu): Biblioteca modular WebGPU para shaders, escenas 3D, tensores y visualización matemática.
+- [transition.css](https://github.com/argyleink/transition.css): Transiciones CSS listas para integrar.
+- [Animate.css](https://github.com/animate-css/animate.css): Biblioteca de animaciones CSS compatible con distintos navegadores.
+- [Blender React](https://github.com/roman01la/blender-react): Complemento de Blender para construir y gestionar escenas 3D mediante componentes React.
+- [FormEngine](https://github.com/optimajet/formengine): Constructor de formularios React basado en JSON Schema para reutilizarlos entre aplicaciones.
+- [Microcharts](https://github.com/ganapativs/microcharts): Gráficos compactos para React sin dependencias en tiempo de ejecución.
+- [Warper](https://github.com/warper-org/warper): Biblioteca de virtualización para React basada en Rust y WebAssembly.
+- [Dot Matrix](https://dotmatrix.zzzzshawn.cloud/): Indicadores de carga de matriz de puntos para React disponibles mediante el registro de shadcn.
+- [Opensource UI](https://github.com/bidyut10/opensourceui): Componentes para React y Next.js con TypeScript y Tailwind CSS.
+
 - [picospinner](https://github.com/tinylibs/picospinner): Biblioteca ligera y extensible de indicadores de actividad para CLI, sin dependencias.
 - [plotext](https://github.com/piccolomo/plotext): Biblioteca Python para generar gráficos en la terminal.
 
@@ -1684,6 +1696,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [iPhone Duo](https://github.com/jal-co/iphone-duo): Estudio de un iPhone plegable mediante componentes React y un modelo 3D de Apple.
+- [CSS Animations](https://github.com/yui540/css-animations): Espacio de experimentación con animaciones CSS.
 
 - [Designeer](https://designeer.xyz/): Colección curada de interfaces, sistemas de diseño, componentes e inspiración.
 - [Book of Shapes](https://bookofshapes.com/): Galería de patrones generativos personalizables y descargables.
