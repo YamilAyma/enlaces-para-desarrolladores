@@ -235,6 +235,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Framework Benchmarks](https://github.com/lissy93/framework-benchmarks): Una misma aplicación implementada en distintos frameworks frontend para comparar rendimiento.
+- [Fugleramme](https://github.com/arnegiacomo/fugleramme): Proyecto de marco de tinta electrónica con Raspberry Pi y detección de aves mediante audio.
+
 - [Armbian para Amlogic](https://github.com/ophub/amlogic-s9xxx-armbian): Adaptación de Armbian para dispositivos Amlogic, Allwinner y Rockchip.
 
 - [Dragonfly](https://github.com/dragonflydb/dragonfly): Almacén de datos en memoria ultrarrápido y eficiente compatible con las APIs de Redis y Memcached sin necesidad de cambios en el código.
@@ -376,6 +379,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [Knap](https://github.com/obsidianmd/knap): Lenguaje de plantillas para convertir datos a Markdown.
+- [Atlas](https://github.com/pacifio/atlas): Control de versiones para coordinar agentes de programación y consultar sus cambios.
+- [bg0](https://github.com/opencoredev/bg0): Eliminación de fondos de imágenes con procesamiento local en el navegador.
+- [OpenScreen](https://github.com/getopenscreen/openscreen): Herramienta de código abierto para crear demostraciones de pantalla sin marcas de agua.
+- [Code Inspector](https://github.com/zh-lx/code-inspector): Abre el código fuente de un elemento del DOM directamente en el editor.
+- [Frappe Builder](https://github.com/frappe/builder): Editor visual para construir y publicar sitios web.
 
 - [ILSpy](https://github.com/icsharpcode/ilspy): Descompilador multiplataforma de .NET con soporte de metadatos y generación de PDB.
 - [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL): Herramienta en desarrollo para analizar la cadena IL2CPP de Unity.
@@ -798,6 +808,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### Despliegue:
 
+- [FindHost](https://www.findhost.app/): Directorio comparativo de atributos de proveedores de alojamiento.
+
 - [PythonAnywhere](https://www.pythonanywhere.com): Plataforma de alojamiento y desarrollo online optimizada para el ecosistema Python.
 - [Xata](https://github.com/xataio/xata): Plataforma de base de datos serverless basada en PostgreSQL con búsqueda integrada y analíticas.
 - [Coolify](https://github.com/coollabsio/coolify): Alternativa de código abierto a Vercel, Netlify o Heroku. Permite alojar aplicaciones, bases de datos y servicios en tus propios servidores.
@@ -891,6 +903,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [picospinner](https://github.com/tinylibs/picospinner): Biblioteca ligera y extensible de indicadores de actividad para CLI, sin dependencias.
+- [plotext](https://github.com/piccolomo/plotext): Biblioteca Python para generar gráficos en la terminal.
 
 - [Shark UI](https://github.com/sharkui-inc/shark-ui): Componentes de interfaz construidos sobre Ark UI.
 - [Jelly UI](https://github.com/jelly-org/ui): Componentes táctiles con formularios nativos y navegación mediante teclado.
@@ -1378,6 +1393,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Zenex CMS](https://github.com/raulcanodev/zenex-cms): CMS minimalista para blogs independientes.
+- [Alien](https://github.com/alienplatform/alien): Infraestructura para gestionar servicios autoalojados.
 
 - [Pimcore](https://github.com/pimcore/pimcore): Framework de gestión de datos y experiencias digitales, incluyendo información de productos, activos digitales y contenidos.
 
