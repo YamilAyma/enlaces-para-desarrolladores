@@ -394,6 +394,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [PhotoCraft](https://github.com/storytold/photocraft): Editor de imágenes abierto escrito en Rust, con capas, máscaras y archivos PSD; en fase alfa.
+- [Ledge](https://github.com/ledgesh/ledge): Notas Markdown con bloques de código ejecutables y resultados integrados.
+- [reladraw](https://github.com/reladraw/reladraw): Lenguaje textual para crear diagramas con posiciones relativas personalizables; sintaxis en evolución.
+- [Oak](https://github.com/oakdotspace/oak): Sistema de control de versiones orientado al trabajo con agentes de programación; en beta pública.
+- [Amber](https://github.com/amber-lang/Amber): Lenguaje de alto nivel que compila a Bash para crear scripts de shell; todavía experimental.
+- [OpenDocs](https://github.com/ioteverythin/OpenDocs): Convierte README, Markdown y notebooks Jupyter en documentación y otros formatos.
+
 - [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Cliente alternativo para GeForce NOW.
 
 - [Handy](https://github.com/cjpais/Handy): Aplicación extensible de transcripción de voz a texto que funciona sin conexión.
@@ -961,6 +968,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [EasyUI](https://github.com/Surajmaurya1/easyui): Componentes React con microinteracciones táctiles y animaciones físicas, distribuibles mediante shadcn.
+- [astromd4x](https://github.com/pi0/astro-md4x): Procesador Markdown para Astro basado en md4x, alternativo a markdown-remark.
+- [Amicro](https://github.com/Subhan-code/Amicro--Micro-transitions-): Colección de microinteracciones, transiciones y tarjetas React con Motion.
 
 - [EHTML](https://github.com/guseyn/ehtml): Lenguaje de plantillas basado en HTML.
 - [SuperDoc](https://github.com/superdoc/docx-editor): Editor de documentos DOCX con SDK para agentes.
