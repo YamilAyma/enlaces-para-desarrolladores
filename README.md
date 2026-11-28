@@ -375,6 +375,18 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [K9s](https://github.com/derailed/k9s): Interfaz de terminal para administrar clústeres de Kubernetes.
+- [ripgrep](https://github.com/BurntSushi/ripgrep): Busca patrones de expresiones regulares en archivos respetando gitignore.
+- [Zoxide](https://github.com/ajeetdsouza/zoxide): Alternativa inteligente al comando cd para navegar entre directorios.
+- [Starship](https://github.com/starship/starship): Prompt personalizable y multiplataforma para la terminal.
+- [Act](https://github.com/nektos/act): Ejecuta flujos de GitHub Actions localmente.
+- [Biome](https://github.com/biomejs/biome): Formateador y linter para proyectos web con CLI y LSP.
+- [Lazygit](https://github.com/jesseduffield/lazygit): Interfaz de terminal para ejecutar comandos de Git.
+- [Hoppscotch](https://github.com/hoppscotch/hoppscotch): Entorno de código abierto para desarrollar y probar APIs.
+- [DevToys](https://github.com/DevToys-app/DevToys): Colección de utilidades para tareas habituales de desarrollo.
+- [Bruno](https://github.com/usebruno/bruno): Cliente de código abierto para explorar y probar APIs.
+- [Excalidraw](https://github.com/excalidraw/excalidraw): Pizarra virtual para dibujar diagramas con apariencia de boceto.
+
 - [Tilt](https://github.com/tilt-dev/tilt): Herramienta que define entornos de desarrollo como código para microservicios sobre Kubernetes con recarga y sincronización en vivo.
 - [Prettier](https://github.com/prettier/prettier): Formateador de código con soporte amplio que impone un estilo uniforme en JavaScript, TypeScript, HTML, CSS y Markdown.
 - [frp](https://github.com/fatedier/frp): Proxy inverso rápido y seguro para exponer servidores y servicios locales situados detrás de NAT o cortafuegos directamente a Internet.
