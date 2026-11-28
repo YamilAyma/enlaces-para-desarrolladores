@@ -375,6 +375,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Jevgrep](https://github.com/dzhng/jevgrep): CLI de búsqueda semántica de código para agentes de programación.
+- [Borgmatic](https://github.com/borgmatic-collective/borgmatic): Software de copias de seguridad para servidores y estaciones de trabajo basado en archivos de configuración (repositorio espejo).
+- [Dither it!](https://ditherit.com/): Herramienta de tramado de imágenes y GIF con procesamiento local en el navegador.
+
 - [K9s](https://github.com/derailed/k9s): Interfaz de terminal para administrar clústeres de Kubernetes.
 - [ripgrep](https://github.com/BurntSushi/ripgrep): Busca patrones de expresiones regulares en archivos respetando gitignore.
 - [Zoxide](https://github.com/ajeetdsouza/zoxide): Alternativa inteligente al comando cd para navegar entre directorios.
