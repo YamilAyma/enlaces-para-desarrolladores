@@ -390,6 +390,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Icon Creator](https://iconcreator.dev/): Personaliza iconos de bibliotecas existentes y expórtalos en SVG o PNG.
+- [SocialSizes](https://socialsizes.io/#facebook): Guía de tamaños de imágenes y vídeos para redes sociales con plantillas descargables.
+- [Dither](https://dither.neato.fun/): Convierte imágenes y degradados en patrones de tramado exportables como SVG o PNG.
+
 - [Maestro](https://github.com/mobile-dev-inc/maestro): Automatización de pruebas de extremo a extremo para aplicaciones móviles y web.
 - [Open Semantic Search](https://github.com/opensemanticsearch/open-semantic-search): Plataforma abierta de búsqueda semántica y análisis de colecciones documentales con OCR.
 - [OpenCLI](https://github.com/jackwener/opencli): Convierte sitios web en interfaces de línea de comandos para automatización mediante agentes.
@@ -892,6 +896,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🅰️ Iconos:
 
+- [MX Icons](https://mxicons.vercel.app/): Biblioteca abierta de iconos React personalizables con soporte de tree shaking.
+- [3dicons](https://3dicons.co/): Colección de iconos 3D abiertos para proyectos personales y comerciales.
+
 - [Streamline](https://www.streamlinehq.com/): Tu biblioteca definitiva de iconos. Descarga o copia iconos SVG y PNG.
 - [Boxicons](https://boxicons.com/): Iconos sencillamente hermosos, elaborados con esmero. Para diseñadores y
   desarrolladores
@@ -1253,6 +1260,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Tabler](https://tabler.io/admin-template): Kit de interfaz de usuario para paneles de control HTML gratuito y de código abierto, basado en Bootstrap.
 
 ### 📖 ARTICULOS INTERESANTES (hay muchos en Internet):
+
+- [UI Design Tips](https://www.uidesign.tips/ui-tips): Consejos prácticos para mejorar el diseño de interfaces.
 
 - [Diseño de sistemas](https://kps.hashnode.dev/system-design-the-complete-course): Guía completa sobre el diseño de sistemas escalables y arquitectura de software.
 - [Manual de lab devops](https://dev.to/skysingh04/a-lab-manual-to-devops-4j0e): Manual práctico paso a paso para aprender herramientas y flujos de DevOps.
@@ -1819,6 +1828,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [Brandlogo](https://brandlogo.co/): Colección de logotipos para inspirar identidades visuales.
+- [MNMM](https://mnmm.xyz/): Colección de sitios web minimalistas.
+- [Loftlyy](https://www.loftlyy.com/en): Explora identidades de marca, logotipos, colores y sistemas de diseño.
+- [CSS Winner](https://www.csswinner.com/): Galería de sitios web premiados por su diseño.
+- [Loadmore](https://loadmo.re/): Archivo curado de sitios móviles y experiencias digitales poco convencionales.
+- [LogoInspo](https://www.logoinspo.com/): Referencias de logotipos, símbolos, marcas tipográficas y animaciones.
 
 - [iPhone Duo](https://github.com/jal-co/iphone-duo): Estudio de un iPhone plegable mediante componentes React y un modelo 3D de Apple.
 - [CSS Animations](https://github.com/yui540/css-animations): Espacio de experimentación con animaciones CSS.
