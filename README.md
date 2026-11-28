@@ -235,6 +235,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Armbian para Amlogic](https://github.com/ophub/amlogic-s9xxx-armbian): Adaptación de Armbian para dispositivos Amlogic, Allwinner y Rockchip.
+
 - [Dragonfly](https://github.com/dragonflydb/dragonfly): Almacén de datos en memoria ultrarrápido y eficiente compatible con las APIs de Redis y Memcached sin necesidad de cambios en el código.
 - [Prometheus](https://github.com/prometheus/prometheus): Sistema de monitorización y alertas de código abierto con base de datos de series temporales y motor de consultas PromQL.
 
@@ -374,6 +376,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [ILSpy](https://github.com/icsharpcode/ilspy): Descompilador multiplataforma de .NET con soporte de metadatos y generación de PDB.
+- [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL): Herramienta en desarrollo para analizar la cadena IL2CPP de Unity.
+- [Cryptomator](https://github.com/cryptomator/cryptomator): Cifrado del lado del cliente para archivos almacenados en la nube.
+- [vokoscreenNG](https://github.com/vkohaupt/vokoscreenNG): Grabador de pantalla, ventanas y regiones con captura de audio y cámara.
+- [Click to Markdown](https://chromewebstore.google.com/detail/click-to-markdown/bciegeklfmclccffioemjdiigchgmbdb): Extensión para seleccionar elementos de una página y copiar su contenido como Markdown.
 
 - [Jevgrep](https://github.com/dzhng/jevgrep): CLI de búsqueda semántica de código para agentes de programación.
 - [Borgmatic](https://github.com/borgmatic-collective/borgmatic): Software de copias de seguridad para servidores y estaciones de trabajo basado en archivos de configuración (repositorio espejo).
@@ -884,6 +892,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [eepp](https://github.com/spartanj/eepp): Framework multiplataforma para videojuegos y aplicaciones con interfaces gráficas.
+- [ObsidianUI](https://github.com/Atharvsinh-codez/ObsidianUI): Biblioteca de componentes React y Tailwind CSS.
+- [Skiper UI](https://skiper-ui.com/): Componentes para Next.js compatibles con el ecosistema shadcn/ui.
+- [Citry](https://github.com/citry-dev/citry): Framework frontend tipado para Python con eventos del servidor y Alpine.js.
+- [Better Auth Nuxt](https://github.com/nuxt-modules/better-auth): Integración de autenticación Better Auth para Nuxt.
+- [Nuxt Email Renderer](https://github.com/Mokkapps/nuxt-email-renderer): Módulo Nuxt para construir plantillas de correo adaptables con componentes Vue.
+
 - [wasm-git](https://github.com/petersalomonsen/wasm-git): Git para Node.js y el navegador mediante libgit2 compilado a WebAssembly.
 - [Remocn](https://github.com/Remocn/remocn): Colección de animaciones, transiciones, fondos y escenas para Remotion.
 - [audiojs/audio](https://github.com/audiojs/audio): Biblioteca para cargar, reproducir, analizar y editar audio mediante plugins.
@@ -1166,6 +1181,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
 
 ### 📚 DOCUMENTACIÓN UTIL
+
+- [MADR](https://github.com/adr/madr): Formato Markdown para registrar decisiones de arquitectura.
 
 - [Catalogue IF](https://catalogue.projectsbyif.com/): IF selecciona cuidadosamente este catálogo para ayudar a los equipos a diseñar servicios confiables que sean útiles para los usuarios.
 - [Design Prompts](https://designprompts.dev/): Colección de prompts especializados para generar diseños de interfaces de usuario con IA.
@@ -1619,6 +1636,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [Whatships](https://whatships.com/): Directorio curado de vídeos de lanzamiento, demostraciones y recorridos de productos.
 
 - [Public Domain Image Archive](https://pdimagearchive.org/): Colección curada de imágenes de dominio público para explorar, descargar y reutilizar.
 - [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator): Aplicación web para generar mapas interactivos y personalizables.
