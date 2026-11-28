@@ -880,6 +880,18 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Tauri](https://github.com/tauri-apps/tauri): Framework para crear aplicaciones de escritorio y móviles con frontend web.
+- [Mermaid](https://github.com/mermaid-js/mermaid): Genera diagramas de flujo y secuencia a partir de texto.
+- [tldraw](https://github.com/tldraw/tldraw): SDK para construir aplicaciones de lienzo infinito con React.
+- [Refine](https://github.com/refinedev/refine): Framework React para paneles administrativos y herramientas internas.
+- [PocketBase](https://github.com/pocketbase/pocketbase): Backend de código abierto en tiempo real distribuido como un ejecutable.
+- [websockets](https://github.com/python-websockets/websockets): Biblioteca Python para implementar clientes y servidores WebSocket.
+- [Crawlee](https://github.com/apify/crawlee): Biblioteca JavaScript y TypeScript para scraping y automatización de navegadores.
+- [Lew UI](https://github.com/lewkamtao/lew-ui): Biblioteca de componentes para Vue 3.
+- [Svelte Bits](https://github.com/DavidHDev/svelte-bits): Colección de componentes animados y personalizables para Svelte.
+- [Kibo UI](https://github.com/shadcnblocks/kibo): Registro de componentes componibles y extensibles para interfaces.
+- [Bundui](https://github.com/bundui/components): Componentes reutilizables construidos con Tailwind CSS y Motion.
+
 - [Prisma ORM](https://github.com/prisma/orm): ORM para Node.js y TypeScript con herramientas para integrar bases de datos en aplicaciones nuevas o existentes.
 
 - [Hono](https://github.com/honojs/hono): Framework web basado en estándares web, con soporte para TypeScript y middleware, que funciona en Node.js, Bun, Deno y plataformas de ejecución en la nube.
