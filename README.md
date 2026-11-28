@@ -1346,6 +1346,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [Pimcore](https://github.com/pimcore/pimcore): Framework de gestión de datos y experiencias digitales, incluyendo información de productos, activos digitales y contenidos.
+
 - [Unleash](https://github.com/unleash/unleash): Plataforma de gestión de feature flags (conmutadores de funcionalidad) de código abierto y autoalojable para despliegues progresivos y seguros.
 
 - [Gitea](https://github.com/go-gitea/gitea): Plataforma autoalojada de desarrollo con alojamiento Git, revisión de código, seguimiento de incidencias, registro de paquetes y CI/CD.
