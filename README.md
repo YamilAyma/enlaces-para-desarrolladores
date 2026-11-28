@@ -193,6 +193,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📄 LISTAS
 
+- [Tech OA & Interview Questions](https://github.com/perixtar/Tech-OA-Interview-Questions): Recopilación de ejercicios de evaluaciones técnicas y entrevistas.
+
 - [Startups Graveyard](https://www.loot-drop.io/): Repositorio interactivo de startups que fallaron y las lecciones aprendidas.
 - [STARTUPS G-Sheet](https://docs.google.com/spreadsheets/u/0/d/1WAgFtaZno651_6Tw0nmmiYIAsJ3Bm89IRRRQ5helzLY/htmlview): Hoja de cálculo colaborativa con miles de startups y sus detalles.
 - [State of JS](https://2024.stateofjs.com/en-US/libraries/): El reporte anual definitivo sobre las tendencias, librerías y estado actual de JavaScript.
@@ -1284,6 +1286,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📒 CURSOS:
 
+- [The Odin Project](https://www.theodinproject.com/): Formación gratuita y colaborativa para aprender desarrollo web.
+
 - [CSS mediante lecciones](https://anchoreum.com/#es): Plataforma educativa interactiva para aprender CSS a través de desafíos prácticos.
 - [Diseño de sistemas](https://dev.to/somadevtoo/8-system-design-couress-to-learn-distributed-system-architecture-2025-4j81): Lista curada de los mejores cursos para aprender arquitectura de sistemas distribuidos en 2025.
 - [Rust por Google](https://github.com/google/comprehensive-rust): Curso intensivo y completo de Rust desarrollado y utilizado por el equipo de Android en Google.
@@ -1491,6 +1495,18 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [SGLang](https://github.com/sgl-project/sglang): Framework de alto rendimiento para servir modelos de lenguaje y multimodales.
+- [PRAXIST](https://github.com/sapientinc/PRAXIST): Sistema de investigación autónoma orientado a tareas medibles y ejecutables por ordenador.
+- [OptMem](https://github.com/VictorTaelin/OptMem): Propuesta de memoria persistente para agentes mediante un prompt y un script.
+- [Context Engineering Kit](https://github.com/NeoLabHQ/context-engineering-kit): Skills para mejorar resultados de agentes de programación compatibles con varias herramientas.
+- [ECC](https://github.com/affaan-m/ECC): Sistema de optimización de agentes con skills, memoria y herramientas de investigación.
+- [fx](https://github.com/vercel-labs/fx): Agente de programación inspirado en Unix.
+- [Experiential](https://github.com/experientiallabs/experiential): Pasarela abierta para gestionar modelos cerrados, abiertos, locales y personalizados.
+- [OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive): Equipo ejecutivo virtual basado en agentes especializados, con FastAPI y Next.js.
+- [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent): Entorno de ejecución para agentes, anteriormente llamado oh-my-opencode.
+- [ASM](https://github.com/luongnv89/asm): Gestor de skills para agentes de programación.
+- [Agent Behavior](https://github.com/braintrustdata/agentbehavior): Estándares para definir y evaluar el comportamiento de agentes.
 
 - [pg-jev](https://github.com/realZachi/pg-jev): Extensión PostgreSQL para consultar tablas mediante lenguaje natural.
 - [AX](https://github.com/google/ax): Runtime abierto de orquestación de agentes.
