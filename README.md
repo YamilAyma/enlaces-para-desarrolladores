@@ -401,6 +401,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [IDA MCP](https://github.com/HexRaysSA/ida-mcp): Servidor MCP oficial de Hex-Rays para integrar IDA con asistentes de análisis de código.
+- [Ghidra MCP](https://github.com/bethington/ghidra-mcp): Integración MCP para análisis de binarios con Ghidra.
+- [ASC](https://github.com/MG1937/ASC): Interfaz de descompilación Android para investigación y análisis autorizado.
+- [Flowsint](https://github.com/reconurge/flowsint): Plataforma de investigación mediante grafos para analistas de seguridad.
+- [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server): Integración MCP del depurador x64dbg para análisis autorizado de software.
+- [SpiderFoot](https://github.com/smicallef/spiderfoot): Automatiza investigación de fuentes abiertas para inteligencia de amenazas y evaluación autorizada.
+
 - [Persona](https://github.com/xikhar/persona): Personaje visual de escritorio que acompaña experiencias de conversación por voz.
 
 - [Jinx](https://github.com/gdmcdonald/jinx): Acortador y directorio estático de enlaces sin servidor ni base de datos.
@@ -1375,6 +1382,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
 
 ### 📚 DOCUMENTACIÓN UTIL
+
+- [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
 
 - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book): Guía abierta y concisa para aprender TypeScript.
 
