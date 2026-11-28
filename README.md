@@ -244,6 +244,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Bend](https://github.com/bendlang/bend): Lenguaje de programación que incorpora demostraciones para comprobar propiedades del código.
+- [Ant](https://github.com/theMackabu/ant): Runtime de JavaScript de tamaño reducido.
+- [ASM Hall of Shame](https://github.com/xoreaxeaxeax/asm-hall-of-shame): Ejemplos de código ensamblador que ilustran problemas de rendimiento de CPU.
+
 - [FlightScnr Pi](https://github.com/yashmulgaonkar/FlightScnr_Pi): Radar de escritorio para visualizar aeronaves y embarcaciones en tiempo real mediante Raspberry Pi y una pantalla circular.
 
 - [Microduck RL](https://github.com/pollen-robotics/microduck_rl): Entornos de entrenamiento por refuerzo para Microduck.
@@ -393,6 +397,15 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [Jinx](https://github.com/gdmcdonald/jinx): Acortador y directorio estático de enlaces sin servidor ni base de datos.
+- [dbt Charts](https://github.com/dbt-labs/dbt-charts): Genera paneles interactivos mediante definiciones YAML y consultas SQL; en beta.
+- [SHRTCTS](https://shrtcts.click/): Teclado 3D interactivo para aprender atajos de aplicaciones.
+- [Honorbox](https://github.com/Honorboxx/honorbox): Sistema de venta de productos digitales mediante Stripe y acceso a repositorios privados de GitHub.
+- [FluidVoice](https://github.com/altic-dev/FluidVoice): Dictado offline para macOS con procesamiento local de voz.
+- [RepoBar](https://github.com/steipete/RepoBar): Consulta el estado de CI, incidencias, pull requests y versiones de GitHub desde la barra de menú o terminal.
+- [AnnotateWeb](https://github.com/webfuse-com/annotateweb.com): Código del cliente para anotar páginas web y colaborar mediante la plataforma Webfuse.
+- [Koboyo](https://github.com/koboyohq/koboyo): Lienzo infinito para diagramas, documentos y presentaciones.
 
 - [PhotoCraft](https://github.com/storytold/photocraft): Editor de imágenes abierto escrito en Rust, con capas, máscaras y archivos PSD; en fase alfa.
 - [Ledge](https://github.com/ledgesh/ledge): Notas Markdown con bloques de código ejecutables y resultados integrados.
@@ -973,6 +986,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [VCR.py](https://github.com/kevin1024/vcrpy): Graba y reproduce interacciones HTTP para simplificar pruebas automatizadas en Python.
+- [TermUI](https://github.com/Arindam200/termui): Framework TypeScript para interfaces de terminal.
+- [JobSpy](https://github.com/speedyapply/JobSpy): Biblioteca para recopilar ofertas de empleo de varios portales; respetar sus términos de uso.
+
 - [mini-lit](https://github.com/badlogic/mini-lit): Componentes Lit ligeros con temas compatibles con shadcn, Tailwind CSS y Lucide.
 - [Nexvyn UI](https://github.com/Nexvyn/Nexvyn-ui): Componentes animados con física de resortes, basados en shadcn/ui y Radix.
 - [Blobatar](https://github.com/Alain00/blobatar): Genera avatares geométricos deterministas a partir de texto, sin dependencias.
@@ -1354,6 +1371,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📚 DOCUMENTACIÓN UTIL
 
+- [The Concise TypeScript Book](https://github.com/gibbok/typescript-book): Guía abierta y concisa para aprender TypeScript.
+
 - [Zalando RESTful API Guidelines](https://github.com/zalando/restful-api-guidelines): Directrices para diseñar APIs REST y eventos.
 
 - [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist): Lista de comprobación para el desarrollo web moderno.
@@ -1544,6 +1563,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
+- [Hister](https://github.com/asciimoo/hister): Motor de búsqueda personal.
+- [Zoneless](https://github.com/zonelessdev/zoneless): Alternativa autoalojable a Stripe Connect orientada a pagos en USDC.
+- [ToolJet](https://github.com/ToolJet/ToolJet): Plataforma abierta para crear herramientas internas, paneles y flujos de trabajo.
+- [Payload](https://github.com/payloadcms/payload): Framework fullstack de Next.js con backend TypeScript, administración y CMS headless.
 
 - [Twenty](https://github.com/twentyhq/twenty): CRM abierto alternativo a Salesforce.
 
