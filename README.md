@@ -884,6 +884,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [wasm-git](https://github.com/petersalomonsen/wasm-git): Git para Node.js y el navegador mediante libgit2 compilado a WebAssembly.
+- [Remocn](https://github.com/Remocn/remocn): Colección de animaciones, transiciones, fondos y escenas para Remotion.
+- [audiojs/audio](https://github.com/audiojs/audio): Biblioteca para cargar, reproducir, analizar y editar audio mediante plugins.
+
 - [Tauri](https://github.com/tauri-apps/tauri): Framework para crear aplicaciones de escritorio y móviles con frontend web.
 - [Mermaid](https://github.com/mermaid-js/mermaid): Genera diagramas de flujo y secuencia a partir de texto.
 - [tldraw](https://github.com/tldraw/tldraw): SDK para construir aplicaciones de lienzo infinito con React.
