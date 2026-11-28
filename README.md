@@ -247,6 +247,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Madeira](https://github.com/willfaust/Madeira): Proyecto de compatibilidad para ejecutar juegos Windows x86-64 en iOS mediante emulación y capas de traducción.
+
+- [AnyPS5](https://github.com/boykopovar/AnyPS5): Proyecto de compatibilidad de ejecutables de PS5 con Linux y Windows.
+
+- [PortPS5](https://github.com/ymatrix1/PortPS5): Proyecto experimental de compatibilidad para ejecutar software de PS5 en Windows mediante reenlace binario.
+
 - [Bend](https://github.com/bendlang/bend): Lenguaje de programación que incorpora demostraciones para comprobar propiedades del código.
 - [Ant](https://github.com/theMackabu/ant): Runtime de JavaScript de tamaño reducido.
 - [ASM Hall of Shame](https://github.com/xoreaxeaxeax/asm-hall-of-shame): Ejemplos de código ensamblador que ilustran problemas de rendimiento de CPU.
@@ -998,6 +1004,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Face Recognition SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK): SDK de detección facial y reconocimiento para Windows y Linux; requiere atención al consentimiento y tratamiento de datos biométricos.
+
 - [VCR.py](https://github.com/kevin1024/vcrpy): Graba y reproduce interacciones HTTP para simplificar pruebas automatizadas en Python.
 - [TermUI](https://github.com/Arindam200/termui): Framework TypeScript para interfaces de terminal.
 - [JobSpy](https://github.com/speedyapply/JobSpy): Biblioteca para recopilar ofertas de empleo de varios portales; respetar sus términos de uso.
@@ -1086,7 +1094,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Bencho](https://bencho.dev/): Biblioteca de bloques interactivos de interfaz que se pueden explorar y personalizar.
 
 - [eepp](https://github.com/spartanj/eepp): Framework multiplataforma para videojuegos y aplicaciones con interfaces gráficas.
-- [ObsidianUI](https://github.com/Atharvsinh-codez/ObsidianUI): Biblioteca de componentes React y Tailwind CSS.
+- [ObsidianUI](https://gitlab.com/Atharvsinh-codez/ObsidianUI): Biblioteca de componentes React y Tailwind CSS.
 - [Skiper UI](https://skiper-ui.com/): Componentes para Next.js compatibles con el ecosistema shadcn/ui.
 - [Citry](https://github.com/citry-dev/citry): Framework frontend tipado para Python con eventos del servidor y Alpine.js.
 - [Better Auth Nuxt](https://github.com/nuxt-modules/better-auth): Integración de autenticación Better Auth para Nuxt.
@@ -1382,6 +1390,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
 
 ### 📚 DOCUMENTACIÓN UTIL
+
+- [AI Game Modding Guides](https://github.com/trevaintdead/ai-game-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
 
 - [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
 
@@ -1706,6 +1716,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [Universal Modder](https://github.com/rehan-remade/universal-modder): Colección de herramientas y skills para desarrollar modificaciones de videojuegos propios o autorizados.
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
 - [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
