@@ -1557,6 +1557,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### 🧠 Modelos y Datos
 
+- [rgpu](https://github.com/ymcrcat/rgpu): Ejecuta operaciones de PyTorch y almacena tensores en una GPU remota desde un equipo local.
+- [openTPU](https://github.com/FeSens/openTPU): Proyecto de acelerador de IA abierto que incluye RTL, ISA, simulador, compilador y perfilador.
+- [Detectron2](https://github.com/facebookresearch/detectron2): Plataforma para detección de objetos, segmentación y otras tareas de reconocimiento visual.
+
 - [speech-to-speech](https://github.com/huggingface/speech-to-speech): Construcción de agentes de voz locales mediante modelos de código abierto.
 - [sie](https://superlinked.com/): Servidor de inferencia de código abierto para procesamiento de embeddings y reordenamiento.
 - [Sana](https://nvlabs.github.io/Sana/docs/): Framework para generación eficiente de imágenes en alta resolución mediante Transformers.
