@@ -1600,6 +1600,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 💫 INSPIRACIÓN
 
+- [Public Domain Image Archive](https://pdimagearchive.org/): Colección curada de imágenes de dominio público para explorar, descargar y reutilizar.
+- [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator): Aplicación web para generar mapas interactivos y personalizables.
+- [YouTube Channel Visualizer](https://changelog.jointjs.com/gallery/youtube-channel-visualizer/): Ejemplo interactivo de visualización del rendimiento y la distribución de contenidos de un canal de YouTube con JointJS.
+
 - [Family Values](https://benji.org/family-values): Colección de reflexiones sobre cultura y diseño de producto.
 - [Interactive SVG Animations](https://www.svg.guide/): Curso interactivo para dominar la creación y manipulación de animaciones SVG.
 - [oklch-skill](https://github.com/jakubkrehel/oklch-skill): Habilidad de agente para trabajar con el espacio de color moderno OKLCH en proyectos web.
