@@ -896,6 +896,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🅰️ Iconos:
 
+- [React Native Nano Icons](https://github.com/software-mansion-labs/react-native-nano-icons): Renderizado de iconos para React Native y Expo.
+
 - [MX Icons](https://mxicons.vercel.app/): Biblioteca abierta de iconos React personalizables con soporte de tree shaking.
 - [3dicons](https://3dicons.co/): Colección de iconos 3D abiertos para proyectos personales y comerciales.
 
@@ -940,6 +942,23 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [Text Effects](https://text-effects.colorion.co/): Colección de efectos animados de texto en CSS puro, sin dependencias.
+- [Motion Primitives](https://github.com/ibelick/motion-primitives): Kit de componentes animados y personalizables de código abierto.
+- [Open Props](https://github.com/argyleink/open-props): Propiedades personalizadas CSS para construir diseños adaptables y coherentes.
+- [Coss UI](https://github.com/cosscom/coss): Sistema de diseño oficial de Cal.com.
+- [ReUI](https://github.com/keenthemes/reui): Colección de patrones y componentes para el ecosistema shadcn/ui.
+- [React Native Morph View](https://github.com/blazejkustra/react-native-morph-view): Transiciones fluidas entre imágenes con efecto de fusión.
+- [React Native Runtimes](https://github.com/margelo/react-native-runtimes): Ejecuta componentes y lógica pesada en entornos Hermes aislados del hilo principal de JavaScript.
+- [React Native Data Detector](https://github.com/pablogdcr/react-native-data-detector): Detecta teléfonos, enlaces, correos, fechas y direcciones dentro de texto en iOS y Android.
+- [Facetpack](https://github.com/ecrindigital/facetpack): Herramientas para React Native con componentes implementados en Rust.
+- [React Native Nitro Vision Kit](https://github.com/sagawrr/react-native-nitro-vision-kit): Reconocimiento de texto, etiquetas de imágenes y recorte de sujetos en el dispositivo.
+- [3dsvg](https://github.com/renatoworks/3dsvg): Convierte SVG en componentes 3D interactivos para React.
+- [Able Player](https://github.com/ableplayer/ableplayer): Reproductor multimedia HTML5 accesible y compatible con distintos navegadores.
+- [shadcn/ui](https://github.com/shadcn-ui/ui): Componentes accesibles y plataforma de distribución de código para interfaces web.
+- [VengeanceUI](https://github.com/Ashutoshx7/VengeanceUI): Componentes animados para construir páginas de presentación.
+- [Spartan](https://github.com/spartan-ng/spartan): Herramientas para el desarrollo de aplicaciones Angular.
+- [Beautiful UI](https://www.beautifului.dev/): Componentes para chats con agentes, estados de razonamiento y aprobaciones humanas.
 
 - [Forui](https://github.com/duobaseio/forui): Biblioteca de componentes de interfaz para Flutter.
 - [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf): Analizador abierto de PDF para extracción de datos y automatización de accesibilidad.
