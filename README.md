@@ -876,6 +876,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🤗 RELAX:
 
+- [Myinstants](https://www.myinstants.com/es/index/cr/): Tablero de sonidos breves para entretenimiento.
+
 - [Server Survival](https://github.com/pshenok/server-survival): Juego de defensa de torres para aprender arquitectura cloud, gestión de tráfico y escalado.
 
 - [The Coding Love](https://thecodinglove.com/): Blog clásico de humor para desarrolladores con memes y GIFs sobre la vida en IT.
@@ -921,6 +923,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Theatre.js](https://github.com/theatre-js/theatre): Una biblioteca de animación para JS que permite diseñar movimientos web complejos y cinemáticos en DOM, Three.js o Canvas mediante un editor visual e interactivo en tiempo real.
 
 ### 🅰️ Iconos:
+
+- [Animated Icons](https://github.com/pqoqubbw/icons): Colección de iconos animados.
 
 - [React Native Nano Icons](https://github.com/software-mansion-labs/react-native-nano-icons): Renderizado de iconos para React Native y Expo.
 
@@ -968,6 +972,16 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [mini-lit](https://github.com/badlogic/mini-lit): Componentes Lit ligeros con temas compatibles con shadcn, Tailwind CSS y Lucide.
+- [Nexvyn UI](https://github.com/Nexvyn/Nexvyn-ui): Componentes animados con física de resortes, basados en shadcn/ui y Radix.
+- [Blobatar](https://github.com/Alain00/blobatar): Genera avatares geométricos deterministas a partir de texto, sin dependencias.
+- [Isoflow](https://github.com/markmanx/isoflow): Componente React para dibujar diagramas de red con iconos extensibles.
+- [Stylized Components](https://github.com/cortiz2894/stylized-components): Componentes de renderizado web inspirados en anime con Three.js, React Three Fiber y GLSL.
+- [Oil Motion](https://github.com/oil-oil/oil-motion): Herramientas para animaciones web interactivas y adaptables.
+- [Drawably](https://github.com/Danilaa1/drawably): Controles de interfaz con apariencia de bocetos a mano y trazos animados.
+- [Aura](https://github.com/CristianOlivera1/Aura): Degradados ambientales para interfaces mediante capas y modos de mezcla CSS.
+- [UISFX](https://github.com/romainsimon/uisfx): Efectos de sonido para interfaces de usuario.
 
 - [EasyUI](https://github.com/Surajmaurya1/easyui): Componentes React con microinteracciones táctiles y animaciones físicas, distribuibles mediante shadcn.
 - [astromd4x](https://github.com/pi0/astro-md4x): Procesador Markdown para Astro basado en md4x, alternativo a markdown-remark.
@@ -1299,6 +1313,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Hyperiux Vault](https://vault.hyperiux.com/): Colección de efectos de animación y componentes interactivos para Next.js, instalables mediante una CLI que copia el código fuente directamente en tu proyecto.
 
 ### 🧩 PLANTILLAS Y EJEMPLOS:
+
+- [Astro Shopify](https://github.com/Masoud-M/astro-shopify): Plantilla beta de comercio electrónico con Astro, Shopify headless y Decap CMS.
+- [Shadcn Dashboard](https://github.com/shadcndashboard/shadcndashboard): Plantilla de panel administrativo con React, Vite, shadcn/ui y TypeScript.
+- [Tailark Blocks](https://github.com/tailark/blocks): Bloques de marketing para interfaces basadas en shadcn/ui.
 
 - [ScrewFast](https://github.com/mearashadowfax/ScrewFast): Plantilla Astro de código abierto con componentes Tailwind CSS.
 
@@ -1907,6 +1925,11 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [Cue](https://www.cuedesign.space/): Colección comercial de referencias de componentes y prompts para diseño de interfaces.
+- [Dribbble](https://dribbble.com/): Comunidad y galería de trabajos de diseño visual.
+- [Swipefile](https://swipefile.com/category/copywriting): Ejemplos de redacción publicitaria y titulares para estudiar comunicación de productos.
+- [Mirin](https://miirriin.com/category/reaction/): Recursos de vídeo de reacción para proyectos audiovisuales; consultar las condiciones de cada recurso.
 
 - [Brandlogo](https://brandlogo.co/): Colección de logotipos para inspirar identidades visuales.
 - [MNMM](https://mnmm.xyz/): Colección de sitios web minimalistas.
