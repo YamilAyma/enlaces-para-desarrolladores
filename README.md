@@ -1451,6 +1451,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [Job Ops](https://github.com/DaKheera47/job-ops): Sistema autoalojado para organizar, seguir y analizar postulaciones laborales.
+
 - [BookOrbit](https://github.com/bookorbit/bookorbit): Biblioteca autoalojada para libros electrónicos, PDF, audiolibros y cómics con sincronización del progreso de lectura.
 
 - [Password Pusher](https://github.com/pglombardo/PasswordPusher): Comparte información sensible mediante enlaces con caducidad y registros de auditoría.
