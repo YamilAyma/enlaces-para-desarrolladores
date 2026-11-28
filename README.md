@@ -392,6 +392,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Handy](https://github.com/cjpais/Handy): Aplicación extensible de transcripción de voz a texto que funciona sin conexión.
+- [Noodles](https://github.com/unslop-xyz/noodles): Genera diagramas interactivos para comprender el funcionamiento de una base de código.
+- [VSCode Dark Islands](https://github.com/bwya77/vscode-dark-islands): Tema para VS Code inspirado en Easemate IDE y JetBrains Islands.
+
 - [Arid](https://github.com/sponge-b0b/arid): Detector de código Python duplicado escrito en Rust.
 - [Matchify](https://github.com/15r10nk/matchify): Convierte estructuras if-else en sentencias match.
 - [Pyrig](https://github.com/Winipedia/pyrig): Automatiza la configuración, desarrollo y mantenimiento de proyectos Python.
@@ -861,6 +865,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🤗 RELAX:
 
+- [Server Survival](https://github.com/pshenok/server-survival): Juego de defensa de torres para aprender arquitectura cloud, gestión de tráfico y escalado.
+
 - [The Coding Love](https://thecodinglove.com/): Blog clásico de humor para desarrolladores con memes y GIFs sobre la vida en IT.
 - [Git Wrapped](https://git-wrapped.com/): Genera un video resumen con las estadísticas más importantes de tu año en GitHub.
 - [Web Design Museum](https://www.webdesignmuseum.org): Museo digital interactivo que recorre la historia visual del diseño de interfaces web.
@@ -951,6 +957,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [EHTML](https://github.com/guseyn/ehtml): Lenguaje de plantillas basado en HTML.
+- [SuperDoc](https://github.com/superdoc/docx-editor): Editor de documentos DOCX con SDK para agentes.
+- [AntV Infographic](https://github.com/antvis/Infographic): Framework para generar y renderizar infografías.
+- [Docling](https://github.com/docling-project/docling): Procesa documentos y los convierte en formatos adecuados para aplicaciones de IA.
+- [Scrapling](https://github.com/D4Vinci/Scrapling): Framework adaptable de extracción de contenido web, desde solicitudes individuales hasta rastreos completos.
 
 - [apkfile](https://github.com/david-lev/apkfile): Biblioteca Python para leer metadatos de paquetes Android y gestionar su instalación mediante ADB.
 - [Emojet](https://github.com/adamchainz/emojet): Biblioteca Python para convertir, buscar y contar emojis.
@@ -1309,6 +1321,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📚 DOCUMENTACIÓN UTIL
 
+- [Zalando RESTful API Guidelines](https://github.com/zalando/restful-api-guidelines): Directrices para diseñar APIs REST y eventos.
+
 - [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist): Lista de comprobación para el desarrollo web moderno.
 
 - [MADR](https://github.com/adr/madr): Formato Markdown para registrar decisiones de arquitectura.
@@ -1497,6 +1511,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Twenty](https://github.com/twentyhq/twenty): CRM abierto alternativo a Salesforce.
 
 - [Netdata](https://github.com/netdata/netdata): Plataforma de observabilidad de infraestructura y aplicaciones.
 - [Cycast](https://github.com/float64co/Cycast): Servidor de radio por Internet escrito en Python con optimizaciones en Cython.
