@@ -387,6 +387,11 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Maestro](https://github.com/mobile-dev-inc/maestro): Automatización de pruebas de extremo a extremo para aplicaciones móviles y web.
+- [Open Semantic Search](https://github.com/opensemanticsearch/open-semantic-search): Plataforma abierta de búsqueda semántica y análisis de colecciones documentales con OCR.
+- [OpenCLI](https://github.com/jackwener/opencli): Convierte sitios web en interfaces de línea de comandos para automatización mediante agentes.
+- [Pascal Editor](https://github.com/pascalorg/editor): Editor para crear y compartir proyectos arquitectónicos en 3D.
+
 - [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr): Grabador de pantalla para Linux.
 - [Peek](https://github.com/phw/peek): Grabador de pantalla para crear GIF animados. (Proyecto descontinuado).
 - [PWA Check](https://github.com/pwa-today/pwa-check): Comprueba automáticamente el estado de aplicaciones web progresivas.
