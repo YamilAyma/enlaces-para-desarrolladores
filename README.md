@@ -1548,6 +1548,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [AIUI](https://github.com/lspahija/AIUI): Plataforma para comunicación verbal bidireccional con IA.
+- [Anti-slop](https://github.com/miqdadbadjuber/anti-slop): Reglas de diseño para evitar interfaces genéricas generadas por agentes.
+- [AI Infra Guard](https://github.com/Tencent/AI-Infra-Guard): Plataforma de evaluación de seguridad de infraestructura, agentes y modelos de IA.
+- [ReactBench](https://github.com/millionco/reactbench): Evalúa agentes de programación mediante tareas realistas de React.
+- [Proliferate](https://github.com/proliferate-ai/proliferate): IDE local y en la nube para agentes.
+- [Maka](https://github.com/apache/maka): Asistente de IA de escritorio orientado al funcionamiento local.
+
 - [NAC](https://github.com/arcee-ai/nac): Entorno abierto de orquestación de agentes para tareas complejas y prolongadas, con una arquitectura de hilos y episodios.
 
 - [Basaran](https://github.com/hyperonym/basaran): API de generación de texto en streaming compatible con la API de completado de OpenAI para modelos Transformers.
