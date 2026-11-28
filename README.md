@@ -1554,6 +1554,20 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [Translate Book](https://github.com/deusyu/translate-book): Skill para traducir libros PDF, DOCX y EPUB mediante subagentes en paralelo.
+- [Agency Agents](https://github.com/msitarzewski/agency-agents): Colección de agentes especializados en distintos roles de desarrollo y producto.
+- [Stitch SDK](https://github.com/google-labs-code/stitch-sdk): Genera pantallas a partir de instrucciones de texto y extrae HTML y capturas mediante código.
+- [DeerFlow](https://github.com/bytedance/deer-flow): Entorno de agentes para investigación, programación y creación de contenido con memoria y subagentes.
+- [Skills Manager](https://github.com/xingkongliang/skills-manager): Aplicación de escritorio para organizar y sincronizar skills entre asistentes de programación.
+- [Chops](https://github.com/Shpigford/chops): Aplicación macOS para explorar, editar y gestionar skills de agentes.
+- [MagicSkills](https://github.com/Narwhal-Lab/MagicSkills): Convierte carpetas SKILL.md en capacidades reutilizables y componibles.
+- [GSAP Skills](https://github.com/greensock/gsap-skills): Skills oficiales para enseñar a agentes patrones de animación y uso de plugins de GSAP.
+- [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Agentes y flujos de trabajo organizados como un estudio de desarrollo de videojuegos.
+- [Claude Scholar](https://github.com/Galaxy-Dawn/claude-scholar): Asistente semiautomatizado para investigación académica y desarrollo de software.
+- [Agent Skill Creator](https://github.com/FrancyJGLisboa/agent-skill-creator): Convierte flujos de trabajo en skills reutilizables en distintos asistentes.
+- [SocratiCode](https://github.com/giancarloerra/SocratiCode): Análisis local de bases de código con búsqueda semántica y grafos de dependencias.
+- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC): Entorno de aprendizaje interactivo basado en múltiples agentes.
+
 - [Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp): Servidor MCP local o remoto para consultar propiedades, métricas e informes de Google Analytics mediante agentes.
 
 - [AIUI](https://github.com/lspahija/AIUI): Plataforma para comunicación verbal bidireccional con IA.
