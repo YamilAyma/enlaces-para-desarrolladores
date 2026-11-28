@@ -218,6 +218,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### APIs:
 
+- [Cat as a Service](https://cataas.com/): API REST para obtener imágenes de gatos.
+
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs): API REST para obtener transcripciones de videos de YouTube con marcas de tiempo, idiomas de subtítulos, búsqueda de videos y listados de canales y listas de reproducción, con especificación OpenAPI, SDKs para Python y Node.js y un servidor MCP para agentes de IA. Cuenta gratuita con 100 créditos; planes de pago desde 5 USD al mes.
 
 - [SiftingIO](https://sifting.io/docs): API de datos de mercado en tiempo real por REST y WebSocket, con datos históricos por REST para acciones y ETF de EE. UU., divisas, materias primas y criptomonedas. Requiere una clave; el plan gratuito tiene límites y es para uso interno no comercial.
@@ -389,6 +391,13 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [Arid](https://github.com/sponge-b0b/arid): Detector de código Python duplicado escrito en Rust.
+- [Matchify](https://github.com/15r10nk/matchify): Convierte estructuras if-else en sentencias match.
+- [Pyrig](https://github.com/Winipedia/pyrig): Automatiza la configuración, desarrollo y mantenimiento de proyectos Python.
+- [Fail2ban](https://github.com/fail2ban/fail2ban): Bloquea hosts que provocan repetidos errores de autenticación.
+- [Vite+](https://github.com/voidzero-dev/vite-plus): Cadena de herramientas unificada para gestionar runtime, paquetes y desarrollo frontend.
+- [JSON Crack](https://github.com/AykutSarac/jsoncrack.com): Visualiza JSON, YAML, XML y CSV como grafos interactivos.
 
 - [Icon Creator](https://iconcreator.dev/): Personaliza iconos de bibliotecas existentes y expórtalos en SVG o PNG.
 - [SocialSizes](https://socialsizes.io/#facebook): Guía de tamaños de imágenes y vídeos para redes sociales con plantillas descargables.
@@ -943,6 +952,14 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [apkfile](https://github.com/david-lev/apkfile): Biblioteca Python para leer metadatos de paquetes Android y gestionar su instalación mediante ADB.
+- [Emojet](https://github.com/adamchainz/emojet): Biblioteca Python para convertir, buscar y contar emojis.
+- [num2words](https://github.com/savoirfairelinux/num2words): Convierte números en palabras.
+- [Celld](https://github.com/denoland/celld): Implementación autoalojada y distribuida de Durable Objects.
+- [pyhctsa](https://github.com/DynamicsAndNeuralSystems/pyhctsa): Extracción de características de series temporales en Python.
+- [Flet](https://github.com/flet-dev/flet): Construye aplicaciones web, móviles y de escritorio en Python.
+- [Oxyde ORM](https://github.com/mr-fatalyst/oxyde): ORM asíncrono y tipado para Python basado en Pydantic y un núcleo Rust.
+
 - [Text Effects](https://text-effects.colorion.co/): Colección de efectos animados de texto en CSS puro, sin dependencias.
 - [Motion Primitives](https://github.com/ibelick/motion-primitives): Kit de componentes animados y personalizables de código abierto.
 - [Open Props](https://github.com/argyleink/open-props): Propiedades personalizadas CSS para construir diseños adaptables y coherentes.
@@ -1480,6 +1497,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Netdata](https://github.com/netdata/netdata): Plataforma de observabilidad de infraestructura y aplicaciones.
+- [Cycast](https://github.com/float64co/Cycast): Servidor de radio por Internet escrito en Python con optimizaciones en Cython.
 
 - [Job Ops](https://github.com/DaKheera47/job-ops): Sistema autoalojado para organizar, seguir y analizar postulaciones laborales.
 
