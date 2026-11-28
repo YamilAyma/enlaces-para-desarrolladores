@@ -388,7 +388,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 ### 🛠️ HERRAMIENTAS:
 
 - [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr): Grabador de pantalla para Linux.
-- [Peek](https://github.com/phw/peek): Grabador de pantalla para crear GIF animados.
+- [Peek](https://github.com/phw/peek): Grabador de pantalla para crear GIF animados. (Proyecto descontinuado).
 - [PWA Check](https://github.com/pwa-today/pwa-check): Comprueba automáticamente el estado de aplicaciones web progresivas.
 - [Shadscan](https://github.com/TheOrcDev/shadscan): Auditorías deterministas de interfaces shadcn desde terminal, CI y agentes.
 - [Pipenet](https://github.com/punkpeye/pipenet): Expone servidores locales a Internet.
@@ -1438,6 +1438,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [BookOrbit](https://github.com/bookorbit/bookorbit): Biblioteca autoalojada para libros electrónicos, PDF, audiolibros y cómics con sincronización del progreso de lectura.
+
 - [Password Pusher](https://github.com/pglombardo/PasswordPusher): Comparte información sensible mediante enlaces con caducidad y registros de auditoría.
 - [rsnapshot](https://github.com/rsnapshot/rsnapshot): Copias de seguridad basadas en rsync.
 - [Kopia](https://github.com/kopia/kopia): Copias incrementales multiplataforma con cifrado, compresión y deduplicación.
@@ -1551,6 +1553,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp): Servidor MCP local o remoto para consultar propiedades, métricas e informes de Google Analytics mediante agentes.
 
 - [AIUI](https://github.com/lspahija/AIUI): Plataforma para comunicación verbal bidireccional con IA.
 - [Anti-slop](https://github.com/miqdadbadjuber/anti-slop): Reglas de diseño para evitar interfaces genéricas generadas por agentes.
