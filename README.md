@@ -387,6 +387,14 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr): Grabador de pantalla para Linux.
+- [Peek](https://github.com/phw/peek): Grabador de pantalla para crear GIF animados.
+- [PWA Check](https://github.com/pwa-today/pwa-check): Comprueba automáticamente el estado de aplicaciones web progresivas.
+- [Shadscan](https://github.com/TheOrcDev/shadscan): Auditorías deterministas de interfaces shadcn desde terminal, CI y agentes.
+- [Pipenet](https://github.com/punkpeye/pipenet): Expone servidores locales a Internet.
+- [ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI): Editor de vídeo en el navegador con ffmpeg.wasm y procesamiento local.
+- [M3E Canvas](https://github.com/lnkiai/m3e-canvas): Boceta interfaces Material 3 Expressive y genera instrucciones para agentes de programación.
+
 - [vphone-cli](https://github.com/Lakr233/vphone-cli): Herramienta para ejecutar un iPhone virtual en Mac con Apple Silicon.
 
 - [Linecast](https://github.com/ashuttl/linecast): Consulta meteorología, luz solar, mareas, radar, luna y mapas desde la terminal.
