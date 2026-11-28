@@ -926,6 +926,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [audio](https://github.com/raphaelsalaja/audio): Síntesis declarativa de audio para la web.
+- [dsssp](https://github.com/numberonebot/dsssp): Biblioteca React para visualizar ecualizadores y filtros de audio.
+- [d3-maps](https://github.com/souljorje/d3-maps): Componentes de mapas SVG interactivos para React y Vue basados en D3.
+
 - [Extend UI](https://github.com/extend-hq/ui): Componentes personalizables para visualizar PDF, DOCX y XLSX, gestionar archivos y mostrar citas documentales, disponibles mediante el registro de shadcn/ui.
 
 - [TurboKV](https://github.com/kingroryg/turbokv): Almacén embebido de clave-valor para Rust.
