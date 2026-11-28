@@ -237,6 +237,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [FlightScnr Pi](https://github.com/yashmulgaonkar/FlightScnr_Pi): Radar de escritorio para visualizar aeronaves y embarcaciones en tiempo real mediante Raspberry Pi y una pantalla circular.
+
 - [Microduck RL](https://github.com/pollen-robotics/microduck_rl): Entornos de entrenamiento por refuerzo para Microduck.
 - [svelteesp32](https://github.com/BCsabaEngine/svelteesp32): Empaqueta aplicaciones Svelte, React, Angular o Vue en una cabecera C++ para servirlas desde ESP32 o ESP8266.
 
@@ -384,6 +386,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [vphone-cli](https://github.com/Lakr233/vphone-cli): Herramienta para ejecutar un iPhone virtual en Mac con Apple Silicon.
 
 - [Linecast](https://github.com/ashuttl/linecast): Consulta meteorología, luz solar, mareas, radar, luna y mapas desde la terminal.
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager): Gestor de archivos de código abierto para Windows y Linux.
@@ -913,6 +917,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [Extend UI](https://github.com/extend-hq/ui): Componentes personalizables para visualizar PDF, DOCX y XLSX, gestionar archivos y mostrar citas documentales, disponibles mediante el registro de shadcn/ui.
 
 - [TurboKV](https://github.com/kingroryg/turbokv): Almacén embebido de clave-valor para Rust.
 
@@ -1520,6 +1526,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [NAC](https://github.com/arcee-ai/nac): Entorno abierto de orquestación de agentes para tareas complejas y prolongadas, con una arquitectura de hilos y episodios.
 
 - [Basaran](https://github.com/hyperonym/basaran): API de generación de texto en streaming compatible con la API de completado de OpenAI para modelos Transformers.
 - [Chatpad](https://github.com/deiucanta/chatpad): Interfaz de usuario para ChatGPT.
