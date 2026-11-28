@@ -15,6 +15,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📦 PACKS (Colección de recursos, prepara tiempo libre si quieres profundizar)
 
+- [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders): Recursos prácticos de marketing para conseguir los primeros usuarios de productos digitales.
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps): Colección de aplicaciones ejecutables de agentes y RAG para explorar y adaptar.
+
 - [shaper](https://github.com/taleshape-com/shaper): Plataforma para visualizar y compartir datos mediante consultas SQL con DuckDB.
 - [ML Visualized](https://ml-visualized.com/#): Guía visual e interactiva para aprender conceptos de Machine Learning.
 - [Hookcn](https://github.com/strlrd-29/hookcn): Colección extensa de hooks personalizados para React.
