@@ -237,6 +237,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Microduck RL](https://github.com/pollen-robotics/microduck_rl): Entornos de entrenamiento por refuerzo para Microduck.
+- [svelteesp32](https://github.com/BCsabaEngine/svelteesp32): Empaqueta aplicaciones Svelte, React, Angular o Vue en una cabecera C++ para servirlas desde ESP32 o ESP8266.
+
 - [Framework Benchmarks](https://github.com/lissy93/framework-benchmarks): Una misma aplicación implementada en distintos frameworks frontend para comparar rendimiento.
 - [Fugleramme](https://github.com/arnegiacomo/fugleramme): Proyecto de marco de tinta electrónica con Raspberry Pi y detección de aves mediante audio.
 
@@ -381,6 +384,11 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [Linecast](https://github.com/ashuttl/linecast): Consulta meteorología, luz solar, mareas, radar, luna y mapas desde la terminal.
+- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager): Gestor de archivos de código abierto para Windows y Linux.
+- [PeaZip](https://github.com/peazip/PeaZip): Gestor multiplataforma de archivos comprimidos con soporte de cifrado.
+- [Blaze](https://github.com/blenderskool/blaze): Aplicación web progresiva para compartir archivos mediante WebTorrent y WebSockets.
 
 - [Knap](https://github.com/obsidianmd/knap): Lenguaje de plantillas para convertir datos a Markdown.
 - [Atlas](https://github.com/pacifio/atlas): Control de versiones para coordinar agentes de programación y consultar sus cambios.
@@ -906,6 +914,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [TurboKV](https://github.com/kingroryg/turbokv): Almacén embebido de clave-valor para Rust.
+
 - [Babylon.js](https://github.com/BabylonJS/Babylon.js): Motor abierto de videojuegos y renderizado en JavaScript.
 - [Vento](https://github.com/ventojs/vento): Motor de plantillas ligero para Deno, Node.js, Bun y navegadores.
 - [vgpu](https://github.com/vercel-labs/vgpu): Biblioteca modular WebGPU para shaders, escenas 3D, tensores y visualización matemática.
@@ -1410,6 +1420,21 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [NetAlertX](https://github.com/netalertx/NetAlertX): Visibilidad centralizada de redes y detección continua de dispositivos y cambios.
+- [Cloud in a Bottle](https://github.com/cloud-in-a-bottle/cloud-in-a-bottle): Despliega y comparte aplicaciones web en un servidor bajo tu control.
+- [Securo](https://github.com/securo-finance/securo): Gestor de finanzas personales de código abierto y autoalojable.
+- [Lynx](https://github.com/Lynx-Shortener/Lynx): Acortador de enlaces construido con la pila MEVN.
+- [Leaf](https://github.com/kyoheiu/leaf): Aplicación web autoalojable para guardar lecturas pendientes.
+- [Forte](https://github.com/kaangiray26/forte): Plataforma autoalojada de música en streaming.
+- [Chat Desk](https://github.com/omegaui/chat_desk): Aplicación de chat de escritorio autoalojada escrita en Flutter.
+- [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md): Tablero de gestión de tareas autoalojado basado en archivos Markdown.
+- [Docspell](https://github.com/eikek/docspell): Organiza documentos procedentes de escáneres, correos y otras fuentes.
+- [Huntly](https://github.com/lcomplete/huntly): Centro de información personal asistido por IA.
+- [Flatnotes](https://github.com/Dullage/flatnotes): Aplicación de notas autoalojada que almacena archivos Markdown sin base de datos.
+- [Automatisch](https://github.com/automatisch/automatisch): Alternativa de código abierto a Zapier para automatizar flujos de trabajo.
+- [What's Up Docker](https://github.com/getwud/wud): Herramienta para mantener contenedores actualizados.
+- [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin): Interfaz web de administración para PowerDNS.
+
 - [Zenex CMS](https://github.com/raulcanodev/zenex-cms): CMS minimalista para blogs independientes.
 - [Alien](https://github.com/alienplatform/alien): Infraestructura para gestionar servicios autoalojados.
 
@@ -1495,6 +1520,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [Basaran](https://github.com/hyperonym/basaran): API de generación de texto en streaming compatible con la API de completado de OpenAI para modelos Transformers.
+- [Chatpad](https://github.com/deiucanta/chatpad): Interfaz de usuario para ChatGPT.
 
 - [SGLang](https://github.com/sgl-project/sglang): Framework de alto rendimiento para servir modelos de lenguaje y multimodales.
 - [PRAXIST](https://github.com/sapientinc/PRAXIST): Sistema de investigación autónoma orientado a tareas medibles y ejecutables por ordenador.
