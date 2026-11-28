@@ -196,6 +196,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📄 LISTAS
 
+- [ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes): Recopilación de extensiones de Chrome con guías en chino.
+
 - [Tech OA & Interview Questions](https://github.com/perixtar/Tech-OA-Interview-Questions): Recopilación de ejercicios de evaluaciones técnicas y entrevistas.
 
 - [Startups Graveyard](https://www.loot-drop.io/): Repositorio interactivo de startups que fallaron y las lecciones aprendidas.
@@ -391,6 +393,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Cliente alternativo para GeForce NOW.
 
 - [Handy](https://github.com/cjpais/Handy): Aplicación extensible de transcripción de voz a texto que funciona sin conexión.
 - [Noodles](https://github.com/unslop-xyz/noodles): Genera diagramas interactivos para comprender el funcionamiento de una base de código.
@@ -1634,6 +1638,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Qwen](https://chat.qwen.ai/): Familia de modelos de lenguaje avanzados desarrollados por Alibaba Cloud.
 
 #### ✨ Herramientas IA
+
+- [AgentSys](https://github.com/agent-sh/agentsys): Colección de plugins, agentes y skills para automatizar tareas de desarrollo.
+- [OpenRAG](https://github.com/langflow-ai/openrag): Plataforma RAG basada en Langflow, Docling y OpenSearch.
+- [Edit Banana](https://github.com/BIT-DataLab/Edit-Banana): Framework para convertir representaciones estadísticas en formatos editables.
+- [Paper2Poster](https://github.com/Paper2Poster/Paper2Poster): Sistema multiagente abierto para generar pósteres a partir de artículos científicos.
+- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored): Aplicación de escritorio para ejecutar localmente chat, generación de imágenes y vídeo y agentes de programación.
 
 - [AG Kit](https://github.com/vudovn/ag-kit): Kit de ingeniería de agentes para Google Antigravity con reglas, skills, memoria persistente y orquestación.
 
