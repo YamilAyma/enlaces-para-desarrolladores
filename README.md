@@ -892,6 +892,16 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Shark UI](https://github.com/sharkui-inc/shark-ui): Componentes de interfaz construidos sobre Ark UI.
+- [Jelly UI](https://github.com/jelly-org/ui): Componentes táctiles con formularios nativos y navegación mediante teclado.
+- [Neonblade UI](https://github.com/vprix21/neonblade-ui): Biblioteca React de componentes con estética futurista y neón.
+- [Vuzeno](https://github.com/fontanaen/vuzeno): Sistema de diseño Vue basado en Ark UI y Tailwind CSS.
+- [Cult UI](https://github.com/nolly-studio/cult-ui): Componentes Tailwind CSS compatibles con shadcn/ui para copiar y pegar.
+- [Spell UI](https://github.com/xxtomm/spell-ui): Colección de componentes React reutilizables.
+- [useLayouts](https://github.com/iurvish/uselayouts): Componentes React animados y microinteracciones con Framer Motion y Tailwind CSS.
+- [Loading](https://github.com/jakubkrehel/loading): Biblioteca ligera de indicadores de carga para React.
+- [Bencho](https://bencho.dev/): Biblioteca de bloques interactivos de interfaz que se pueden explorar y personalizar.
+
 - [eepp](https://github.com/spartanj/eepp): Framework multiplataforma para videojuegos y aplicaciones con interfaces gráficas.
 - [ObsidianUI](https://github.com/Atharvsinh-codez/ObsidianUI): Biblioteca de componentes React y Tailwind CSS.
 - [Skiper UI](https://skiper-ui.com/): Componentes para Next.js compatibles con el ecosistema shadcn/ui.
@@ -1150,6 +1160,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🧩 PLANTILLAS Y EJEMPLOS:
 
+- [ScrewFast](https://github.com/mearashadowfax/ScrewFast): Plantilla Astro de código abierto con componentes Tailwind CSS.
+
 - [Shadcn Dashboard Landing Template](https://github.com/shadcnstore/shadcn-dashboard-landing-template): Una plantilla de página de aterrizaje (landing page) profesional y moderna para dashboards, construida con Shadcn UI.
 - [Shadcn Admin Kit](https://marmelab.com/shadcn-admin-kit/): Un kit de herramientas completo para construir dashboards administrativos elegantes utilizando Shadcn UI.
 - [Next.js Commerce (Bagisto)](https://github.com/bagisto/nextjs-commerce): Una potente solución de comercio electrónico de código abierto construida con Next.js y Bagisto para experiencias de compra ultrarrápidas.
@@ -1181,6 +1193,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
 
 ### 📚 DOCUMENTACIÓN UTIL
+
+- [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist): Lista de comprobación para el desarrollo web moderno.
 
 - [MADR](https://github.com/adr/madr): Formato Markdown para registrar decisiones de arquitectura.
 
@@ -1260,6 +1274,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [wtfpython](https://github.com/satwikkansal/wtfpython): Una fascinante y educativa colección de fragmentos de código e incongruencias de Python diseñada para explorar el funcionamiento interno del lenguaje y desmitificar comportamientos inesperados.
 
 ### 🔠 TIPOGRAFIAS:
+
+- [type.lol](https://type.lol/): Directorio de fundiciones tipográficas independientes, tipografías y diseñadores.
 
 - [ShowFont](https://www.showfont.net/): Herramienta para previsualizar y descargar fuentes gratuitas con un enfoque en la legibilidad.
 - [AnnotationMono](https://qwerasd205.github.io/AnnotationMono/): Fuente monoespaciada diseñada específicamente para anotar y comentar código de forma clara.
@@ -1636,6 +1652,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [Designeer](https://designeer.xyz/): Colección curada de interfaces, sistemas de diseño, componentes e inspiración.
+- [Book of Shapes](https://bookofshapes.com/): Galería de patrones generativos personalizables y descargables.
 
 - [Whatships](https://whatships.com/): Directorio curado de vídeos de lanzamiento, demostraciones y recorridos de productos.
 
