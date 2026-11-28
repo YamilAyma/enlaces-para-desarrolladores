@@ -1480,6 +1480,17 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [pg-jev](https://github.com/realZachi/pg-jev): Extensión PostgreSQL para consultar tablas mediante lenguaje natural.
+- [AX](https://github.com/google/ax): Runtime abierto de orquestación de agentes.
+- [Reef](https://github.com/Human-Agent-Society/reef): Infraestructura de aprendizaje continuo para agentes.
+- [DeepTeam](https://github.com/confident-ai/deepteam): Framework para evaluar la seguridad de modelos de lenguaje y agentes mediante red teaming.
+- [UI Skills](https://github.com/ibelick/ui-skills): Instrucciones para agentes especializados en diseño de interfaces.
+- [px0](https://github.com/px0-ai/px0): Infraestructura abierta para versionar y gestionar prompts en producción.
+- [iFixAi](https://github.com/ifixai-ai/iFixAi): Herramienta de diagnóstico de comportamientos problemáticos de modelos de IA.
+- [Astro WebMCP](https://github.com/fabricioctelles/astro-webmcp): Integración Astro que expone contenido web a agentes mediante WebMCP.
+- [ARTEMIS](https://github.com/google/artemis): Automatización de flujos Android mediante instrucciones en lenguaje natural.
+- [Agent Native](https://github.com/BuilderIO/agent-native): Framework para crear aplicaciones diseñadas para integrar agentes.
+
 - [Kotaemon](https://github.com/Cinnamon/kotaemon): Herramienta RAG de código abierto para conversar con documentos.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai): Rastreador y extractor de contenido web orientado a modelos de lenguaje.
 - [Vane](https://github.com/ItzCrazyKns/Vane): Motor de respuestas basado en inteligencia artificial.
@@ -1624,6 +1635,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [ai-photo-to-video-prompt-recipes](https://siuserxiaowei.github.io/ai-photo-to-video-prompt-recipes/es/): Guía interactiva de código abierto (MIT) en español con benchmark de 480 pruebas y 12 recetas de prompts en 2 pasos (Nano Banana 2 + Kling 2.5 Turbo) para animar fotos en video sin deformar rostros ni vehículos.
 
 #### 🧠 Modelos y Datos
+
+- [Kev](https://github.com/jaredpalmer/kev): Familia de modelos pequeños de decisión basados en Qwen3.5.
+- [OpenArch](https://github.com/anuj0456/OpenArch): Implementaciones educativas en PyTorch de arquitecturas modernas de modelos de lenguaje.
 
 - [Chemprop](https://github.com/chemprop/chemprop): Redes neuronales de paso de mensajes para predecir propiedades moleculares.
 - [Models.dev](https://github.com/anomalyco/models.dev): Base de datos abierta de modelos de inteligencia artificial.
