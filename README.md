@@ -1426,6 +1426,19 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [Password Pusher](https://github.com/pglombardo/PasswordPusher): Comparte información sensible mediante enlaces con caducidad y registros de auditoría.
+- [rsnapshot](https://github.com/rsnapshot/rsnapshot): Copias de seguridad basadas en rsync.
+- [Kopia](https://github.com/kopia/kopia): Copias incrementales multiplataforma con cifrado, compresión y deduplicación.
+- [Borg](https://github.com/borgbackup/borg): Archivador con deduplicación, compresión y cifrado autenticado.
+- [Restic](https://github.com/restic/restic): Programa de copias de seguridad eficiente y cifrado.
+- [Duplicati](https://github.com/duplicati/duplicati): Copias de seguridad cifradas en almacenamiento en la nube.
+- [Paperless AI](https://github.com/clusterzx/paperless-ai): Analiza y etiqueta documentos de Paperless-ngx mediante modelos de IA.
+- [Pangolin](https://github.com/fosrl/pangolin): VPN y proxy inverso tunelizado basado en WireGuard con control de identidad.
+- [Zoraxy](https://github.com/tobychui/zoraxy): Proxy inverso HTTP y herramienta de reenvío escrita en Go.
+- [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin): Software para alojar servidores de Minecraft.
+- [Eigenfocus](https://github.com/Eigenfocus/eigenfocus): Herramienta de gestión de proyectos.
+- [ByteStash](https://github.com/jordan-dalby/ByteStash): Almacenamiento de fragmentos de código con React y Node.js.
+
 - [NetAlertX](https://github.com/netalertx/NetAlertX): Visibilidad centralizada de redes y detección continua de dispositivos y cambios.
 - [Cloud in a Bottle](https://github.com/cloud-in-a-bottle/cloud-in-a-bottle): Despliega y comparte aplicaciones web en un servidor bajo tu control.
 - [Securo](https://github.com/securo-finance/securo): Gestor de finanzas personales de código abierto y autoalojable.
