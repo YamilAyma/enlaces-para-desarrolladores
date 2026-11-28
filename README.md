@@ -1429,6 +1429,21 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [Kotaemon](https://github.com/Cinnamon/kotaemon): Herramienta RAG de código abierto para conversar con documentos.
+- [Crawl4AI](https://github.com/unclecode/crawl4ai): Rastreador y extractor de contenido web orientado a modelos de lenguaje.
+- [Vane](https://github.com/ItzCrazyKns/Vane): Motor de respuestas basado en inteligencia artificial.
+- [Oh My Mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid): Convierte bases de código en diagramas de arquitectura navegables con Claude Code.
+- [OpenUI](https://github.com/thesysdev/openui): Estándar abierto para interfaces de usuario generativas.
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft): Recetas de escenas y plantillas de vídeo con Remotion para agentes de programación.
+- [SwiftUI Agent Skill](https://github.com/twostraws/SwiftUI-Agent-Skill): Instrucciones especializadas en SwiftUI para agentes de programación.
+- [LiteLLM](https://github.com/BerriAI/litellm): Pasarela para APIs de modelos de lenguaje con seguimiento de costes, balanceo y registros.
+- [LocalMode](https://github.com/LocalMode-AI/LocalMode): Kit para construir aplicaciones de IA que funcionan localmente en el navegador.
+- [Data Formulator](https://github.com/microsoft/data-formulator): Sistema interactivo para explorar y visualizar datos con asistencia de IA.
+- [VueUse Skills](https://github.com/vueuse/skills): Instrucciones para agentes de programación especializadas en VueUse.
+- [Knowledge Agent Template](https://github.com/vercel-labs/knowledge-agent-template): Plantilla para agentes de IA basados en archivos y bases de conocimiento.
+- [Hallmark](https://github.com/Nutlope/hallmark): Instrucciones de diseño para evitar interfaces genéricas generadas por agentes.
+- [Jakub Krehel Skills](https://github.com/jakubkrehel/skills): Colección de instrucciones para agentes orientadas a la construcción de interfaces.
+
 - [brownies](https://github.com/franciscop/brownies): Gestor ligero de almacenamiento local, de sesión y cookies con suscripción a eventos en tiempo real.
 - [loopx](https://github.com/loopx-project/loopx): Kernel de estado ligero para la gestión de bucles y flujos con equipos de agentes de IA.
 - [esp32-ai](https://github.com/slvDev/esp32-ai): Repositorio y proyecto de código abierto para desarrollo de IA en ESP32.
@@ -1558,6 +1573,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [ai-photo-to-video-prompt-recipes](https://siuserxiaowei.github.io/ai-photo-to-video-prompt-recipes/es/): Guía interactiva de código abierto (MIT) en español con benchmark de 480 pruebas y 12 recetas de prompts en 2 pasos (Nano Banana 2 + Kling 2.5 Turbo) para animar fotos en video sin deformar rostros ni vehículos.
 
 #### 🧠 Modelos y Datos
+
+- [Chemprop](https://github.com/chemprop/chemprop): Redes neuronales de paso de mensajes para predecir propiedades moleculares.
+- [Models.dev](https://github.com/anomalyco/models.dev): Base de datos abierta de modelos de inteligencia artificial.
 
 - [rgpu](https://github.com/ymcrcat/rgpu): Ejecuta operaciones de PyTorch y almacena tensores en una GPU remota desde un equipo local.
 - [openTPU](https://github.com/FeSens/openTPU): Proyecto de acelerador de IA abierto que incluye RTL, ISA, simulador, compilador y perfilador.
