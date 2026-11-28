@@ -15,6 +15,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📦 PACKS (Colección de recursos, prepara tiempo libre si quieres profundizar)
 
+- [UI Skills Directory](https://www.ui-skills.com/): Directorio de skills de accesibilidad, movimiento y calidad de interfaces.
+- [VibePrompt](https://vibeprompts.dev/): Colección de prompts de diseño de interfaces y ejemplos Tailwind CSS.
+
 - [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders): Recursos prácticos de marketing para conseguir los primeros usuarios de productos digitales.
 - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps): Colección de aplicaciones ejecutables de agentes y RAG para explorar y adaptar.
 
@@ -397,6 +400,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [Persona](https://github.com/xikhar/persona): Personaje visual de escritorio que acompaña experiencias de conversación por voz.
 
 - [Jinx](https://github.com/gdmcdonald/jinx): Acortador y directorio estático de enlaces sin servidor ni base de datos.
 - [dbt Charts](https://github.com/dbt-labs/dbt-charts): Genera paneles interactivos mediante definiciones YAML y consultas SQL; en beta.
@@ -1693,6 +1698,26 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
+- [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
+- [Fast Jev Compaction](https://github.com/tamaratran/fast-jev-compaction): Plugin de compactación de contexto para Claude Code que conserva resultados relevantes.
+- [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast): Proyecto de agente web orientado a reducir latencia y coste.
+- [AI Job Search](https://github.com/MadsLorentzen/ai-job-search): Flujo de trabajo para analizar ofertas, adaptar currículos y preparar entrevistas con Claude Code.
+- [TrueForge](https://github.com/truefoundry/trueforge): Runtime abierto para convertir modelos de lenguaje en agentes.
+- [Godogen](https://github.com/htdt/godogen): Automatización de desarrollo de videojuegos con Godot, Bevy y agentes de programación.
+- [Archify](https://github.com/tt-a1i/archify): Skill para generar diagramas de arquitectura exportables en formatos de imagen.
+- [Dev Browser](https://github.com/SawyerHood/dev-browser): Skill para incorporar navegación web a agentes de programación.
+- [Game Development Agent Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Colección de skills de desarrollo de videojuegos para distintos motores.
+- [Cloudflare OS](https://github.com/cloudflare/cloudflare-os): Espacio de trabajo para agentes basado en Cloudflare Workers.
+- [Centaur](https://github.com/paradigmxyz/centaur): Entorno colaborativo y autoalojado para agentes.
+- [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard): Proyecto defensivo de OWASP contra la manipulación de memoria y contexto de agentes.
+- [Ego Lite](https://github.com/citrolabs/ego-lite): Navegador orientado al trabajo paralelo entre personas y agentes.
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design): Skill para crear diagramas editoriales con HTML y SVG.
+- [Soup](https://github.com/MakazhanAlpamys/Soup): Flujo de trabajo para ajustar modelos de lenguaje mediante configuración.
+- [Paper2Any](https://github.com/OpenDCAI/Paper2Any): Genera figuras de investigación, diagramas y diapositivas editables a partir de textos.
+- [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers): Convierte documentación, repositorios y PDF en skills para agentes.
+- [MiroFish](https://github.com/666ghj/MiroFish): Motor experimental de simulación y predicción mediante inteligencia de enjambre.
+
 - [T3 Code](https://github.com/pingdotgg/t3code): Interfaz abierta para controlar agentes de programación locales desde escritorio, web y móvil.
 - [Angular Skills](https://github.com/angular/skills): Skills oficiales para generar aplicaciones Angular siguiendo prácticas y patrones modernos.
 
@@ -1900,6 +1925,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### 🧠 Modelos y Datos
 
+- [Laya MLX](https://github.com/mizorewww/laya-mlx): Runtime MLX nativo para modelos de decisión tipados.
+- [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS): Modelo de síntesis de voz y adaptación con muestras de audio; utilizar voces con autorización.
+- [SGLang Omni](https://github.com/sgl-project/sglang-omni): Infraestructura de inferencia para modelos de voz, síntesis y reconocimiento de audio.
+
 - [GLM-OCR](https://github.com/zai-org/GLM-OCR): Modelo multimodal de reconocimiento óptico de caracteres para documentos complejos, tablas y fórmulas.
 
 - [Kev](https://github.com/jaredpalmer/kev): Familia de modelos pequeños de decisión basados en Qwen3.5.
@@ -1950,6 +1979,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 
 ### 💫 INSPIRACIÓN
+
+- [Skillry AI Videos](https://skillry.dev/ai-videos/opus-5-5): Galería de vídeos generados con IA y ejemplos de prompts de creación.
 
 - [Cue](https://www.cuedesign.space/): Colección comercial de referencias de componentes y prompts para diseño de interfaces.
 - [Dribbble](https://dribbble.com/): Comunidad y galería de trabajos de diseño visual.
