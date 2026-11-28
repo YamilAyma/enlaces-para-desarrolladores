@@ -926,6 +926,11 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Forui](https://github.com/duobaseio/forui): Biblioteca de componentes de interfaz para Flutter.
+- [OpenDataLoader PDF](https://github.com/opendataloader-project/opendataloader-pdf): Analizador abierto de PDF para extracción de datos y automatización de accesibilidad.
+- [Doctra](https://github.com/AdemBoukhris457/Doctra): Herramienta para analizar documentos y extraer su contenido.
+- [gofakes3](https://github.com/johannesboyne/gofakes3): Implementación simulada de almacenamiento S3 para pruebas locales.
+
 - [audio](https://github.com/raphaelsalaja/audio): Síntesis declarativa de audio para la web.
 - [dsssp](https://github.com/numberonebot/dsssp): Biblioteca React para visualizar ecualizadores y filtros de audio.
 - [d3-maps](https://github.com/souljorje/d3-maps): Componentes de mapas SVG interactivos para React y Vue basados en D3.
