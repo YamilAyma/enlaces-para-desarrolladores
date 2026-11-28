@@ -1650,6 +1650,9 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [T3 Code](https://github.com/pingdotgg/t3code): Interfaz abierta para controlar agentes de programación locales desde escritorio, web y móvil.
+- [Angular Skills](https://github.com/angular/skills): Skills oficiales para generar aplicaciones Angular siguiendo prácticas y patrones modernos.
+
 - [AgentSys](https://github.com/agent-sh/agentsys): Colección de plugins, agentes y skills para automatizar tareas de desarrollo.
 - [OpenRAG](https://github.com/langflow-ai/openrag): Plataforma RAG basada en Langflow, Docling y OpenSearch.
 - [Edit Banana](https://github.com/BIT-DataLab/Edit-Banana): Framework para convertir representaciones estadísticas en formatos editables.
