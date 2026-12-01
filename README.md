@@ -1722,6 +1722,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
 - [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
+- [Kite](https://kite.new/): Herramienta de diseño de interfaces compartida entre tu equipo y tus agentes de IA mediante un servidor MCP alojado; exporta a HTML, React o Tailwind.
 - [Fast Jev Compaction](https://github.com/tamaratran/fast-jev-compaction): Plugin de compactación de contexto para Claude Code que conserva resultados relevantes.
 - [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast): Proyecto de agente web orientado a reducir latencia y coste.
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search): Flujo de trabajo para analizar ofertas, adaptar currículos y preparar entrevistas con Claude Code.
