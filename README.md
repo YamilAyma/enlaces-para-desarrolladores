@@ -144,7 +144,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Awesome Shadcn UI](https://shadcn.batchtool.com/components): Explorador y generador de componentes basados en el ecosistema Shadcn.
 - [Dev Fonts](https://devfonts.gafi.dev/): Herramienta para previsualizar y elegir las mejores tipografías para desarrollo.
 - [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents): Repositorio dedicado a la investigación y desarrollo de agentes de IA generativa.
-- [404 Design](https://www.404s.design/): Galería de inspiración enfocada exclusivamente en diseños creativos de páginas de error 404.
+- [404 Design](https://404s.design/): Galería de inspiración enfocada exclusivamente en diseños creativos de páginas de error 404.
 - [LLM Engineer Toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit): Recopilación masiva de más de 120 librerías para ingeniería de LLMs, incluyendo RAG, agentes, fine-tuning y evaluación.
 - [Free For Dev](https://free-for.dev/#/): Lista masiva de servicios y herramientas gratuitas para desarrolladores (Saas, Paas, etc).
 - [Svgl](https://svgl.app/): Repositorio de logos de tecnologías y marcas en formato SVG de alta calidad.
@@ -327,7 +327,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [SEO Audit Skill](https://github.com/seo-skills/seo-audit-skill): Una completa herramienta de línea de comandos para auditorías SEO con 108 reglas de auditoría en 12 categorías. Analiza cualquier sitio web para detectar las mejores prácticas de SEO, Core Web Vitals, encabezados de seguridad, datos estructurados, accesibilidad y mucho más
 - [Crashcat](https://github.com/isaac-mason/crashcat): Motor de física para JavaScript, diseñado para juegos, simulaciones y sitios web creativos.
 - [PayKit](https://paykit.sh/): El primer framework de facturación para TypeScript que gestiona planes, Stripe y webhooks directamente desde el código.
-- [Geo Content Writer](https://github.com/dageno-agents/geo-content-writer): Sistema de producción de contenido GEO/SEO basado en backlog que convierte oportunidades de prompts en artículos optimizados.
 - [OpenClaw](https://github.com/openclaw/openclaw): Asistente de IA residente con memoria persistente nativa que permite mantener el contexto detallado entre sesiones de trabajo.
 - [OpenCLI-RS Skill](https://github.com/nashsu/autocli-skill): Herramienta avanzada de crawling para agentes de IA que permite extraer datos estructurados de más de 55 fuentes (X, Reddit, etc.).
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent): Framework de agentes de IA de Nous Research diseñado para evolucionar y adaptarse dinámicamente según el uso del desarrollador.
@@ -1260,7 +1259,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [LunarUI](https://lunarui.dev/): Biblioteca de componentes de React con un diseño oscuro y elegante por defecto.
 - [Reverse UI Craft](https://reverseui.com/components): Herramienta visual para "deconstruir" y recrear interfaces complejas con facilidad.
 - [Spark UI](https://spark-ui.dev/): Framework de componentes enfocado en la velocidad de renderizado y la simplicidad.
-- [Iconstica Free](https://www.iconstica.com/free-icons): Set de iconos vectoriales gratuitos con un estilo moderno y versátil.
+- [Iconstica Free](https://www.iconstica.com/): Set de iconos vectoriales gratuitos con un estilo moderno y versátil.
 - [CSS Buttons Generator](https://markodenic.com/tools/buttons-generator/): Generador visual interactivo para crear estilos de botones CSS personalizados.
 - [AssetPro 3D](https://assetpro.design/collections/3d-shapes): Tienda y repositorio de formas y activos 3D profesionales para diseño web.
 - [ZenUI](https://zenui.net/): Librería de componentes orientada a la simplicidad y la paz visual en el diseño.
@@ -1441,7 +1440,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices/tree/spanish-translation): La guía definitiva sobre buenas prácticas de arquitectura en Node.js en español.
 - [bRAG Langchain](https://github.com/bRAGAI/bRAG-langchain): Repositorio que explica cómo construir sistemas RAG modernos usando Langchain.
 - [BatiJS](https://batijs.dev/): Herramienta interactiva para explorar y comparar diferentes stacks de desarrollo web.
-- [Isocons](https://www.isocons.app/): Galería de iconos isométricos elegantes para dar profundidad visual a tus interfaces.
+- [Isocons](https://isocons.app/): Galería de iconos isométricos elegantes para dar profundidad visual a tus interfaces.
 - [Mantine](https://mantine.dev/): Biblioteca de componentes de React completa con un fuerte enfoque en la accesibilidad.
 - [Big-O Visual Guide](https://samwho.dev/big-o/): Guía interactiva y visual que explica la complejidad algorítmica y la notación Big O mediante animaciones y ejemplos prácticos.
 - [Glyphs](https://glyphs.fyi/): Repositorio de recursos tipográficos e iconos diseñados para interfaces modernas.
@@ -1451,7 +1450,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Claude Howto](https://github.com/luongnv89/claude-howto): Una guía visual y basada en ejemplos para Claude Code, desde conceptos básicos hasta agentes avanzados, con plantillas que se pueden copiar y pegar y que aportan valor inmediato.
 - [Frontend Slides](https://github.com/zarazhangrui/frontend-slides): Herramienta para crear hermosas presentaciones web aprovechando las habilidades de frontend de Claude.
 - [Motion (Zajno)](https://motion.zajno.com/): Recurso interactivo que explora y demuestra los principios de animación y diseño gráfico en interfaces UI/UX.
-- [alg0.dev](https://www.alg0.dev/): Herramienta interactiva para aprender y visualizar el funcionamiento de algoritmos paso a paso.
+- [alg0.dev](https://alg0.dev/): Herramienta interactiva para aprender y visualizar el funcionamiento de algoritmos paso a paso.
 - [Python Tutor](https://pythontutor.com/): Visualizador educativo que muestra la ejecución de código paso a paso para Python, JS, C, C++ y Java.
 - [RunSQL](https://runsql.com/r): Entorno interactivo basado en el navegador para ejecutar, probar y compartir consultas SQL sin configuración local.
 - [Linux Security Guide](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server): Guía completa de endurecimiento y seguridad para servidores Linux mantenida por la comunidad.
@@ -1858,7 +1857,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [styleseed](https://styleseed-demo.vercel.app/): Sistema de diseño para Claude Code y Cursor con componentes de shadcn/ui.
 - [flint-chart](https://microsoft.github.io/flint-chart/): Lenguaje de visualización para que agentes de IA generen gráficos personalizables.
 - [oh-my-pi](https://omp.sh/): Agente de codificación para la terminal con edición anclada e integración con navegador.
-- [orca](https://www.onorca.dev/): Entorno de desarrollo de nueva generación para operar flotas de agentes en paralelo.
+- [orca](https://orca.dev/): Entorno de desarrollo de nueva generación para operar flotas de agentes en paralelo.
 - [repowise](https://repowise.dev/): Inteligencia de código para equipos con IA mediante métricas y decisiones vía MCP.
 - [reactbench](https://www.reactbench.com/): Evaluación comparativa para medir la eficacia de agentes de codificación en React.
 - [agent-device](https://agent-device.dev/): CLI para controlar dispositivos móviles iOS y Android desde agentes de IA.
@@ -1885,7 +1884,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DeepAgents](https://github.com/langchain-ai/deepagents): Plataforma experimental para el desarrollo y despliegue de agentes de IA autónomos.
 - [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Herramienta automatizada para realizar investigaciones técnicas profundas con IA.
 - [Ollama](https://ollama.com/): La forma más sencilla de ejecutar y administrar modelos de lenguaje locales en tu máquina.
-- [Stitch](https://stitch.withgoogle.com/): Herramienta de Google para diseñar sitios web de forma rápida y colaborativa con IA.
+- [Stitch](https://stitch.google.com/): Herramienta de Google para diseñar sitios web de forma rápida y colaborativa con IA.
 - [Antigravity](https://antigravity.google/): IDE vanguardista de Google potenciado por modelos de IA de última generación.
 - [GeminiCLI](https://geminicli.com/): Interfaz de línea de comandos para interactuar directamente con los modelos Gemini.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode): Orquestación multiagente centrada en equipos para Claude Code.
@@ -1895,7 +1894,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [InsForge](https://github.com/InsForge/InsForge): Brinda a los agentes todo lo que necesitan para lanzar aplicaciones full-stack.
 - [Promptfoo](https://github.com/promptfoo/promptfoo): Prueba tus indicaciones, agentes y RAG. Red teaming/pentesting/escaneo de vulnerabilidades para IA. Compara el rendimiento de GPT, Claude, Gemini, Llama y más. Configuraciones declarativas sencillas con línea de comandos e integración CI/CD. Utilizado por OpenAI y Anthropic.
 - [AutoSkills](https://www.autoskills.sh/): Detecta automáticamente tu pila tecnológica e instala la mejor.
-- [Can I Run AI](https://www.canirun.ai/): Herramienta que escanea tu hardware para determinar qué modelos de IA de código abierto puedes ejecutar localmente de forma fluida.
+- [Can I Run AI](https://canirun.ai/): Herramienta que escanea tu hardware para determinar qué modelos de IA de código abierto puedes ejecutar localmente de forma fluida.
 - [Page Agent](https://github.com/alibaba/page-agent): Agente de IA autónomo desarrollado por Alibaba que permite controlar el navegador y realizar tareas web complejas mediante lenguaje natural.
 - [LLMFit](https://github.com/AlexsJones/llmfit): Herramienta para instalar y optimizar modelos LLM locales según tu hardware específico.
 - [mcp-toolbox](https://github.com/googleapis/mcp-toolbox): Servidor MCP de código abierto de Google que facilita la interacción de agentes de IA con bases de datos SQL.
@@ -1906,7 +1905,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [PSDesigner](https://github.com/FudanCVL/PSDesigner): Sistema de diseño gráfico automatizado de nivel profesional (CVPR 2026) que aplica un flujo de trabajo creativo similar al humano mediante IA.
 - [Davia](https://github.com/davialabs/davia): Documentación interactiva y editable diseñada específicamente para facilitar la navegación y el consumo de información por parte de agentes de IA.
   Habilidades de agente de IA para tu proyecto
-- [OpenMontage](https://github.com/calesthio/OpenMontage): Sistema de producción de video que permite a agentes de IA crear y editar contenido visual a partir de lenguaje natural.
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Sistema de producción de video que permite a agentes de IA crear y editar contenido visual a partir de lenguaje natural.
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): Plataforma multi-agente de finanzas que automatiza la investigación y ejecución de estrategias de trading mediante prompts.
 - [SharpML](https://suto.bex.jp/mac/mlsharp/index.html): Aplicación nativa de macOS para el diseño, entrenamiento y visualización de redes neuronales de forma gráfica e intuitiva.
 - [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases): Colección comunitaria de casos de uso prácticos para automatizar flujos de trabajo utilizando OpenClaw.
