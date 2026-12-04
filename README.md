@@ -1003,6 +1003,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [pretty-ms](https://github.com/sindresorhus/pretty-ms): Convierte duraciones en milisegundos a formatos legibles, compactos o de cronómetro.
+
 - [Face Recognition SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK): SDK de detección facial y reconocimiento para Windows y Linux; requiere atención al consentimiento y tratamiento de datos biométricos.
 
 - [VCR.py](https://github.com/kevin1024/vcrpy): Graba y reproduce interacciones HTTP para simplificar pruebas automatizadas en Python.
