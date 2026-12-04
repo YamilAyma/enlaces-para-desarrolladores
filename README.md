@@ -1717,6 +1717,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [HumanPen Skill](https://github.com/humanpen/humanpen-skill): Skill de código abierto para reescribir y traducir documentos desde agentes; el servicio usa créditos y ofrece 100 gratis al registrarse.
+
 - [Universal Modder](https://github.com/rehan-remade/universal-modder): Colección de herramientas y skills para desarrollar modificaciones de videojuegos propios o autorizados.
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
