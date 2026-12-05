@@ -1961,6 +1961,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Chemprop](https://github.com/chemprop/chemprop): Redes neuronales de paso de mensajes para predecir propiedades moleculares.
 - [Models.dev](https://github.com/anomalyco/models.dev): Base de datos abierta de modelos de inteligencia artificial.
+- [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub): Dataset abierto (MIT) de proveedores de APIs de LLM con capa gratuita o créditos de prueba; cada entrada tiene fecha y enlace a la documentación del proveedor. Se consulta como API JSON sin autenticación, CSV y llms.txt.
 
 - [rgpu](https://github.com/ymcrcat/rgpu): Ejecuta operaciones de PyTorch y almacena tensores en una GPU remota desde un equipo local.
 - [openTPU](https://github.com/FeSens/openTPU): Proyecto de acelerador de IA abierto que incluye RTL, ISA, simulador, compilador y perfilador.
