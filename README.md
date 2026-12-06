@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Superstruct](https://github.com/ianstormtaylor/superstruct): Valida datos en tiempo de ejecución mediante esquemas componibles, tipos personalizados y errores detallados en JavaScript y TypeScript.
 - [json-difference](https://github.com/lukascivil/json-difference): Compara estructuras JSON y devuelve los valores añadidos, eliminados y modificados mediante rutas.
 
 - [pretty-ms](https://github.com/sindresorhus/pretty-ms): Convierte duraciones en milisegundos a formatos legibles, compactos o de cronómetro.
