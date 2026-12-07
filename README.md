@@ -469,7 +469,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Blaze](https://github.com/blenderskool/blaze): Aplicación web progresiva para compartir archivos mediante WebTorrent y WebSockets.
 
 - [Knap](https://github.com/obsidianmd/knap): Lenguaje de plantillas para convertir datos a Markdown.
-- [Atlas](https://github.com/pacifio/atlas): Control de versiones para coordinar agentes de programación y consultar sus cambios.
+- [Atlas](https://github.com/tryatlas/atlas): Control de versiones para coordinar agentes de programación y consultar sus cambios.
 - [bg0](https://github.com/opencoredev/bg0): Eliminación de fondos de imágenes con procesamiento local en el navegador.
 - [OpenScreen](https://github.com/getopenscreen/openscreen): Herramienta de código abierto para crear demostraciones de pantalla sin marcas de agua.
 - [Code Inspector](https://github.com/zh-lx/code-inspector): Abre el código fuente de un elemento del DOM directamente en el editor.
@@ -1045,7 +1045,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Text Effects](https://text-effects.colorion.co/): Colección de efectos animados de texto en CSS puro, sin dependencias.
 - [Motion Primitives](https://github.com/ibelick/motion-primitives): Kit de componentes animados y personalizables de código abierto.
 - [Open Props](https://github.com/argyleink/open-props): Propiedades personalizadas CSS para construir diseños adaptables y coherentes.
-- [Coss UI](https://github.com/cosscom/coss): Sistema de diseño oficial de Cal.com.
 - [ReUI](https://github.com/keenthemes/reui): Colección de patrones y componentes para el ecosistema shadcn/ui.
 - [React Native Morph View](https://github.com/blazejkustra/react-native-morph-view): Transiciones fluidas entre imágenes con efecto de fusión.
 - [React Native Runtimes](https://github.com/margelo/react-native-runtimes): Ejecuta componentes y lógica pesada en entornos Hermes aislados del hilo principal de JavaScript.
@@ -1088,7 +1087,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [plotext](https://github.com/piccolomo/plotext): Biblioteca Python para generar gráficos en la terminal.
 
 - [Shark UI](https://github.com/sharkui-inc/shark-ui): Componentes de interfaz construidos sobre Ark UI.
-- [Jelly UI](https://github.com/jelly-org/ui): Componentes táctiles con formularios nativos y navegación mediante teclado.
+- [Jelly UI](https://github.com/jelly-org/jelly-ui): Componentes táctiles con formularios nativos y navegación mediante teclado.
 - [Neonblade UI](https://github.com/vprix21/neonblade-ui): Biblioteca React de componentes con estética futurista y neón.
 - [Vuzeno](https://github.com/fontanaen/vuzeno): Sistema de diseño Vue basado en Ark UI y Tailwind CSS.
 - [Cult UI](https://github.com/nolly-studio/cult-ui): Componentes Tailwind CSS compatibles con shadcn/ui para copiar y pegar.
@@ -1333,7 +1332,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Nice Avatar](https://github.com/dapi-labs/react-nice-avatar): Librería de React para generar avatares estilizados y personalizables de forma dinámica.
 - [Fluid Functionalism](https://github.com/mickadesign/fluid-functionalism): Librería de componentes UI con una estética fluida y funcional diseñada para interfaces premium.
 - [Jiro Build](https://jiro.build/): Biblioteca de componentes UI y extensión de Chrome optimizada para "Vibe Coding" y herramientas de IA.
-- [Coss UI](https://coss.com/ui): Biblioteca de componentes React accesible y modular orientada al modelo de "copiar y pegar" con Tailwind CSS.
+- [Coss UI](https://coss.com/ui) · [GitHub](https://github.com/cosscom/ui): Sistema de diseño oficial de Cal.com y biblioteca de componentes React accesible y modular orientada al modelo de "copiar y pegar" con Tailwind CSS.
 - [Bejamas UI Create](https://ui.bejamas.com/create): Herramienta avanzada para la generación de componentes de interfaz modernos. Facilita el diseño y desarrollo de layouts visualmente potentes para la web.
 - [Nexus UI](https://nexus-ui.dev/): Biblioteca de componentes open-source para construir interfaces nativas de IA con primitivas para chats, streaming y experiencias multimodales.
 - [OpenSEO](https://openseo.so/): Herramienta SEO de código abierto para investigación de palabras clave y análisis de dominios.
@@ -1594,7 +1593,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 ### 🏠 Self-Hosted (Autoalojado)
 
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
-- [Hister](https://github.com/asciimoo/hister): Motor de búsqueda personal.
+- [Nogon](https://github.com/asciimoo/nogon) (antes Hister): Motor de búsqueda personal.
 - [Zoneless](https://github.com/zonelessdev/zoneless): Alternativa autoalojable a Stripe Connect orientada a pagos en USDC.
 - [ToolJet](https://github.com/ToolJet/ToolJet): Plataforma abierta para crear herramientas internas, paneles y flujos de trabajo.
 - [Payload](https://github.com/payloadcms/payload): Framework fullstack de Next.js con backend TypeScript, administración y CMS headless.
@@ -1934,7 +1933,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi): Proxy de API compatible con OpenAI que centraliza y rota claves gratuitas de 14 proveedores de LLM, con failover automático y cifrado AES-256.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): Estudio de IA generativa autoalojable y open-source con Next.js y Electron que unifica la generación de imagen, video y sincronización labial para más de 200 modelos.
 - [Context7](https://context7.com/): Herramienta inteligente diseñada para simplificar y automatizar la gestión y estructuración de contextos complejos en interacciones con modelos de lenguaje grandes.
-- [Midscene.js](https://midscenejs.com/): Framework de automatización y pruebas de UI basado en IA que permite interactuar y controlar el navegador web utilizando comandos en lenguaje natural e inspección visual inteligente.
+- [Midscene.js](https://www.midscenejs.com/): Framework de automatización y pruebas de UI basado en IA que permite interactuar y controlar el navegador web utilizando comandos en lenguaje natural e inspección visual inteligente.
 - [agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform): Utilidad especializada para automatizar el diseño, la estructuración y la implementación de habilidades modulares reutilizables para agentes de desarrollo e inteligencia artificial.
 - [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Herramienta que analiza textos y libros técnicos para extraer conocimiento estructurado y convertirlo de forma automatizada en habilidades prácticas ejecutables por agentes de IA.
 - [seedance2-skill](https://github.com/dexhunter/seedance2-skill): Archivo de habilidad (skill) para agentes de IA optimizado para estructurar y redactar prompts de alta calidad para el modelo de generación de video Jimeng Seedance 2.0 de ByteDance.
