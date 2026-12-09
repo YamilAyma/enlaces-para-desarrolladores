@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Culori](https://culorijs.org/): Librería JavaScript para convertir espacios de color, interpolar colores y calcular diferencias y contrastes.
 - [Superstruct](https://github.com/ianstormtaylor/superstruct): Valida datos en tiempo de ejecución mediante esquemas componibles, tipos personalizados y errores detallados en JavaScript y TypeScript.
 - [json-difference](https://github.com/lukascivil/json-difference): Compara estructuras JSON y devuelve los valores añadidos, eliminados y modificados mediante rutas.
 
