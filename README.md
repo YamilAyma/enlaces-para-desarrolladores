@@ -930,6 +930,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Docusaurus](https://github.com/meta/docusaurus): Generador de sitios web para proyectos con documentación, blog, soporte de traducciones y páginas personalizables.
 
+- [PzzaDocs](https://github.com/pzzaworks/pzza-docs): Framework de documentación MDX para Next.js con React Server Components, búsqueda, diagramas Mermaid, fórmulas KaTeX, traducciones y salida llms.txt.
+
 - [Web Interface Guidelines](https://interfaces.rauno.me/): Lista curada de detalles e interacciones que elevan la calidad de una interfaz web.
 - [Invisible Details](https://rauno.me/craft/interaction-design): Análisis sobre los detalles sutiles que hacen que las interacciones digitales sean naturales.
 - [Details That Make Interfaces Feel Better](https://jakub.kr/writing/details-that-make-interfaces-feel-better): Selección de micro-interacciones y detalles que mejoran la experiencia en la web.
