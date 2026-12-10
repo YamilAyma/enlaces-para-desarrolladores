@@ -893,6 +893,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Glim](https://github.com/glimapp/glim): Visor de archivos para macOS escrito en Rust, con vistas de Markdown, código, JSON, CSV y diferencias de Git, además de edición básica de texto UTF-8.
 - [AppScreen](https://appscreen.pro/): Editor gratuito en el navegador para crear capturas de App Store y Google Play con marcos de dispositivo, textos y fondos; exporta en los tamaños que pide cada tienda. Sin instalar nada.
+- [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
 
 #### Despliegue:
 
