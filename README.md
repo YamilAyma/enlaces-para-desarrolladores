@@ -741,7 +741,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [WebGradients](https://webgradients.com/): Colección curada de 180 gradientes hermosos listos para usar en CSS.
 - [FakeImg](https://fakeimg.pl/): Generador de imágenes de marcador de posición (placeholder) altamente personalizables.
 - [MeshGradient In](https://meshgradient.in/): Generador de fondos de gradiente de malla sofisticados y de alta calidad.
-- [Remove.bg](https://www.remove.bg/es): La herramienta líder para eliminar automáticamente el fondo de cualquier imagen.
+- [Canva — Quitar fondo (antes remove.bg)](https://www.canva.com/es_es/funciones/quitar-fondo-imagen/): Elimina automáticamente el fondo de imágenes con IA. El servicio web de remove.bg se trasladó a Canva.
 - [Jimpl](https://jimpl.com/): Herramienta para visualizar y limpiar metadatos ocultos (EXIF) de tus fotografías.
 - [Metadata Remover](https://metadataremover.ai/metadata-viewer): Visualiza metadatos EXIF, GPS, XMP, IPTC y campos de IA compatibles directamente en el navegador, sin subir archivos ni crear una cuenta.
 - [Object Remover](https://objectremover.com/): Utilidad de IA para eliminar objetos no deseados de tus fotos de forma limpia.
@@ -1397,7 +1397,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📚 DOCUMENTACIÓN UTIL
 
-- [AI Game Modding Guides](https://github.com/trevaintdead/ai-game-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
+- [AI Game Modding Guides](https://gitlab.com/trevaintdead/ai-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
 
 - [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
 
@@ -1637,7 +1637,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [What's Up Docker](https://github.com/getwud/wud): Herramienta para mantener contenedores actualizados.
 - [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin): Interfaz web de administración para PowerDNS.
 
-- [Zenex CMS](https://github.com/raulcanodev/zenex-cms): CMS minimalista para blogs independientes.
 - [Alien](https://github.com/alienplatform/alien): Infraestructura para gestionar servicios autoalojados.
 
 - [Pimcore](https://github.com/pimcore/pimcore): Framework de gestión de datos y experiencias digitales, incluyendo información de productos, activos digitales y contenidos.
@@ -1777,7 +1776,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Anti-slop](https://github.com/miqdadbadjuber/anti-slop): Reglas de diseño para evitar interfaces genéricas generadas por agentes.
 - [AI Infra Guard](https://github.com/Tencent/AI-Infra-Guard): Plataforma de evaluación de seguridad de infraestructura, agentes y modelos de IA.
 - [ReactBench](https://github.com/millionco/reactbench): Evalúa agentes de programación mediante tareas realistas de React.
-- [Proliferate](https://github.com/proliferate-ai/proliferate): IDE local y en la nube para agentes.
 - [Maka](https://github.com/apache/maka): Asistente de IA de escritorio orientado al funcionamiento local.
 
 - [NAC](https://github.com/arcee-ai/nac): Entorno abierto de orquestación de agentes para tareas complejas y prolongadas, con una arquitectura de hilos y episodios.
@@ -1837,7 +1835,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [cactus](https://cactuscompute.com/): Motor de IA de baja latencia diseñado para dispositivos móviles y wearables.
 - [langchainjs](https://github.com/langchain-ai/langchainjs): Plataforma integral de ingeniería para la creación de agentes autónomos.
 - [alook](https://alook.ai/): Capa de colaboración para gestionar y coordinar equipos de agentes de IA.
-- [prompt-cache](https://messkan.github.io/prompt-cache/): Proxy de LLMs en Go para reducir costos mediante almacenamiento en caché semántico.
+- [prompt-cache](https://github.com/skyndr/prompt-cache): Proxy de LLMs en Go para reducir costos mediante almacenamiento en caché semántico.
 - [commerce](https://github.com/Spwig/commerce): Plataforma de comercio electrónico modular de código abierto con configurador 3D.
 - [LightRAG](https://github.com/HKUDS/LightRAG): Sistema RAG (Generación Aumentada por Recuperación) simple, rápido y ligero.
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP): Servidor MCP para automatizar el control de entorno Windows desde agentes de IA.
@@ -2018,7 +2016,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Mirin](https://miirriin.com/category/reaction/): Recursos de vídeo de reacción para proyectos audiovisuales; consultar las condiciones de cada recurso.
 
 - [Brandlogo](https://brandlogo.co/): Colección de logotipos para inspirar identidades visuales.
-- [MNMM](https://mnmm.xyz/): Colección de sitios web minimalistas.
+- [Minimum (MNMM)](https://desengs.com/minimum/): Colección de sitios web minimalistas.
 - [Loftlyy](https://www.loftlyy.com/en): Explora identidades de marca, logotipos, colores y sistemas de diseño.
 - [CSS Winner](https://www.csswinner.com/): Galería de sitios web premiados por su diseño.
 - [Loadmore](https://loadmo.re/): Archivo curado de sitios móviles y experiencias digitales poco convencionales.
