@@ -817,7 +817,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [npmx](https://npmx.dev/): Explorador de registro NPM moderno y rápido con métricas de tamaño, vulnerabilidades y comparación de paquetes en tiempo real.
 - [MetaExplorer](https://www.metaexplorer.co/): Extensión de navegador para depuración exhaustiva de SEO, etiquetas Open Graph y validación de accesibilidad en tiempo real.
 - [React Doctor](https://www.react.doctor/): Herramienta de auditoría de rendimiento y salud para bases de código React que detecta antipatrones mediante análisis estático.
-- [Mobile Simulator](https://chromewebstore.google.com/detail/mobile-simulator-responsi/ckejmhbmlajgoklhgbapkiccekfoccmk): Extensión de Chrome para pruebas de diseño responsivo que emula múltiples dispositivos y gestos táctiles.
+- [Mobile Simulator](https://chromewebstore.google.com/detail/phone-simulator-free-mobi/ckejmhbmlajgoklhgbapkiccekfoccmk): Extensión de Chrome para pruebas de diseño responsivo que emula múltiples dispositivos y gestos táctiles.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler): Cliente de Git de nueva generación desarrollado en Rust que introduce conceptos como ramas virtuales y flujo paralelo.
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse): Herramienta para generar reportes de Google Lighthouse de forma masiva para todas las rutas de un sitio web automáticamente.
 - [Outerbase Studio](https://github.com/outerbase/studio): GUI de base de datos de código abierto para el navegador que permite gestionar esquemas y datos de forma visual en PostgreSQL, MySQL y SQLite.
@@ -1022,7 +1022,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Isoflow](https://github.com/markmanx/isoflow): Componente React para dibujar diagramas de red con iconos extensibles.
 - [Stylized Components](https://github.com/cortiz2894/stylized-components): Componentes de renderizado web inspirados en anime con Three.js, React Three Fiber y GLSL.
 - [Oil Motion](https://github.com/oil-oil/oil-motion): Herramientas para animaciones web interactivas y adaptables.
-- [Drawably](https://github.com/Danilaa1/drawably): Controles de interfaz con apariencia de bocetos a mano y trazos animados.
+- [Drawably](https://github.com/danielwh2/drawably): Controles de interfaz con apariencia de bocetos a mano y trazos animados.
 - [Aura](https://github.com/CristianOlivera1/Aura): Degradados ambientales para interfaces mediante capas y modos de mezcla CSS.
 - [UISFX](https://github.com/romainsimon/uisfx): Efectos de sonido para interfaces de usuario.
 
@@ -1065,7 +1065,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Doctra](https://github.com/AdemBoukhris457/Doctra): Herramienta para analizar documentos y extraer su contenido.
 - [gofakes3](https://github.com/johannesboyne/gofakes3): Implementación simulada de almacenamiento S3 para pruebas locales.
 
-- [audio](https://github.com/raphaelsalaja/audio): Síntesis declarativa de audio para la web.
+- [Web Kits Audio](https://github.com/raphaelsalaja/web-kits/tree/main/packages/audio): Síntesis declarativa de audio para la web.
 - [dsssp](https://github.com/numberonebot/dsssp): Biblioteca React para visualizar ecualizadores y filtros de audio.
 - [d3-maps](https://github.com/souljorje/d3-maps): Componentes de mapas SVG interactivos para React y Vue basados en D3.
 
@@ -1304,7 +1304,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [theSVG](https://thesvg.org/): Repositorio de logos y marcas tecnológicas de alta calidad en formato SVG para desarrolladores.
 - [PrimeReact](https://primereact.dev/): Colección masiva de componentes de UI de alta calidad para React.
 - [Khagwal 3D](https://3d.khagwal.com/): Repositorio de activos 3D detallados para diseño de experiencias inmersivas.
-- [Shadcn UI Blocks](https://www.shadcnui-blocks.com/): Colección de secciones y componentes pre-diseñados basados en Shadcn UI.
+- [Calm UI (Shadcn UI Blocks)](https://calmui.dev/): Colección de secciones y componentes pre-diseñados basados en Shadcn UI.
 - [CSS Box Shadows (Scan)](https://getcssscan.com/css-box-shadow-examples): Catálogo visual de las mejores sombras de cajas CSS para copiar y pegar.
 - [CSS Buttons (Scan)](https://getcssscan.com/css-buttons-examples): Colección de los botones más populares de la web recreados en CSS.
 - [TailGrids](https://tailgrids.com/): Biblioteca de componentes de UI de bajo nivel y grids para Tailwind CSS.
@@ -1507,7 +1507,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 ### 📣 BLOGS Y BOLETINES
 
 - [PythonLink](https://pythonlink.xyz/en): Agregador de recursos, noticias y tutoriales sobre el lenguaje Python a nivel global.
-- [Noted (Self-hosting)](https://noted.lol/): Blog dedicado al mundo del self-hosting, privacidad y herramientas de código abierto.
+- [Noted (Self-hosting)](https://fossfeed.com/noted): Blog dedicado al mundo del self-hosting, privacidad y herramientas de código abierto.
 - [MLCMU](https://blog.ml.cmu.edu/): Blog oficial del Departamento de Aprendizaje Automático de la Universidad Carnegie Mellon.
 - [Strategize Your Career](https://strategizeyourcareer.com/): Recursos y consejos estratégicos para el crecimiento profesional en tecnología.
 - [The T-Shaped Dev](https://thetshaped.dev/): Publicación enfocada en combinar profundidad y amplitud de conocimientos técnicos.
@@ -1729,7 +1729,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Kite](https://kite.new/): Herramienta de diseño de interfaces compartida entre tu equipo y tus agentes de IA mediante un servidor MCP alojado; exporta a HTML, React o Tailwind.
 - [Fast Jev Compaction](https://github.com/tamaratran/fast-jev-compaction): Plugin de compactación de contexto para Claude Code que conserva resultados relevantes.
 - [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast): Proyecto de agente web orientado a reducir latencia y coste.
-- [AI Job Search](https://github.com/MadsLorentzen/ai-job-search): Flujo de trabajo para analizar ofertas, adaptar currículos y preparar entrevistas con Claude Code.
+- [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search): Flujo de trabajo para analizar ofertas, adaptar currículos y preparar entrevistas con Claude Code.
 - [TrueForge](https://github.com/truefoundry/trueforge): Runtime abierto para convertir modelos de lenguaje en agentes.
 - [Godogen](https://github.com/htdt/godogen): Automatización de desarrollo de videojuegos con Godot, Bevy y agentes de programación.
 - [Archify](https://github.com/tt-a1i/archify): Skill para generar diagramas de arquitectura exportables en formatos de imagen.
@@ -1766,7 +1766,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [GSAP Skills](https://github.com/greensock/gsap-skills): Skills oficiales para enseñar a agentes patrones de animación y uso de plugins de GSAP.
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Agentes y flujos de trabajo organizados como un estudio de desarrollo de videojuegos.
 - [Claude Scholar](https://github.com/Galaxy-Dawn/claude-scholar): Asistente semiautomatizado para investigación académica y desarrollo de software.
-- [Agent Skill Creator](https://github.com/FrancyJGLisboa/agent-skill-creator): Convierte flujos de trabajo en skills reutilizables en distintos asistentes.
+- [Agent Skills Platform](https://github.com/FrancyJGLisboa/agent-skills-platform): Convierte flujos de trabajo en skills reutilizables en distintos asistentes.
 - [SocratiCode](https://github.com/giancarloerra/SocratiCode): Análisis local de bases de código con búsqueda semántica y grafos de dependencias.
 - [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC): Entorno de aprendizaje interactivo basado en múltiples agentes.
 
@@ -1790,7 +1790,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [ECC](https://github.com/affaan-m/ECC): Sistema de optimización de agentes con skills, memoria y herramientas de investigación.
 - [fx](https://github.com/vercel-labs/fx): Agente de programación inspirado en Unix.
 - [Experiential](https://github.com/experientiallabs/experiential): Pasarela abierta para gestionar modelos cerrados, abiertos, locales y personalizados.
-- [OpenExecutive](https://github.com/SenteLabsAI/OpenExecutive): Equipo ejecutivo virtual basado en agentes especializados, con FastAPI y Next.js.
+- [OpenExecutive](https://github.com/ForeactLabs/OpenExecutive): Equipo ejecutivo virtual basado en agentes especializados, con FastAPI y Next.js.
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent): Entorno de ejecución para agentes, anteriormente llamado oh-my-opencode.
 - [ASM](https://github.com/luongnv89/asm): Gestor de skills para agentes de programación.
 - [Agent Behavior](https://github.com/braintrustdata/agentbehavior): Estándares para definir y evaluar el comportamiento de agentes.
@@ -1851,7 +1851,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [skills](https://github.com/google/skills): Colección de habilidades para agentes de IA enfocadas en tecnologías y APIs de Google.
 - [palmier-pro](https://www.palmier.io/): Editor de video para macOS optimizado para flujos de trabajo con IA.
 - [Chat2DB](https://chat2db.ai/es-ES): Cliente de bases de datos relacionales y NoSQL con asistente SQL de IA.
-- [Adrian](https://github.com/secureagentics/Adrian): Monitoreo y control de seguridad en tiempo real para agentes de IA.
+- [Adrian](https://github.com/secureagentics/Adrian-OSS): Monitoreo y control de seguridad en tiempo real para agentes de IA.
 - [optio](https://optio.host/): Orquestación de flujos de trabajo para agentes de código desde la tarea hasta el PR.
 - [relaticle](https://relaticle.com/): CRM autoalojable de código abierto con soporte nativo para 30 herramientas MCP.
 - [no-ai-slop](https://github.com/petergyang/no-ai-slop): Herramienta que identifica y elimina muletillas y frases genéricas generadas por IA.
@@ -1897,7 +1897,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Lemonade](https://github.com/lemonade-sdk/lemonade): Lemonade ayuda a los usuarios a descubrir y ejecutar aplicaciones de IA locales, ofreciendo modelos LLM optimizados directamente desde sus propias GPU y NPU.
 - [InsForge](https://github.com/InsForge/InsForge): Brinda a los agentes todo lo que necesitan para lanzar aplicaciones full-stack.
 - [Promptfoo](https://github.com/promptfoo/promptfoo): Prueba tus indicaciones, agentes y RAG. Red teaming/pentesting/escaneo de vulnerabilidades para IA. Compara el rendimiento de GPT, Claude, Gemini, Llama y más. Configuraciones declarativas sencillas con línea de comandos e integración CI/CD. Utilizado por OpenAI y Anthropic.
-- [AutoSkills](https://www.autoskills.sh/): Detecta automáticamente tu pila tecnológica e instala la mejor.
+- [AutoSkills](https://autoskills.sh/): Detecta automáticamente tu pila tecnológica e instala la mejor.
 - [Can I Run AI](https://canirun.ai/): Herramienta que escanea tu hardware para determinar qué modelos de IA de código abierto puedes ejecutar localmente de forma fluida.
 - [Page Agent](https://github.com/alibaba/page-agent): Agente de IA autónomo desarrollado por Alibaba que permite controlar el navegador y realizar tareas web complejas mediante lenguaje natural.
 - [LLMFit](https://github.com/AlexsJones/llmfit): Herramienta para instalar y optimizar modelos LLM locales según tu hardware específico.
