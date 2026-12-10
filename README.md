@@ -229,6 +229,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [SiftingIO](https://sifting.io/docs): API de datos de mercado en tiempo real por REST y WebSocket, con datos históricos por REST para acciones y ETF de EE. UU., divisas, materias primas y criptomonedas. Requiere una clave; el plan gratuito tiene límites y es para uso interno no comercial.
 
+- [AllRatesToday](https://allratestoday.com/open-api/): API REST de tipos de cambio. Los tipos de referencia del BCE (unas 30 divisas, un valor por día hábil) se consultan sin clave y con CORS; los tipos de mercado en tiempo real requieren una clave (plan gratuito para uso no comercial y planes de pago).
+
 - [Gotenberg](https://github.com/gotenberg/gotenberg): API sin estado empaquetada en Docker para convertir documentos HTML, Markdown y Office en archivos PDF de forma automatizada.
 
 - [Hasura GraphQL Engine](https://github.com/hasura/graphql-engine): Motor para exponer datos mediante una API GraphQL con control de acceso y conectores para distintas bases de datos.
