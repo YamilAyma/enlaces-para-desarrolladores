@@ -1396,7 +1396,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📚 DOCUMENTACIÓN UTIL
 
-- [AI Game Modding Guides](https://github.com/trevaintdead/ai-game-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
+- [AI Game Modding Guides](https://gitlab.com/trevaintdead/ai-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
 
 - [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
 
@@ -1836,7 +1836,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [cactus](https://cactuscompute.com/): Motor de IA de baja latencia diseñado para dispositivos móviles y wearables.
 - [langchainjs](https://github.com/langchain-ai/langchainjs): Plataforma integral de ingeniería para la creación de agentes autónomos.
 - [alook](https://alook.ai/): Capa de colaboración para gestionar y coordinar equipos de agentes de IA.
-- [prompt-cache](https://messkan.github.io/prompt-cache/): Proxy de LLMs en Go para reducir costos mediante almacenamiento en caché semántico.
+- [prompt-cache](https://github.com/skyndr/prompt-cache): Proxy de LLMs en Go para reducir costos mediante almacenamiento en caché semántico.
 - [commerce](https://github.com/Spwig/commerce): Plataforma de comercio electrónico modular de código abierto con configurador 3D.
 - [LightRAG](https://github.com/HKUDS/LightRAG): Sistema RAG (Generación Aumentada por Recuperación) simple, rápido y ligero.
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP): Servidor MCP para automatizar el control de entorno Windows desde agentes de IA.
