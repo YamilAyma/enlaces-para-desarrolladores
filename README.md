@@ -1722,6 +1722,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 #### ✨ Herramientas IA
 
+- [Orkas](https://orkas.ai/agents/product-developer/?lang=es&source=gh_enlacesdev): Aplicación de escritorio de código abierto para macOS y Windows que coordina agentes para convertir una tarea del repositorio en cambios y pruebas revisables. Conserva los datos del proyecto en el equipo de forma predeterminada y admite Codex y Claude Code. Las funciones principales son gratuitas y el uso de modelos puede tener costes.
 - [Universal Modder](https://github.com/rehan-remade/universal-modder): Colección de herramientas y skills para desarrollar modificaciones de videojuegos propios o autorizados.
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
