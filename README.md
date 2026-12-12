@@ -857,6 +857,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [docker-android](https://github.com/budtmo/docker-android): Entorno de emulación Android en contenedores Docker con soporte para noVNC, grabación de pruebas y automatización.
 - [pdfcraft](https://github.com/PDFCraftTool/pdfcraft): Toolkit de PDF de código abierto y privado que procesa archivos en el navegador mediante WebAssembly sin enviar datos al servidor.
 - [it-tools](https://github.com/CorentinTh/it-tools): Colección masiva de herramientas útiles para desarrolladores (conversores, generadores, criptografía) en una sola interfaz web ligera.
+- [Buidl Now!](https://buidlnow.com/): Colección gratuita de herramientas para desarrolladores en el navegador (formateo y conversión de JSON, YAML, SQL y XML, JWT, hashes, cron, UUID, QR) y utilidades para Ethereum, sin registro.
 - [Refero Styles](https://styles.refero.design/): Biblioteca curada de estilos visuales y patrones de diseño extraídos de productos reales para inspirar y guiar la creación de interfaces.
 - [Easy UI](https://github.com/DarkInventor/easy-ui): Colección de componentes y plantillas web premium construidos con TypeScript y MDX para acelerar el desarrollo frontend.
 - [TextLab](https://textlab.javii.tools/): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
