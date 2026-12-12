@@ -1005,6 +1005,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Culori](https://culorijs.org/): Librería JavaScript para convertir espacios de color, interpolar colores y calcular diferencias y contrastes.
 - [@sindresorhus/slugify](https://github.com/sindresorhus/slugify): Convierte texto multilingüe en slugs para URLs y genera identificadores únicos mediante un contador.
+- [devalue](https://github.com/sveltejs/devalue): Serializa y restaura valores JavaScript complejos, incluyendo referencias circulares, Map, Set, Date y BigInt.
 - [Superstruct](https://github.com/ianstormtaylor/superstruct): Valida datos en tiempo de ejecución mediante esquemas componibles, tipos personalizados y errores detallados en JavaScript y TypeScript.
 - [json-difference](https://github.com/lukascivil/json-difference): Compara estructuras JSON y devuelve los valores añadidos, eliminados y modificados mediante rutas.
 
