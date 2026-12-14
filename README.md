@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [threads.js](https://github.com/andywer/threads.js): Simplifica la ejecución de tareas intensivas mediante Web Workers y worker threads en navegadores, Node.js y Electron.
 - [@paulmillr/qr](https://github.com/paulmillr/qr): Librería JavaScript sin dependencias para generar y leer códigos QR localmente.
 - [lz-string](https://github.com/pieroxy/lz-string): Librería de compresión sin pérdida para cadenas JavaScript, útil para compartir estados mediante URLs y reducir texto almacenado.
 - [klona](https://github.com/lukeed/klona): Utilidad ultraligera para crear copias profundas de objetos JavaScript, con soporte para Date, Map, Set y otros tipos.
