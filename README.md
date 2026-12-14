@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Graphlib](https://github.com/dagrejs/graphlib): Librería de grafos para analizar dependencias, detectar ciclos, calcular rutas y realizar ordenamiento topológico.
 - [threads.js](https://github.com/andywer/threads.js): Simplifica la ejecución de tareas intensivas mediante Web Workers y worker threads en navegadores, Node.js y Electron.
 - [@paulmillr/qr](https://github.com/paulmillr/qr): Librería JavaScript sin dependencias para generar y leer códigos QR localmente.
 - [lz-string](https://github.com/pieroxy/lz-string): Librería de compresión sin pérdida para cadenas JavaScript, útil para compartir estados mediante URLs y reducir texto almacenado.
