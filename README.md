@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [idb-keyval](https://github.com/jakearchibald/idb-keyval): Librería ligera de almacenamiento asíncrono clave-valor sobre IndexedDB, con operaciones sencillas y actualizaciones atómicas.
 - [ZzFX](https://github.com/KilledByAPixel/ZzFX): Microlibrería de JavaScript para sintetizar efectos de sonido configurables sin archivos de audio, útil en juegos y experiencias web interactivas.
 - [Culori](https://culorijs.org/): Librería JavaScript para convertir espacios de color, interpolar colores y calcular diferencias y contrastes.
 - [@sindresorhus/slugify](https://github.com/sindresorhus/slugify): Convierte texto multilingüe en slugs para URLs y genera identificadores únicos mediante un contador.
