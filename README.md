@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Picomatch](https://github.com/micromatch/picomatch): Librería sin dependencias para comparar rutas y cadenas mediante patrones glob avanzados, comodines y exclusiones.
 - [JSEP](https://github.com/EricSmekens/jsep): Parser ligero de expresiones JavaScript que genera árboles sintácticos (AST) y permite definir operadores personalizados.
 - [idb-keyval](https://github.com/jakearchibald/idb-keyval): Librería ligera de almacenamiento asíncrono clave-valor sobre IndexedDB, con operaciones sencillas y actualizaciones atómicas.
 - [ZzFX](https://github.com/KilledByAPixel/ZzFX): Microlibrería de JavaScript para sintetizar efectos de sonido configurables sin archivos de audio, útil en juegos y experiencias web interactivas.
