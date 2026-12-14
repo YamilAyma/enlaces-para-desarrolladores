@@ -1003,6 +1003,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [ZzFX](https://github.com/KilledByAPixel/ZzFX): Microlibrería de JavaScript para sintetizar efectos de sonido configurables sin archivos de audio, útil en juegos y experiencias web interactivas.
 - [Culori](https://culorijs.org/): Librería JavaScript para convertir espacios de color, interpolar colores y calcular diferencias y contrastes.
 - [@sindresorhus/slugify](https://github.com/sindresorhus/slugify): Convierte texto multilingüe en slugs para URLs y genera identificadores únicos mediante un contador.
 - [devalue](https://github.com/sveltejs/devalue): Serializa y restaura valores JavaScript complejos, incluyendo referencias circulares, Map, Set, Date y BigInt.
