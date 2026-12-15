@@ -244,6 +244,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Scraping APIs for Devs](https://github.com/cporter202/scraping-apis-for-devs): Colección curada de APIs de scraping listas para usar en automatizaciones y apps de IA sin configurar infraestructura propia.
 - [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator): OpenAPI Generator permite generar automáticamente bibliotecas cliente de API (generación de SDK), stubs de servidor, documentación y configuración a partir de una especificación OpenAPI (v2, v3).
 - [Magisk](https://github.com/topjohnwu/Magisk): Magisk es un conjunto de software de código abierto para personalizar Android, compatible con dispositivos con versiones de Android superiores a la 6.0.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio médico en 15 idiomas con 5 skills `SKILL.md` para agentes de IA, servidor MCP remoto sin autenticación (`https://healthvietnam.com/mcp`, 6 herramientas de solo lectura) y 41 calculadoras clínicas gratuitas (16 herramientas principales y cribados como IMC OMS Asia-Pacífico y eGFR CKD-EPI 2021).
 
 ### 🖥️ Técnico:
 
