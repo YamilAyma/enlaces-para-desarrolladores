@@ -148,7 +148,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [LLM Engineer Toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit): Recopilación masiva de más de 120 librerías para ingeniería de LLMs, incluyendo RAG, agentes, fine-tuning y evaluación.
 - [Free For Dev](https://free-for.dev/#/): Lista masiva de servicios y herramientas gratuitas para desarrolladores (Saas, Paas, etc).
 - [Svgl](https://svgl.app/): Repositorio de logos de tecnologías y marcas en formato SVG de alta calidad.
-- [Icons0](https://icons0.dev/): Una colección curada y minimalista de sets de iconos optimizados para interfaces web modernas.
+- [Icons0](https://github.com/marcoripa96/i0): Biblioteca y buscador de iconos de código abierto (MIT) para interfaces web, con código fuente disponible para explorar y ejecutar localmente.
 - [TemplateYes](https://www.templateyes.com/): Directorio de plantillas web gratuitas y de pago para diversos frameworks.
 - [MCP So](https://mcp.so/): Directorio de servidores para el Model Context Protocol (MCP) que expanden las capacidades de IA.
 - [UI Hut](https://uihut.com/free-assets): Plataforma con miles de recursos de diseño UI gratuitos como plantillas y kits.
@@ -216,12 +216,15 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [GitHubDaily](https://github.com/GitHubDaily/GitHubDaily): Repositorio comunitario que recopila y comparte diariamente los proyectos de código abierto y herramientas para desarrolladores más interesantes de GitHub.
 - [Web-to-Desktop Framework Comparison](https://github.com/Elanis/web-to-desktop-framework-comparison): Tabla comparativa exhaustiva de frameworks para convertir aplicaciones web en aplicaciones de escritorio (Electron, Tauri, NW.js, Neutralinojs, etc.).
 - [Design Resources for Developers](https://github.com/bradtraversy/design-resources-for-developers): Lista seleccionada de recursos de diseño e interfaz de usuario, desde fotos de archivo, plantillas web, marcos CSS, bibliotecas de interfaz de usuario, herramientas y mucho más.
+- [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics): Lista curada de analíticas web y de producto que funcionan sin cookies o en tu propio servidor, con sus SDK y herramientas.
 
 ### 🧗 ROADMAPS:
 
 - [Laravel Roadmap](https://github.com/LaravelDaily/Laravel-Roadmap-Learning-Path): Guía completa y detallada para dominar el ecosistema de Laravel.
 
 ### APIs:
+
+- [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate): API de traducción automática de código abierto y autoalojable, con posibilidad de ejecutar la traducción en infraestructura propia.
 
 - [Cat as a Service](https://cataas.com/): API REST para obtener imágenes de gatos.
 
@@ -253,6 +256,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
 
 ### 🖥️ Técnico:
+
+- [Trino](https://github.com/trinodb/trino): Motor distribuido de consultas SQL para analizar datos de múltiples fuentes y almacenes.
 
 - [Madeira](https://github.com/willfaust/Madeira): Proyecto de compatibilidad para ejecutar juegos Windows x86-64 en iOS mediante emulación y capas de traducción.
 
@@ -400,7 +405,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Hucre](https://hucre.productdevbook.com/): Motor de hojas de cálculo en TypeScript puro sin dependencias para leer y escribir XLSX, CSV y ODS. Soporta streaming, validación y tablas dinámicas.
 - [Beautiful Mermaid](https://github.com/lukilabs/beautiful-mermaid): Librería en TypeScript para renderizar diagramas Mermaid a SVG o arte ASCII síncronamente en terminales o interfaces, sin dependencias del DOM.
 - [dj-lite-tenant](https://github.com/adamghill/dj-lite-tenant): Librería en Python para Django que implementa arquitectura multi-inquilino (multi-tenant) sobre bases de datos SQLite individuales con soporte para caché LRU.
-- [Manifest](https://manifest.build/llm-gateway/docs/introduction/): Plataforma de Backend-as-a-Service (BaaS) de código abierto que permite definir la lógica, bases de datos y paneles de administración con un archivo YAML.
+- [Manifest](https://manifest.build/llm-gateway/docs/introduction): Plataforma de Backend-as-a-Service (BaaS) de código abierto que permite definir la lógica, bases de datos y paneles de administración con un archivo YAML.
 - [SandDance](https://microsoft.github.io/SandDance/): Visualizador interactivo de datos en 2D y 3D creado por Microsoft, que utiliza transiciones animadas para analizar agrupaciones y patrones complejos.
 - [Remocn](https://remocn.dev/): Colección de componentes y primitivas de animación listas para copiar y pegar en Remotion, facilitando la creación de videos dinámicos con código React.
 - [Tiks](https://rexa-developer.github.io/tiks/): Biblioteca de audio para la web que genera sonidos de interfaz de usuario de forma procedimental con Web Audio API, eliminando archivos de audio
@@ -413,12 +418,18 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [fastlane](https://github.com/fastlane/fastlane): Automatiza la compilación, firma y publicación de aplicaciones iOS y Android.
+- [minikube](https://github.com/kubernetes/minikube): Ejecuta clústeres locales de Kubernetes para aprender, desarrollar y probar aplicaciones.
+- [Stryker](https://github.com/stryker-mutator/stryker-js): Framework de pruebas de mutación para JavaScript y TypeScript que evalúa la capacidad de las pruebas para detectar cambios y fallos.
+
+- [Klakk](https://tryklakk.com/en/download/): Aplicación para macOS y Windows que reproduce sonidos de teclados mecánicos al escribir en cualquier aplicación, con volumen ajustable. Prueba de tres días y licencia de pago por plataforma.
+
 - [Basklee](https://basklee.com/es): CMS headless de pago para tiendas en línea, marketplaces con varios vendedores y blogs. Ofrece un panel para gestionar catálogo, inventario y pedidos, paneles para vendedores y una API documentada. Demo de 30 días sin tarjeta.
 
 - [IDA MCP](https://github.com/HexRaysSA/ida-mcp): Servidor MCP oficial de Hex-Rays para integrar IDA con asistentes de análisis de código.
 - [Ghidra MCP](https://github.com/bethington/ghidra-mcp): Integración MCP para análisis de binarios con Ghidra.
 - [ASC](https://github.com/MG1937/ASC): Interfaz de descompilación Android para investigación y análisis autorizado.
-- [Flowsint](https://github.com/reconurge/flowsint): Plataforma de investigación mediante grafos para analistas de seguridad.
+- [Flowsint](https://github.com/flowsint/flowsint): Plataforma de investigación mediante grafos para analistas de seguridad.
 - [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server): Integración MCP del depurador x64dbg para análisis autorizado de software.
 - [SpiderFoot](https://github.com/smicallef/spiderfoot): Automatiza investigación de fuentes abiertas para inteligencia de amenazas y evaluación autorizada.
 
@@ -586,7 +597,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [A Box of Tools](https://abox.tools/es/): Caja de 35 herramientas de archivo que funcionan enteramente en el navegador: comprimir una imagen a un tamaño exacto, unir o censurar un PDF, recortar vídeo, editar audio, leer códigos QR, formatear JSON. Nada se sube a ningún servidor. Código abierto (MIT) y traducida al español.
 - [Nyxiontech PDF Tools](https://tools.nyxiontech.com): Suite de herramientas de código abierto para editar, convertir, comprimir y censurar archivos PDF directamente en el navegador, con procesamiento local y opciones de autoalojamiento.
 - [PDF Fan — Extraer páginas de un PDF](https://pdf.fan/es/extraer-paginas-pdf/): Herramienta gratuita en español y sin registro para seleccionar páginas por miniatura o por rangos (por ejemplo, 2, 5–7). Permite previsualizar cada página y exporta la selección en el orden del documento original. El PDF original se procesa en el navegador y se sube una copia temporal del resultado para el enlace de descarga.
-- [zdoc](https://www.zdoc.app/es): Herramienta gratuita para traducir READMEs de GitHub a múltiples idiomas y mantenerlos actualizados.
+- [zdoc](https://zdoc.app/es): Herramienta gratuita para traducir READMEs de GitHub a múltiples idiomas y mantenerlos actualizados.
 - [muJS](https://mujs.org/): Librería de navegación AJAX de 5KB como alternativa ligera a Turbo y htmx.
 - [Antra](https://github.com/anandprtp/Antra): Aplicación de escritorio para convertir enlaces de música en descargas locales etiquetadas.
 - [voice-pro](https://github.com/abus-aikorea/voice-pro): Interfaz web para síntesis de voz, clonación de voz y procesamiento de audio.
@@ -800,7 +811,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Tints Dev](https://www.tints.dev/palette/v1:cmVkfEFFN0ZBOXw1MDB8cHwwfDB8MHwxMDB8YQ): Generador de paletas de colores y variantes tonales para sistemas de diseño.
 - [TailColor](https://tailcolor.com/?color=b1b2ff): Herramienta para generar variantes de colores analógicos para Tailwind CSS.
 - [Tailwind Gradient](https://www.tailwindgradient.com/): Otra utilidad enfocada en la creación visual de gradientes para Tailwind.
-- [Cursify](https://cursify.vercel.app/): Colección de cursores animados y personalizados para añadir personalidad a tu web.
+- [Cursify](https://github.com/ui-layouts/cursify): Colección de cursores animados y personalizados para añadir personalidad a tu web.
 - [JSRepo](https://www.jsrepo.dev/): Herramienta para la creación y gestión rápida de paquetes y módulos JavaScript.
 - [Superfile](https://superfile.dev/): Gestor de archivos para terminal moderno, rápido y con interfaz intuitiva.
 - [Faker JS](https://fakerjs.dev/): La librería estándar para generar datos falsos masivos para pruebas de software.
@@ -869,7 +880,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Buidl Now!](https://buidlnow.com/): Colección gratuita de herramientas para desarrolladores en el navegador (formateo y conversión de JSON, YAML, SQL y XML, JWT, hashes, cron, UUID, QR) y utilidades para Ethereum, sin registro.
 - [Refero Styles](https://styles.refero.design/): Biblioteca curada de estilos visuales y patrones de diseño extraídos de productos reales para inspirar y guiar la creación de interfaces.
 - [Easy UI](https://github.com/DarkInventor/easy-ui): Colección de componentes y plantillas web premium construidos con TypeScript y MDX para acelerar el desarrollo frontend.
-- [TextLab](https://textlab.javii.tools/): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
+- [TextLab](https://javii.tools/textlab): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
 - [MindPic](https://www.mindpic.ai/): Herramienta de IA para generar y editar imágenes con precisión, ideal para creadores de contenido.
 - [SlitScanner](https://www.slitscanner.app/): Aplicación web creativa para generar efectos visuales de "slit-scan" en tiempo real usando la cámara o videos.
 - [PNG to ICO](https://png-to-ico.com/): Conversor gratuito y sencillo de archivos PNG a formato ICO para iconos de aplicaciones y sitios web.
@@ -934,6 +945,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [HTML as a programming language](https://github.com/HTML-as-programming-language/HTML-as-programming-language): Un compilador y set de herramientas satírico pero completamente funcional que permite escribir lógica compleja utilizando etiquetas HTML y XML.
 
 ### 🌐 WEB:
+
+- [Svelte](https://github.com/sveltejs/svelte): Framework de interfaces web que utiliza un compilador para transformar componentes declarativos en JavaScript eficiente.
 
 - [Wagtail](https://github.com/wagtail/wagtail): CMS de código abierto basado en Django centrado en la flexibilidad arquitectónica y una experiencia de edición intuitiva.
 
@@ -1016,6 +1029,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [SolidJS](https://github.com/solidjs/solid): Librería declarativa para interfaces web con reactividad de grano fino y sin Virtual DOM.
+
 - [Graphlib](https://github.com/dagrejs/graphlib): Librería de grafos para analizar dependencias, detectar ciclos, calcular rutas y realizar ordenamiento topológico.
 - [threads.js](https://github.com/andywer/threads.js): Simplifica la ejecución de tareas intensivas mediante Web Workers y worker threads en navegadores, Node.js y Electron.
 - [@paulmillr/qr](https://github.com/paulmillr/qr): Librería JavaScript sin dependencias para generar y leer códigos QR localmente.
@@ -1079,7 +1094,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [3dsvg](https://github.com/renatoworks/3dsvg): Convierte SVG en componentes 3D interactivos para React.
 - [Able Player](https://github.com/ableplayer/ableplayer): Reproductor multimedia HTML5 accesible y compatible con distintos navegadores.
 - [shadcn/ui](https://github.com/shadcn-ui/ui): Componentes accesibles y plataforma de distribución de código para interfaces web.
-- [VengeanceUI](https://github.com/Ashutoshx7/VengeanceUI): Componentes animados para construir páginas de presentación.
+- [VengeanceUI](https://github.com/Ashutoshx11/VengeanceUI): Componentes animados para construir páginas de presentación.
 - [Spartan](https://github.com/spartan-ng/spartan): Herramientas para el desarrollo de aplicaciones Angular.
 - [Beautiful UI](https://www.beautifului.dev/): Componentes para chats con agentes, estados de razonamiento y aprobaciones humanas.
 
@@ -1217,7 +1232,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [BetterAuthUI](https://better-auth-ui.com/): Conjunto de componentes de interfaz listos para implementar sistemas de autenticación modernos.
 - [Logto](https://logto.io/): Plataforma de gestión de identidad (IAM) de código abierto para añadir autenticación y autorización profesional a aplicaciones SaaS.
 - [Soundcn](https://github.com/kapishdima/soundcn): Versión experimental de componentes Shadcn enfocada en la integración de audio y sonido.
-- [FusionCharts](https://www.fusioncharts.com/blog/fusioncharts-free-now-open-source): Poderosa librería de gráficos empresariales ahora disponible como código abierto.
+- [FusionCharts](https://www.fusioncharts.com/blog/fusioncharts-free-now-open-source/): Poderosa librería de gráficos empresariales ahora disponible como código abierto.
 - [Park UI](https://park-ui.com/): Sistema de diseño moderno basado en Panda CSS y Ark UI para componentes de alta calidad.
 - [Chatkit](https://openai.github.io/chatkit-js/): Entorno de desarrollo de OpenAI para construir interfaces de chat con IA de forma rápida.
 - [BonBonButtons](https://simurai.com/archive/buttons/): Archivo de botones clásicos con una estética "caramelo" y efectos visuales únicos.
@@ -1318,7 +1333,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Aceternity UI](https://ui.aceternity.com/): Componentes de interfaz de usuario de vanguardia con animaciones complejas y diseño futurista.
 - [Motion Primitives](https://motion-primitives.com/): Colección de componentes de animación de bajo nivel para Framer Motion.
 - [Preline UI](https://preline.co/): Conjunto de componentes UI de código abierto basados en Tailwind para proyectos rápidos.
-- [Wicked Blocks](https://www.shadcnblocks.com/): Colección de componentes y layouts de Tailwind CSS con un estilo audaz.
 - [Animated Icons (Pqoqubbw)](https://lucide-animated.com/): Set de iconos animados de código abierto para aplicaciones React.
 - [Float UI](https://floatui.com/): Colección de componentes UI gratuitos y modernos hechos con Tailwind CSS.
 - [Meraki UI](https://merakiui.com/): Componentes Tailwind CSS gratuitos con soporte para RTL y diseños modernos.
@@ -1441,7 +1455,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Rico Cheatsheets](https://devhints.io/): Colección de cheatsheets (hojas de trucos) concisas y bien organizadas para desarrolladores.
 - [Big-O Cheatsheet](https://www.bigocheatsheet.com/): La guía definitiva para entender la complejidad de los algoritmos y estructuras de datos comunes.
 - [Awesome Cheatsheet](https://github.com/detailyang/awesome-cheatsheet): Lista curada de los mejores cheatsheets disponibles para lenguajes y herramientas.
-- [Cheatography Programming](https://cheatography.com/programming/): Plataforma masiva con miles de cheatsheets de programación creados por la comunidad.
+- [Cheatography Programming](https://new.cheatography.com/programming): Plataforma masiva con miles de cheatsheets de programación creados por la comunidad.
 - [HTML CheatSheet](https://htmlcheatsheet.com/): Herramienta interactiva para encontrar rápidamente etiquetas, atributos y fragmentos de código HTML.
 - [AwesomeCheatsheets](https://lecoupa.github.io/awesome-cheatsheets/): Colección visual de hojas de trucos para lenguajes de programación modernos.
 - [OverAPI](https://overapi.com/): Portal que centraliza cheatsheets para casi todas las APIs y lenguajes de programación populares.
@@ -1616,6 +1630,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
 - [Nogon](https://github.com/asciimoo/nogon) (antes Hister): Motor de búsqueda personal.
@@ -2090,7 +2106,6 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [sleek.design](https://sleek.design/references): Plataforma de inspiración que ofrece una colección curada de referencias de diseño de aplicaciones y layouts de alta calidad.
 - [Viewport UI](https://viewportui.com/): Colección de componentes UI enfocada en la usabilidad y el diseño responsivo.
 - [Same Energy](https://same.energy/): Buscador visual de imágenes basado en la estética y el sentimiento, perfecto para moodboards.
-- [Headers Club](https://www.headers.club/): Galería especializada en el diseño de encabezados y banners de impacto para sitios web.
 - [CallToInspiration](https://calltoinspiration.com/): Herramienta que organiza elementos de UI por categorías para romper el bloqueo creativo.
 - [Unsection](https://www.unsection.com/): Directorio de secciones de landing pages reales para analizar su estructura y copy.
 - [UI Layouts](https://www.ui-layouts.com/): Biblioteca de componentes web animados y modernos construidos con Tailwind CSS.

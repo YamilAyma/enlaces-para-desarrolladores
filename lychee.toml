@@ -65,7 +65,13 @@ exclude = [
   'https://illust-navi\.com/.*',
   'https://tyoudoii-illust\.com/.*',
   'https://web-sozai\.com/.*',
-  'https://www\.linustock\.com/.*'
+  'https://www\.linustock\.com/.*',
+  # Sitios activos que bloquean o limitan bots (falsos positivos del informe #134)
+  'https://designeer\.xyz/.*',
+  'https://npmx\.dev/.*',
+  'https://park-ui\.com/.*',
+  'https://www\.canva\.com/.*',
+  'https://www\.fontsquirrel\.com/.*'
 ]
 
 # Códigos de estado HTTP aceptables
