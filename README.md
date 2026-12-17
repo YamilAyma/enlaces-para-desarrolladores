@@ -398,7 +398,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Hucre](https://hucre.productdevbook.com/): Motor de hojas de cálculo en TypeScript puro sin dependencias para leer y escribir XLSX, CSV y ODS. Soporta streaming, validación y tablas dinámicas.
 - [Beautiful Mermaid](https://github.com/lukilabs/beautiful-mermaid): Librería en TypeScript para renderizar diagramas Mermaid a SVG o arte ASCII síncronamente en terminales o interfaces, sin dependencias del DOM.
 - [dj-lite-tenant](https://github.com/adamghill/dj-lite-tenant): Librería en Python para Django que implementa arquitectura multi-inquilino (multi-tenant) sobre bases de datos SQLite individuales con soporte para caché LRU.
-- [Manifest](https://manifest.build/llm-gateway/docs/introduction/): Plataforma de Backend-as-a-Service (BaaS) de código abierto que permite definir la lógica, bases de datos y paneles de administración con un archivo YAML.
+- [Manifest](https://manifest.build/llm-gateway/docs/introduction): Plataforma de Backend-as-a-Service (BaaS) de código abierto que permite definir la lógica, bases de datos y paneles de administración con un archivo YAML.
 - [SandDance](https://microsoft.github.io/SandDance/): Visualizador interactivo de datos en 2D y 3D creado por Microsoft, que utiliza transiciones animadas para analizar agrupaciones y patrones complejos.
 - [Remocn](https://remocn.dev/): Colección de componentes y primitivas de animación listas para copiar y pegar en Remotion, facilitando la creación de videos dinámicos con código React.
 - [Tiks](https://rexa-developer.github.io/tiks/): Biblioteca de audio para la web que genera sonidos de interfaz de usuario de forma procedimental con Web Audio API, eliminando archivos de audio
@@ -416,7 +416,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [IDA MCP](https://github.com/HexRaysSA/ida-mcp): Servidor MCP oficial de Hex-Rays para integrar IDA con asistentes de análisis de código.
 - [Ghidra MCP](https://github.com/bethington/ghidra-mcp): Integración MCP para análisis de binarios con Ghidra.
 - [ASC](https://github.com/MG1937/ASC): Interfaz de descompilación Android para investigación y análisis autorizado.
-- [Flowsint](https://github.com/reconurge/flowsint): Plataforma de investigación mediante grafos para analistas de seguridad.
+- [Flowsint](https://github.com/flowsint/flowsint): Plataforma de investigación mediante grafos para analistas de seguridad.
 - [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server): Integración MCP del depurador x64dbg para análisis autorizado de software.
 - [SpiderFoot](https://github.com/smicallef/spiderfoot): Automatiza investigación de fuentes abiertas para inteligencia de amenazas y evaluación autorizada.
 
@@ -584,7 +584,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [A Box of Tools](https://abox.tools/es/): Caja de 35 herramientas de archivo que funcionan enteramente en el navegador: comprimir una imagen a un tamaño exacto, unir o censurar un PDF, recortar vídeo, editar audio, leer códigos QR, formatear JSON. Nada se sube a ningún servidor. Código abierto (MIT) y traducida al español.
 - [Nyxiontech PDF Tools](https://tools.nyxiontech.com): Suite de herramientas de código abierto para editar, convertir, comprimir y censurar archivos PDF directamente en el navegador, con procesamiento local y opciones de autoalojamiento.
 - [PDF Fan — Extraer páginas de un PDF](https://pdf.fan/es/extraer-paginas-pdf/): Herramienta gratuita en español y sin registro para seleccionar páginas por miniatura o por rangos (por ejemplo, 2, 5–7). Permite previsualizar cada página y exporta la selección en el orden del documento original. El PDF original se procesa en el navegador y se sube una copia temporal del resultado para el enlace de descarga.
-- [zdoc](https://www.zdoc.app/es): Herramienta gratuita para traducir READMEs de GitHub a múltiples idiomas y mantenerlos actualizados.
+- [zdoc](https://zdoc.app/es): Herramienta gratuita para traducir READMEs de GitHub a múltiples idiomas y mantenerlos actualizados.
 - [muJS](https://mujs.org/): Librería de navegación AJAX de 5KB como alternativa ligera a Turbo y htmx.
 - [Antra](https://github.com/anandprtp/Antra): Aplicación de escritorio para convertir enlaces de música en descargas locales etiquetadas.
 - [voice-pro](https://github.com/abus-aikorea/voice-pro): Interfaz web para síntesis de voz, clonación de voz y procesamiento de audio.
@@ -867,7 +867,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Buidl Now!](https://buidlnow.com/): Colección gratuita de herramientas para desarrolladores en el navegador (formateo y conversión de JSON, YAML, SQL y XML, JWT, hashes, cron, UUID, QR) y utilidades para Ethereum, sin registro.
 - [Refero Styles](https://styles.refero.design/): Biblioteca curada de estilos visuales y patrones de diseño extraídos de productos reales para inspirar y guiar la creación de interfaces.
 - [Easy UI](https://github.com/DarkInventor/easy-ui): Colección de componentes y plantillas web premium construidos con TypeScript y MDX para acelerar el desarrollo frontend.
-- [TextLab](https://textlab.javii.tools/): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
+- [TextLab](https://javii.tools/textlab): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
 - [MindPic](https://www.mindpic.ai/): Herramienta de IA para generar y editar imágenes con precisión, ideal para creadores de contenido.
 - [SlitScanner](https://www.slitscanner.app/): Aplicación web creativa para generar efectos visuales de "slit-scan" en tiempo real usando la cámara o videos.
 - [PNG to ICO](https://png-to-ico.com/): Conversor gratuito y sencillo de archivos PNG a formato ICO para iconos de aplicaciones y sitios web.
@@ -1077,7 +1077,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [3dsvg](https://github.com/renatoworks/3dsvg): Convierte SVG en componentes 3D interactivos para React.
 - [Able Player](https://github.com/ableplayer/ableplayer): Reproductor multimedia HTML5 accesible y compatible con distintos navegadores.
 - [shadcn/ui](https://github.com/shadcn-ui/ui): Componentes accesibles y plataforma de distribución de código para interfaces web.
-- [VengeanceUI](https://github.com/Ashutoshx7/VengeanceUI): Componentes animados para construir páginas de presentación.
+- [VengeanceUI](https://github.com/Ashutoshx11/VengeanceUI): Componentes animados para construir páginas de presentación.
 - [Spartan](https://github.com/spartan-ng/spartan): Herramientas para el desarrollo de aplicaciones Angular.
 - [Beautiful UI](https://www.beautifului.dev/): Componentes para chats con agentes, estados de razonamiento y aprobaciones humanas.
 
@@ -1215,7 +1215,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [BetterAuthUI](https://better-auth-ui.com/): Conjunto de componentes de interfaz listos para implementar sistemas de autenticación modernos.
 - [Logto](https://logto.io/): Plataforma de gestión de identidad (IAM) de código abierto para añadir autenticación y autorización profesional a aplicaciones SaaS.
 - [Soundcn](https://github.com/kapishdima/soundcn): Versión experimental de componentes Shadcn enfocada en la integración de audio y sonido.
-- [FusionCharts](https://www.fusioncharts.com/blog/fusioncharts-free-now-open-source): Poderosa librería de gráficos empresariales ahora disponible como código abierto.
+- [FusionCharts](https://www.fusioncharts.com/blog/fusioncharts-free-now-open-source/): Poderosa librería de gráficos empresariales ahora disponible como código abierto.
 - [Park UI](https://park-ui.com/): Sistema de diseño moderno basado en Panda CSS y Ark UI para componentes de alta calidad.
 - [Chatkit](https://openai.github.io/chatkit-js/): Entorno de desarrollo de OpenAI para construir interfaces de chat con IA de forma rápida.
 - [BonBonButtons](https://simurai.com/archive/buttons/): Archivo de botones clásicos con una estética "caramelo" y efectos visuales únicos.
