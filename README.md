@@ -1988,6 +1988,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Kliv](https://kliv.dev/es): Constructor de apps web con IA: describes la app en lenguaje natural y la crea con base de datos, inicio de sesión, pagos con tu propia cuenta de Stripe y hosting. Plan gratuito con hasta 25 apps; el código se sincroniza con tu repositorio de GitHub.
 - [Akii content-translation](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/content-translation): Habilidad MIT para Claude Code que adapta el contenido al idioma y al mercado de destino y propone etiquetas hreflang. Claude Code tiene sus propios términos y costes.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
+- [Magic Hour MCP](https://magichour.ai/mcp): Servidor MCP de código abierto (Apache-2.0) con versión alojada (Streamable HTTP) para generar y editar video, imágenes y audio desde agentes de IA mediante la API de Magic Hour. Cuenta gratuita con créditos iniciales; planes de pago según uso.
 
 #### 🧠 Modelos y Datos
 
