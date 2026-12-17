@@ -410,6 +410,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Basklee](https://basklee.com/es): CMS headless de pago para tiendas en línea, marketplaces con varios vendedores y blogs. Ofrece un panel para gestionar catálogo, inventario y pedidos, paneles para vendedores y una API documentada. Demo de 30 días sin tarjeta.
+
 - [IDA MCP](https://github.com/HexRaysSA/ida-mcp): Servidor MCP oficial de Hex-Rays para integrar IDA con asistentes de análisis de código.
 - [Ghidra MCP](https://github.com/bethington/ghidra-mcp): Integración MCP para análisis de binarios con Ghidra.
 - [ASC](https://github.com/MG1937/ASC): Interfaz de descompilación Android para investigación y análisis autorizado.
