@@ -411,6 +411,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Klakk](https://tryklakk.com/en/download/): Aplicación para macOS y Windows que reproduce sonidos de teclados mecánicos al escribir en cualquier aplicación, con volumen ajustable. Prueba de tres días y licencia de pago por plataforma.
+
 - [Basklee](https://basklee.com/es): CMS headless de pago para tiendas en línea, marketplaces con varios vendedores y blogs. Ofrece un panel para gestionar catálogo, inventario y pedidos, paneles para vendedores y una API documentada. Demo de 30 días sin tarjeta.
 
 - [IDA MCP](https://github.com/HexRaysSA/ida-mcp): Servidor MCP oficial de Hex-Rays para integrar IDA con asistentes de análisis de código.
@@ -1439,7 +1441,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Rico Cheatsheets](https://devhints.io/): Colección de cheatsheets (hojas de trucos) concisas y bien organizadas para desarrolladores.
 - [Big-O Cheatsheet](https://www.bigocheatsheet.com/): La guía definitiva para entender la complejidad de los algoritmos y estructuras de datos comunes.
 - [Awesome Cheatsheet](https://github.com/detailyang/awesome-cheatsheet): Lista curada de los mejores cheatsheets disponibles para lenguajes y herramientas.
-- [Cheatography Programming](https://cheatography.com/programming/): Plataforma masiva con miles de cheatsheets de programación creados por la comunidad.
+- [Cheatography Programming](https://new.cheatography.com/programming): Plataforma masiva con miles de cheatsheets de programación creados por la comunidad.
 - [HTML CheatSheet](https://htmlcheatsheet.com/): Herramienta interactiva para encontrar rápidamente etiquetas, atributos y fragmentos de código HTML.
 - [AwesomeCheatsheets](https://lecoupa.github.io/awesome-cheatsheets/): Colección visual de hojas de trucos para lenguajes de programación modernos.
 - [OverAPI](https://overapi.com/): Portal que centraliza cheatsheets para casi todas las APIs y lenguajes de programación populares.
