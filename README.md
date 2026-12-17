@@ -216,6 +216,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [GitHubDaily](https://github.com/GitHubDaily/GitHubDaily): Repositorio comunitario que recopila y comparte diariamente los proyectos de código abierto y herramientas para desarrolladores más interesantes de GitHub.
 - [Web-to-Desktop Framework Comparison](https://github.com/Elanis/web-to-desktop-framework-comparison): Tabla comparativa exhaustiva de frameworks para convertir aplicaciones web en aplicaciones de escritorio (Electron, Tauri, NW.js, Neutralinojs, etc.).
 - [Design Resources for Developers](https://github.com/bradtraversy/design-resources-for-developers): Lista seleccionada de recursos de diseño e interfaz de usuario, desde fotos de archivo, plantillas web, marcos CSS, bibliotecas de interfaz de usuario, herramientas y mucho más.
+- [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics): Lista curada de analíticas web y de producto que funcionan sin cookies o en tu propio servidor, con sus SDK y herramientas.
 
 ### 🧗 ROADMAPS:
 
