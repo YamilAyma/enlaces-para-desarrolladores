@@ -223,6 +223,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### APIs:
 
+- [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate): API de traducción automática de código abierto y autoalojable, con posibilidad de ejecutar la traducción en infraestructura propia.
+
 - [Cat as a Service](https://cataas.com/): API REST para obtener imágenes de gatos.
 
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs): API REST para obtener transcripciones de videos de YouTube con marcas de tiempo, idiomas de subtítulos, búsqueda de videos y listados de canales y listas de reproducción, con especificación OpenAPI, SDKs para Python y Node.js y un servidor MCP para agentes de IA. Cuenta gratuita con 100 créditos; planes de pago desde 5 USD al mes.
@@ -251,6 +253,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
 
 ### 🖥️ Técnico:
+
+- [Trino](https://github.com/trinodb/trino): Motor distribuido de consultas SQL para analizar datos de múltiples fuentes y almacenes.
 
 - [Madeira](https://github.com/willfaust/Madeira): Proyecto de compatibilidad para ejecutar juegos Windows x86-64 en iOS mediante emulación y capas de traducción.
 
@@ -410,6 +414,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 
 ### 🛠️ HERRAMIENTAS:
+
+- [fastlane](https://github.com/fastlane/fastlane): Automatiza la compilación, firma y publicación de aplicaciones iOS y Android.
+- [minikube](https://github.com/kubernetes/minikube): Ejecuta clústeres locales de Kubernetes para aprender, desarrollar y probar aplicaciones.
+- [Stryker](https://github.com/stryker-mutator/stryker-js): Framework de pruebas de mutación para JavaScript y TypeScript que evalúa la capacidad de las pruebas para detectar cambios y fallos.
 
 - [Klakk](https://tryklakk.com/en/download/): Aplicación para macOS y Windows que reproduce sonidos de teclados mecánicos al escribir en cualquier aplicación, con volumen ajustable. Prueba de tres días y licencia de pago por plataforma.
 
@@ -935,6 +943,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🌐 WEB:
 
+- [Svelte](https://github.com/sveltejs/svelte): Framework de interfaces web que utiliza un compilador para transformar componentes declarativos en JavaScript eficiente.
+
 - [Wagtail](https://github.com/wagtail/wagtail): CMS de código abierto basado en Django centrado en la flexibilidad arquitectónica y una experiencia de edición intuitiva.
 
 - [Hugo](https://github.com/gohugoio/hugo): Generador de sitios web estáticos ultrarrápido escrito en Go con tiempos de compilación casi instantáneos.
@@ -1015,6 +1025,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
+
+- [SolidJS](https://github.com/solidjs/solid): Librería declarativa para interfaces web con reactividad de grano fino y sin Virtual DOM.
 
 - [Graphlib](https://github.com/dagrejs/graphlib): Librería de grafos para analizar dependencias, detectar ciclos, calcular rutas y realizar ordenamiento topológico.
 - [threads.js](https://github.com/andywer/threads.js): Simplifica la ejecución de tareas intensivas mediante Web Workers y worker threads en navegadores, Node.js y Electron.
@@ -1616,6 +1628,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 
 ### 🏠 Self-Hosted (Autoalojado)
+
+- [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
 - [Nogon](https://github.com/asciimoo/nogon) (antes Hister): Motor de búsqueda personal.
