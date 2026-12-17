@@ -241,6 +241,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
 
+- [Google Jobs API](https://apify.com/johnvc/Google-Jobs-Scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
+
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
 - [Da.gd](https://da.gd/): Acortador de URLs minimalista y potente con soporte para terminal.
 - [Aptoide API](https://ws75.aptoide.com/api/7/apps/search?info=1): Documentación para acceder a los datos de aplicaciones de la tienda Aptoide.
