@@ -148,7 +148,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [LLM Engineer Toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit): Recopilación masiva de más de 120 librerías para ingeniería de LLMs, incluyendo RAG, agentes, fine-tuning y evaluación.
 - [Free For Dev](https://free-for.dev/#/): Lista masiva de servicios y herramientas gratuitas para desarrolladores (Saas, Paas, etc).
 - [Svgl](https://svgl.app/): Repositorio de logos de tecnologías y marcas en formato SVG de alta calidad.
-- [Icons0](https://icons0.dev/): Una colección curada y minimalista de sets de iconos optimizados para interfaces web modernas.
+- [Icons0](https://github.com/marcoripa96/i0): Biblioteca y buscador de iconos de código abierto (MIT) para interfaces web, con código fuente disponible para explorar y ejecutar localmente.
 - [TemplateYes](https://www.templateyes.com/): Directorio de plantillas web gratuitas y de pago para diversos frameworks.
 - [MCP So](https://mcp.so/): Directorio de servidores para el Model Context Protocol (MCP) que expanden las capacidades de IA.
 - [UI Hut](https://uihut.com/free-assets): Plataforma con miles de recursos de diseño UI gratuitos como plantillas y kits.
