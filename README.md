@@ -798,7 +798,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Tints Dev](https://www.tints.dev/palette/v1:cmVkfEFFN0ZBOXw1MDB8cHwwfDB8MHwxMDB8YQ): Generador de paletas de colores y variantes tonales para sistemas de diseño.
 - [TailColor](https://tailcolor.com/?color=b1b2ff): Herramienta para generar variantes de colores analógicos para Tailwind CSS.
 - [Tailwind Gradient](https://www.tailwindgradient.com/): Otra utilidad enfocada en la creación visual de gradientes para Tailwind.
-- [Cursify](https://cursify.vercel.app/): Colección de cursores animados y personalizados para añadir personalidad a tu web.
+- [Cursify](https://github.com/ui-layouts/cursify): Colección de cursores animados y personalizados para añadir personalidad a tu web.
 - [JSRepo](https://www.jsrepo.dev/): Herramienta para la creación y gestión rápida de paquetes y módulos JavaScript.
 - [Superfile](https://superfile.dev/): Gestor de archivos para terminal moderno, rápido y con interfaz intuitiva.
 - [Faker JS](https://fakerjs.dev/): La librería estándar para generar datos falsos masivos para pruebas de software.
