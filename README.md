@@ -1970,6 +1970,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [YYLO](https://github.com/yylo-dev/yylo): Orquestador de código abierto para agentes de codificación en la terminal, con flujos de trabajo repetibles y cambios de repositorio respaldados por evidencia.
 - [ai-photo-to-video-prompt-recipes](https://siuserxiaowei.github.io/ai-photo-to-video-prompt-recipes/es/): Guía interactiva de código abierto (MIT) en español con benchmark de 480 pruebas y 12 recetas de prompts en 2 pasos (Nano Banana 2 + Kling 2.5 Turbo) para animar fotos en video sin deformar rostros ni vehículos.
 - [Kliv](https://kliv.dev/es): Constructor de apps web con IA: describes la app en lenguaje natural y la crea con base de datos, inicio de sesión, pagos con tu propia cuenta de Stripe y hosting. Plan gratuito con hasta 25 apps; el código se sincroniza con tu repositorio de GitHub.
+- [Akii content-translation](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/content-translation): Habilidad MIT para Claude Code que adapta el contenido al idioma y al mercado de destino y propone etiquetas hreflang. Claude Code tiene sus propios términos y costes.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
 
 #### 🧠 Modelos y Datos
