@@ -252,6 +252,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator): OpenAPI Generator permite generar automáticamente bibliotecas cliente de API (generación de SDK), stubs de servidor, documentación y configuración a partir de una especificación OpenAPI (v2, v3).
 - [Magisk](https://github.com/topjohnwu/Magisk): Magisk es un conjunto de software de código abierto para personalizar Android, compatible con dispositivos con versiones de Android superiores a la 6.0.
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
+- [Data and APIs](https://dataandapis.com/es): 134 APIs REST sobre datos públicos y oficiales (feriados, registros de empresas, retiros de productos, geografía y más) con una sola API key en la cabecera `X-Api-Key` y especificación OpenAPI para cada API. Plan gratuito de 500 tokens al mes sin tarjeta; la mayoría de las llamadas cuesta 1 token y hay planes de pago desde 6,99 USD al mes. No envía cabeceras CORS, así que se usa desde el servidor.
 
 ### 🖥️ Técnico:
 
@@ -1988,6 +1989,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Kliv](https://kliv.dev/es): Constructor de apps web con IA: describes la app en lenguaje natural y la crea con base de datos, inicio de sesión, pagos con tu propia cuenta de Stripe y hosting. Plan gratuito con hasta 25 apps; el código se sincroniza con tu repositorio de GitHub.
 - [Akii content-translation](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/content-translation): Habilidad MIT para Claude Code que adapta el contenido al idioma y al mercado de destino y propone etiquetas hreflang. Claude Code tiene sus propios términos y costes.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
+- [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto (`https://dataandapis.com/mcp`) que permite a los agentes de IA buscar entre las 134 APIs de Data and APIs, leer sus endpoints y hacer llamadas con la API key del usuario.
 
 #### 🧠 Modelos y Datos
 
