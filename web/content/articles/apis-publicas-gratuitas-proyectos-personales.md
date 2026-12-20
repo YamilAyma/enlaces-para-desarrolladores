@@ -50,15 +50,15 @@ Si estás diseñando una utilidad de consola o una aplicación donde el usuario 
 
 ---
 
-## 4. [Free LLM APIs](https://github.com/cheahjs/free-llm-api-resources)
+## 4. [Awesome Free LLM APIs](https://github.com/mnfst/awesome-free-llm-apis)
 
 * **Ideal para:** Integrar capacidades de Inteligencia Artificial en prototipos iniciales.
 * **Características:**
-  - Recopilación detallada de proveedores de modelos de lenguaje que ofrecen planes gratuitos generosos o créditos iniciales ilimitados.
-  - Incluye guías sencillas para configurar llamadas a modelos populares (como Llama o Mistral) sin coste.
-  - Enfocada en facilitar el aprendizaje y la experimentación inicial con prompts y sistemas basados en agentes.
+  - Recopilación de proveedores de APIs de modelos de lenguaje con planes gratuitos, sujetos a los límites y condiciones de cada servicio.
+  - Incluye modelos disponibles, límites de uso y endpoints de API, muchos de ellos compatibles con OpenAI.
+  - Facilita el aprendizaje y la experimentación inicial con prompts y sistemas basados en agentes.
 
-Perfecto para los desarrolladores que quieren dar sus primeros pasos construyendo asistentes virtuales, herramientas de traducción automática o analizadores de texto sin comprometer su tarjeta de crédito.
+Perfecto para los desarrolladores que quieren dar sus primeros pasos construyendo asistentes virtuales, herramientas de traducción automática o analizadores de texto sin asumir costes iniciales de inferencia, según las condiciones del proveedor.
 
 ---
 

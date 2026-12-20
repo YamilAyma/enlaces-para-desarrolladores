@@ -707,7 +707,6 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Cate](https://cate.cero-ai.com/): Un lienzo con zoom infinito para programar. Paneles de editor, terminal y navegador en un espacio de trabajo espacial.
 - [SVG dot icon animator](https://konverthq.com/tools/svg-to-dot-animation): Animador de iconos svg pero con puntitos.
 - [Glim](https://github.com/glimapp/glim): Visor de archivos para macOS escrito en Rust, con vistas de Markdown, código, JSON, CSV y diferencias de Git, además de edición básica de texto UTF-8.
-- [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
 - [PythonAnywhere](https://www.pythonanywhere.com): Plataforma de alojamiento y desarrollo online optimizada para el ecosistema Python.
 - [Xata](https://github.com/xataio/xata): Plataforma de base de datos serverless basada en PostgreSQL con búsqueda integrada y analíticas.
 - [Coolify](https://github.com/coollabsio/coolify): Alternativa de código abierto a Vercel, Netlify o Heroku. Permite alojar aplicaciones, bases de datos y servicios en tus propios servidores.
@@ -953,7 +952,6 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Aceternity UI](https://ui.aceternity.com/): Componentes de interfaz de usuario de vanguardia con animaciones complejas y diseño futurista.
 - [Motion Primitives](https://motion-primitives.com/): Colección de componentes de animación de bajo nivel para Framer Motion.
 - [Preline UI](https://preline.co/): Conjunto de componentes UI de código abierto basados en Tailwind para proyectos rápidos.
-- [Wicked Blocks](https://www.shadcnblocks.com/): Colección de componentes y layouts de Tailwind CSS con un estilo audaz.
 - [Animated Icons (Pqoqubbw)](https://lucide-animated.com/): Set de iconos animados de código abierto para aplicaciones React.
 - [Float UI](https://floatui.com/): Colección de componentes UI gratuitos y modernos hechos con Tailwind CSS.
 - [Meraki UI](https://merakiui.com/): Componentes Tailwind CSS gratuitos con soporte para RTL y diseños modernos.
@@ -1466,7 +1464,6 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [sleek.design](https://sleek.design/references): Plataforma de inspiración que ofrece una colección curada de referencias de diseño de aplicaciones y layouts de alta calidad.
 - [Viewport UI](https://viewportui.com/): Colección de componentes UI enfocada en la usabilidad y el diseño responsivo.
 - [Same Energy](https://same.energy/): Buscador visual de imágenes basado en la estética y el sentimiento, perfecto para moodboards.
-- [Headers Club](https://www.headers.club/): Galería especializada en el diseño de encabezados y banners de impacto para sitios web.
 - [CallToInspiration](https://calltoinspiration.com/): Herramienta que organiza elementos de UI por categorías para romper el bloqueo creativo.
 - [Unsection](https://www.unsection.com/): Directorio de secciones de landing pages reales para analizar su estructura y copy.
 - [UI Layouts](https://www.ui-layouts.com/): Biblioteca de componentes web animados y modernos construidos con Tailwind CSS.

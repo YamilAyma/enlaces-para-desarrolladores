@@ -10,7 +10,16 @@ jobs:
   rebuild:
     name: Trigger Netlify Build Hook
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
     steps:
       - name: Send POST request to Netlify Build Hook
+        env:
+          NETLIFY_BUILD_HOOK_URL: ${{ secrets.NETLIFY_BUILD_HOOK_URL }}
         run: |
-          curl -X POST -d {} "${{ secrets.NETLIFY_BUILD_HOOK_URL }}"
+          if [ -z "$NETLIFY_BUILD_HOOK_URL" ]; then
+            echo '::error::NETLIFY_BUILD_HOOK_URL no está configurado'
+            exit 1
+          fi
+          curl --fail --silent --show-error --max-time 30 \
+            -o /dev/null -X POST -d '{}' "$NETLIFY_BUILD_HOOK_URL"
