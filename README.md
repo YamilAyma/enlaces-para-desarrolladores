@@ -253,6 +253,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator): OpenAPI Generator permite generar automáticamente bibliotecas cliente de API (generación de SDK), stubs de servidor, documentación y configuración a partir de una especificación OpenAPI (v2, v3).
 - [Magisk](https://github.com/topjohnwu/Magisk): Magisk es un conjunto de software de código abierto para personalizar Android, compatible con dispositivos con versiones de Android superiores a la 6.0.
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
+- [Data and APIs](https://dataandapis.com/es): APIs REST de datos públicos sobre feriados, empresas, geografía y otros temas, con una única clave de API. Ofrece un plan gratuito con un cupo mensual de tokens.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
 
 ### 🖥️ Técnico:
