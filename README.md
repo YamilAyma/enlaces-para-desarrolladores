@@ -1763,6 +1763,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 #### ✨ Herramientas IA
 
 - [Universal Modder](https://github.com/rehan-remade/universal-modder): Colección de herramientas y skills para desarrollar modificaciones de videojuegos propios o autorizados.
+- [Orkas](https://github.com/Orkas-AI/Orkas): Aplicación de escritorio de código abierto para macOS y Windows que coordina agentes para trabajar en tareas de un repositorio. Es local-first y admite Codex y Claude Code. La aplicación es gratuita; el uso de modelos puede tener costes.
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
 - [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
