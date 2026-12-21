@@ -1995,6 +1995,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Akii content-translation](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/content-translation): Habilidad MIT para Claude Code que adapta el contenido al idioma y al mercado de destino y propone etiquetas hreflang. Claude Code tiene sus propios términos y costes.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
 - [Magic Hour MCP](https://magichour.ai/mcp): Servidor MCP de código abierto (Apache-2.0) con versión alojada (Streamable HTTP) para generar y editar video, imágenes y audio desde agentes de IA mediante la API de Magic Hour. Cuenta gratuita con créditos iniciales; planes de pago según uso.
+- [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto para descubrir APIs de datos públicos y consultar su documentación. Las llamadas a los endpoints requieren una clave de Data and APIs.
 
 #### 🧠 Modelos y Datos
 
