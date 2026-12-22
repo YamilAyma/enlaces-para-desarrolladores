@@ -109,6 +109,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [SkillsMP](https://skillsmp.com):  Explora las habilidades del agente
 - [KawaiiLogos](https://github.com/SAWARATSUKI/KawaiiLogos): Versiones adorables y estilizadas de logos de empresas tecnológicas.
 - [Product Hunt](https://www.producthunt.com/): La plataforma de referencia para descubrir los lanzamientos de nuevos productos tech.
+- [FinderLaunch](https://finderlaunch.com/): Plataforma de lanzamiento y directorio de productos nuevos con votos, comentarios y ranking semanal. El lanzamiento gratuito se publica 30 días o más después del envío; incluye API REST y servidor MCP.
 - [TinyWidgets](https://tinywidgets.org/): Colección de widgets y componentes UI ligeros y reutilizables.
 - [DevOps Bash Tools](https://github.com/HariSekhon/DevOps-Bash-tools): Scripts de bash avanzados y utilidades para automatización en DevOps.
 - [Awesome CursorRules](https://github.com/PatrickJS/awesome-cursorrules): Recopilación de reglas y prompts optimizados para el editor de código Cursor.
