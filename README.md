@@ -983,6 +983,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🅰️ Iconos:
 
+- [SVG/icons](https://svgicons.com/): Buscador de iconos SVG de colecciones abiertas con opciones de personalización y exportación a React y Vue.
+
+- [Logos Apps](https://github.com/ln-dev7/logos-apps): Colección abierta de logotipos SVG de aplicaciones, herramientas y marcas tecnológicas.
+
+- [Master Icons](https://github.com/master-co/icons): Iconos de interfaz ajustados ópticamente para tamaños de 16, 20 y 24 píxeles, disponibles como SVG y componentes para varios frameworks.
+
 - [Animated Icons](https://github.com/pqoqubbw/icons): Colección de iconos animados.
 
 - [React Native Nano Icons](https://github.com/software-mansion-labs/react-native-nano-icons): Renderizado de iconos para React Native y Expo.
