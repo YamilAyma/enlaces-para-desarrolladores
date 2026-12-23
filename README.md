@@ -979,6 +979,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🤗 RELAX:
 
+- [Spotube](https://github.com/team-spotube/spotube): Aplicación de música en streaming de código abierto disponible para escritorio y dispositivos móviles.
+
 - [Myinstants](https://www.myinstants.com/es/index/cr/): Tablero de sonidos breves para entretenimiento.
 
 - [Server Survival](https://github.com/pshenok/server-survival): Juego de defensa de torres para aprender arquitectura cloud, gestión de tráfico y escalado.
