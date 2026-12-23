@@ -1032,6 +1032,66 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [NJX CSS UI](https://github.com/njbSaab/njx-css-ui): Biblioteca CSS para crear landing pages con temas, componentes y clases utilitarias mediante una sola hoja de estilos.
+
+- [Evil Buttons](https://github.com/BreezyHQ/evil-buttons): Registro de shadcn/ui con botones animados e interacciones visuales de estética irreverente.
+
+- [Edge Aura](https://github.com/takuyajodai/edge-aura): Motor Canvas 2D sin dependencias para generar resplandores orgánicos alrededor de la pantalla, con adaptador para React.
+
+- [Formscn](https://github.com/AbdullahMukadam/formscn): Constructor de formularios basado en shadcn/ui para componer interfaces de captura de datos.
+
+- [React FileManager](https://github.com/svar-widgets/react-filemanager): Componente React para integrar exploración y navegación de archivos en aplicaciones web.
+
+- [Loading UI](https://github.com/turbostarter/loading-ui): Colección de indicadores de carga y animaciones para comunicar estados de espera en interfaces web.
+
+- [Brainless](https://github.com/theswerd/brainless): Componentes shadcn inspirados en las interfaces de Claude Code, Codex y Grok para construir experiencias conversacionales.
+
+- [TheGridCN UI](https://github.com/educlopez/thegridcn-ui): Sistema de temas para shadcn/ui inspirado en la estética luminosa y geométrica de Tron: Ares.
+
+- [BagUI](https://github.com/anelkabag/bag-ui): Registro abierto de componentes, bloques, plantillas y animaciones para React, Next.js y Tailwind CSS.
+
+- [Canvas UI](https://github.com/DavidHDev/canvas-ui): Biblioteca de efectos WebGL sobre elementos HTML reales, compatible con React, Vue, Svelte y JavaScript sin framework.
+
+- [Liquid Glass Forge](https://github.com/namipsg/liquid-glass-forge): Efectos de refracción de vidrio para controles HTML mediante WebGL2 o CPU, con integración en React, Vue y Angular.
+
+- [Detent UI](https://github.com/ds-spec/detent-ui): Componentes y bloques React para productos de IA, desde selectores de modelos y entradas de prompts hasta revisión de cambios de agentes.
+
+- [SurveyJS](https://github.com/surveyjs/survey-library): Biblioteca JavaScript para renderizar formularios dinámicos, encuestas y asistentes de varios pasos definidos mediante JSON.
+
+- [Britecharts](https://github.com/britecharts/britecharts): Biblioteca de gráficos orientada a integrar visualizaciones accesibles mediante scripts o configuraciones JSON.
+
+- [Shaderpad](https://github.com/miseryco/shaderpad): Biblioteca ligera sin dependencias que reduce el código repetitivo al trabajar con fragment shaders.
+
+- [PureJsImage](https://github.com/PureJsImage/PureJsImage): Procesamiento de imágenes en JavaScript con códecs TypeScript sin dependencias, orientado a reducir consumo de memoria en navegador, Node.js y Lambda.
+
+- [Phoria2](https://github.com/kevinroast/phoria2): Biblioteca ligera para experimentar con gráficos y escenas 3D en la web.
+
+- [Paper Shaders](https://github.com/paper-design/shaders): Shaders para Canvas sin dependencias, disponibles como paquetes npm y editables desde Paper.
+
+- [Walzer](https://github.com/DominikScholz/walzer): Herramienta de composición musical mediante JavaScript con editor en vivo y motor de reproducción Rust/WASM.
+
+- [React Native Playback Controls](https://github.com/V3RON/react-native-playback-controls): Integra controles multimedia del sistema en React Native, incluidos pantalla de bloqueo, notificaciones y botones Bluetooth, sin gestionar la reproducción de audio.
+
+- [Enriched Markdown](https://github.com/software-mansion/enriched-markdown): Solución multiplataforma para representar texto enriquecido basado en Markdown.
+
+- [React Native Animated Observer](https://github.com/satya164/react-native-animated-observer): Utilidad para convertir valores animados entre Animated y Reanimated.
+
+- [React Native Bottom Tabs](https://github.com/callstack/react-native-bottom-tabs): Componente de navegación inferior que utiliza pestañas nativas en React Native.
+
+- [React Native Data Scanner](https://github.com/mrousavy/react-native-data-scanner): Escáner para capturar códigos QR y códigos de barras en aplicaciones React Native.
+
+- [Radashi](https://github.com/radashi-org/radashi): Colección de utilidades TypeScript tipadas, modulares y sin dependencias para operaciones comunes sobre datos.
+
+- [Better Notify](https://github.com/better-notify/better-notify): Biblioteca para centralizar el envío de notificaciones desde aplicaciones Node.js y Bun.
+
+- [Microlighter](https://github.com/davatron5000/microlighter): Resaltador de sintaxis sin dependencias que aprovecha la API CSS Custom Highlight del navegador.
+
+- [Satteri](https://github.com/bruits/satteri): Herramientas de procesamiento de Markdown y MDX para el ecosistema JavaScript.
+
+- [Persona](https://github.com/runtypelabs/persona): Biblioteca extensible para construir experiencias web agénticas con JavaScript y soporte nativo para WebMCP.
+
+- [Fiber](https://github.com/gofiber/fiber): Framework web para Go inspirado en Express, orientado a construir APIs y servicios HTTP.
+
 - [SolidJS](https://github.com/solidjs/solid): Librería declarativa para interfaces web con reactividad de grano fino y sin Virtual DOM.
 
 - [Graphlib](https://github.com/dagrejs/graphlib): Librería de grafos para analizar dependencias, detectar ciclos, calcular rutas y realizar ordenamiento topológico.
