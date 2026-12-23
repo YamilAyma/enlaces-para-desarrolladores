@@ -219,6 +219,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [PostgREST](https://github.com/PostgREST/postgrest): Genera una API REST desde una base de datos PostgreSQL existente, con autenticación mediante JWT y documentación OpenAPI.
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
+- [URL to Markdown (Apify)](https://apify.com/plainprobe/url-to-markdown): API y herramienta MCP alojada que convierte páginas web y archivos PDF, DOCX o PPTX en línea en Markdown limpio, con título, autor, fecha y número de tokens. Se cobra 1 USD por cada 1.000 páginas en Apify; las URL que fallan no se cobran.
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
 - [Da.gd](https://da.gd/): Acortador de URLs minimalista y potente con soporte para terminal.
 - [Aptoide API](https://ws75.aptoide.com/api/7/apps/search?info=1): Documentación para acceder a los datos de aplicaciones de la tienda Aptoide.
@@ -231,6 +232,10 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
 ## 🖥️ Técnico:
 
+- [Olo](https://github.com/benmyles/olo): Entorno de escritorio Linux inspirado en BeOS, escrito en Rust y construido sobre Wayland con un conjunto compartido de componentes.
+- [TUI](https://github.com/vercel-labs/tui): Herramientas para crear aplicaciones de terminal en TypeScript compiladas a código nativo.
+- [iDroid](https://github.com/tiann/iDroid): Proyecto experimental que busca ejecutar sistemas de Apple en Android sin root ni emulación convencional.
+- [Openpilot](https://github.com/commaai/openpilot): Sistema operativo abierto para robótica aplicado a asistencia a la conducción en vehículos compatibles.
 - [Trino](https://github.com/trinodb/trino): Motor distribuido de consultas SQL para analizar datos de múltiples fuentes y almacenes.
 - [Madeira](https://github.com/willfaust/Madeira): Proyecto de compatibilidad para ejecutar juegos Windows x86-64 en iOS mediante emulación y capas de traducción.
 - [AnyPS5](https://github.com/boykopovar/AnyPS5): Proyecto de compatibilidad de ejecutables de PS5 con Linux y Windows.
@@ -378,6 +383,26 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 ## 🛠️ HERRAMIENTAS:
 
+- [Flashwright](https://github.com/xcodebeast/flashwright): Framework de pruebas end-to-end que se presenta como alternativa compatible con Playwright.
+- [Tinkerfont](https://tinkerfont.com/): Extensión para Chrome y Firefox que permite inspeccionar y probar tipografías directamente sobre sitios web.
+- [FaviconDL](https://favicondl.com/es/): Extractor de favicons que permite descargar el icono de un sitio web a partir de su dirección.
+- [ASC11](https://asc11.com/): Generador de arte ASCII a partir de imágenes, vídeos o cámara, con opciones de tramado y exportación.
+- [Astrobook](https://github.com/ocavue/astrobook): Alternativa minimalista a Storybook para explorar y documentar componentes de interfaz.
+- [Tailremote](https://github.com/LewisOrton/tailremote): Herramienta de escritorio remoto con cliente anfitrión nativo para macOS, Windows y Linux, orientada a conexiones por Tailscale o LAN.
+- [Postbird](https://github.com/Paxa/postbird): Cliente gráfico de código abierto para explorar y administrar bases de datos PostgreSQL desde el escritorio.
+- [Wakaru](https://github.com/pionxzh/wakaru): Descompilador de JavaScript orientado a recuperar estructuras legibles de código frontend empaquetado.
+- [Nudeps](https://github.com/nudeps/nudeps): Herramienta para gestionar dependencias JavaScript con una experiencia similar a la de un bundler.
+- [Npmchart](https://www.npmchart.com/): Consulta tendencias de descargas, versiones y actividad de repositorios de paquetes npm.
+- [Xtarter](https://github.com/agustinusnathaniel/xtarter): Conjunto de herramientas para iniciar proyectos JavaScript y TypeScript desde plantillas y aplicar configuraciones de calidad a proyectos existentes.
+- [X18n](https://github.com/x18n-dev/x18n): Utilidades independientes del framework para inspeccionar, validar y gestionar traducciones de aplicaciones.
+- [Pele](https://github.com/obsidianmd/pele): Herramienta de renderizado de diagramas Mermaid.
+- [Lunaria](https://github.com/lunariajs/lunaria): Herramientas para gestionar el estado de las traducciones en proyectos de código abierto.
+- [pgAdmin](https://github.com/pgadmin-org/pgadmin4): Plataforma gráfica de administración y desarrollo para PostgreSQL, con herramientas de consulta y gestión de objetos.
+- [Tear](https://github.com/anomalyco/tear): Herramienta de simulación determinista y pruebas basadas en modelos para verificar el comportamiento del software.
+- [Passenger](https://github.com/Zaneris/passenger): IDE abierto para C# y .NET construido con Avalonia, con editor Roslyn, depuración y perfilado.
+- [Trivy](https://github.com/aquasecurity/trivy): Escáner de vulnerabilidades, configuraciones inseguras y secretos en contenedores, repositorios e infraestructura, con generación de SBOM.
+- [Fframes](https://github.com/dmtrKovalenko/fframes): Framework de renderizado programático de vídeo para generar contenido audiovisual mediante código.
+- [ObsLite](https://github.com/25Dark25/ObsLite): Grabador de pantalla ligero para Windows y Linux con codificación H.264, audio de escritorio y atajos globales; proyecto independiente de OBS Studio.
 - [fastlane](https://github.com/fastlane/fastlane): Automatiza la compilación, firma y publicación de aplicaciones iOS y Android.
 - [minikube](https://github.com/kubernetes/minikube): Ejecuta clústeres locales de Kubernetes para aprender, desarrollar y probar aplicaciones.
 - [Stryker](https://github.com/stryker-mutator/stryker-js): Framework de pruebas de mutación para JavaScript y TypeScript que evalúa la capacidad de las pruebas para detectar cambios y fallos.
@@ -848,6 +873,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [deed.page](https://deed.page): Hosting estático para agentes de IA y desarrolladores. Publica un HTML o una carpeta con una sola petición HTTP PUT o mediante un servidor MCP remoto y obtén una URL HTTPS en vivo. Plan gratuito sin registro: 25 sitios, 25 MB por sitio.
 ## 🤗 RELAX:
 
+- [Spotube](https://github.com/team-spotube/spotube): Aplicación de música en streaming de código abierto disponible para escritorio y dispositivos móviles.
 - [Myinstants](https://www.myinstants.com/es/index/cr/): Tablero de sonidos breves para entretenimiento.
 - [Server Survival](https://github.com/pshenok/server-survival): Juego de defensa de torres para aprender arquitectura cloud, gestión de tráfico y escalado.
 - [The Coding Love](https://thecodinglove.com/): Blog clásico de humor para desarrolladores con memes y GIFs sobre la vida en IT.
@@ -890,6 +916,9 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Theatre.js](https://github.com/theatre-js/theatre): Una biblioteca de animación para JS que permite diseñar movimientos web complejos y cinemáticos en DOM, Three.js o Canvas mediante un editor visual e interactivo en tiempo real.
 ## 🅰️ Iconos:
 
+- [SVG/icons](https://svgicons.com/): Buscador de iconos SVG de colecciones abiertas con opciones de personalización y exportación a React y Vue.
+- [Logos Apps](https://github.com/ln-dev7/logos-apps): Colección abierta de logotipos SVG de aplicaciones, herramientas y marcas tecnológicas.
+- [Master Icons](https://github.com/master-co/icons): Iconos de interfaz ajustados ópticamente para tamaños de 16, 20 y 24 píxeles, disponibles como SVG y componentes para varios frameworks.
 - [Animated Icons](https://github.com/pqoqubbw/icons): Colección de iconos animados.
 - [React Native Nano Icons](https://github.com/software-mansion-labs/react-native-nano-icons): Renderizado de iconos para React Native y Expo.
 - [MX Icons](https://mxicons.vercel.app/): Biblioteca abierta de iconos React personalizables con soporte de tree shaking.
@@ -934,6 +963,36 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 ## ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [NJX CSS UI](https://github.com/njbSaab/njx-css-ui): Biblioteca CSS para crear landing pages con temas, componentes y clases utilitarias mediante una sola hoja de estilos.
+- [Evil Buttons](https://github.com/BreezyHQ/evil-buttons): Registro de shadcn/ui con botones animados e interacciones visuales de estética irreverente.
+- [Edge Aura](https://github.com/takuyajodai/edge-aura): Motor Canvas 2D sin dependencias para generar resplandores orgánicos alrededor de la pantalla, con adaptador para React.
+- [Formscn](https://github.com/AbdullahMukadam/formscn): Constructor de formularios basado en shadcn/ui para componer interfaces de captura de datos.
+- [React FileManager](https://github.com/svar-widgets/react-filemanager): Componente React para integrar exploración y navegación de archivos en aplicaciones web.
+- [Loading UI](https://github.com/turbostarter/loading-ui): Colección de indicadores de carga y animaciones para comunicar estados de espera en interfaces web.
+- [Brainless](https://github.com/theswerd/brainless): Componentes shadcn inspirados en las interfaces de Claude Code, Codex y Grok para construir experiencias conversacionales.
+- [TheGridCN UI](https://github.com/educlopez/thegridcn-ui): Sistema de temas para shadcn/ui inspirado en la estética luminosa y geométrica de Tron: Ares.
+- [BagUI](https://github.com/anelkabag/bag-ui): Registro abierto de componentes, bloques, plantillas y animaciones para React, Next.js y Tailwind CSS.
+- [Canvas UI](https://github.com/DavidHDev/canvas-ui): Biblioteca de efectos WebGL sobre elementos HTML reales, compatible con React, Vue, Svelte y JavaScript sin framework.
+- [Liquid Glass Forge](https://github.com/namipsg/liquid-glass-forge): Efectos de refracción de vidrio para controles HTML mediante WebGL2 o CPU, con integración en React, Vue y Angular.
+- [Detent UI](https://github.com/ds-spec/detent-ui): Componentes y bloques React para productos de IA, desde selectores de modelos y entradas de prompts hasta revisión de cambios de agentes.
+- [SurveyJS](https://github.com/surveyjs/survey-library): Biblioteca JavaScript para renderizar formularios dinámicos, encuestas y asistentes de varios pasos definidos mediante JSON.
+- [Britecharts](https://github.com/britecharts/britecharts): Biblioteca de gráficos orientada a integrar visualizaciones accesibles mediante scripts o configuraciones JSON.
+- [Shaderpad](https://github.com/miseryco/shaderpad): Biblioteca ligera sin dependencias que reduce el código repetitivo al trabajar con fragment shaders.
+- [PureJsImage](https://github.com/PureJsImage/PureJsImage): Procesamiento de imágenes en JavaScript con códecs TypeScript sin dependencias, orientado a reducir consumo de memoria en navegador, Node.js y Lambda.
+- [Phoria2](https://github.com/kevinroast/phoria2): Biblioteca ligera para experimentar con gráficos y escenas 3D en la web.
+- [Paper Shaders](https://github.com/paper-design/shaders): Shaders para Canvas sin dependencias, disponibles como paquetes npm y editables desde Paper.
+- [Walzer](https://github.com/DominikScholz/walzer): Herramienta de composición musical mediante JavaScript con editor en vivo y motor de reproducción Rust/WASM.
+- [React Native Playback Controls](https://github.com/V3RON/react-native-playback-controls): Integra controles multimedia del sistema en React Native, incluidos pantalla de bloqueo, notificaciones y botones Bluetooth, sin gestionar la reproducción de audio.
+- [Enriched Markdown](https://github.com/software-mansion/enriched-markdown): Solución multiplataforma para representar texto enriquecido basado en Markdown.
+- [React Native Animated Observer](https://github.com/satya164/react-native-animated-observer): Utilidad para convertir valores animados entre Animated y Reanimated.
+- [React Native Bottom Tabs](https://github.com/callstack/react-native-bottom-tabs): Componente de navegación inferior que utiliza pestañas nativas en React Native.
+- [React Native Data Scanner](https://github.com/mrousavy/react-native-data-scanner): Escáner para capturar códigos QR y códigos de barras en aplicaciones React Native.
+- [Radashi](https://github.com/radashi-org/radashi): Colección de utilidades TypeScript tipadas, modulares y sin dependencias para operaciones comunes sobre datos.
+- [Better Notify](https://github.com/better-notify/better-notify): Biblioteca para centralizar el envío de notificaciones desde aplicaciones Node.js y Bun.
+- [Microlighter](https://github.com/davatron5000/microlighter): Resaltador de sintaxis sin dependencias que aprovecha la API CSS Custom Highlight del navegador.
+- [Satteri](https://github.com/bruits/satteri): Herramientas de procesamiento de Markdown y MDX para el ecosistema JavaScript.
+- [Persona](https://github.com/runtypelabs/persona): Biblioteca extensible para construir experiencias web agénticas con JavaScript y soporte nativo para WebMCP.
+- [Fiber](https://github.com/gofiber/fiber): Framework web para Go inspirado en Express, orientado a construir APIs y servicios HTTP.
 - [SolidJS](https://github.com/solidjs/solid): Librería declarativa para interfaces web con reactividad de grano fino y sin Virtual DOM.
 - [Graphlib](https://github.com/dagrejs/graphlib): Librería de grafos para analizar dependencias, detectar ciclos, calcular rutas y realizar ordenamiento topológico.
 - [threads.js](https://github.com/andywer/threads.js): Simplifica la ejecución de tareas intensivas mediante Web Workers y worker threads en navegadores, Node.js y Electron.
@@ -1487,6 +1546,8 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [dev.css](https://tangled.org/devins.page/dev.css): Framework de CSS sin clases (classless) ultraligero (~5.5 KB) diseñado para estilizar documentos HTML puros de forma moderna y totalmente responsive.
 ## 🏠 Self-Hosted (Autoalojado)
 
+- [VoidAuth](https://github.com/voidauth/voidauth): Solución de inicio de sesión único para centralizar la autenticación de servicios autoalojados.
+- [Apache Superset](https://github.com/apache/superset): Plataforma abierta de exploración y visualización de datos para construir consultas, gráficos y paneles analíticos.
 - [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
 - [Zoneless](https://github.com/zonelessdev/zoneless): Alternativa autoalojable a Stripe Connect orientada a pagos en USDC.
@@ -1569,6 +1630,13 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Feloxi](https://github.com/thesaadmirza/feloxi): Plataforma de monitoreo autoalojada y de código abierto para colas de tareas Celery. Escrita en Rust y Next.js, utiliza ClickHouse y no requiere SDK ni agentes.
 ## 🤖 IA
 
+- [Check Files](https://claude.com/check-files): Servicio de Claude que examina archivos en busca de indicios de generación con Claude; no constituye una prueba concluyente de autoría.
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills): Colección de habilidades para agentes que trabajan con Obsidian y formatos abiertos como Markdown, Bases y JSON Canvas.
+- [Freefall](https://github.com/walidboulanouar/freefall): Agente abierto para macOS que combina voz y pantalla para interactuar con aplicaciones mediante distintos modelos.
+- [Demolab](https://github.com/google-gemini/demolab): Colección de habilidades, prompts y scripts utilizados para construir y reproducir demostraciones de modelos Gemini.
+- [Game Autoresearch Bench](https://github.com/gameautoresearch/gameautoresearch.github.io): Benchmark de investigación que evalúa agentes de IA al entrenar políticas de juego bajo presupuestos de cómputo.
+- [Decepticon](https://github.com/BitterSecurity/Decepticon): Agente de IA para investigación de seguridad ofensiva y ejercicios de red team en entornos expresamente autorizados.
+- [Cinetic](https://github.com/Leonxlnx/cinetic): Herramienta para crear vídeos de lanzamiento y piezas de motion design mediante código con asistencia de agentes.
 - [Anima](https://github.com/Garinmckayl/anima): Skill de Claude Code para generar figuras biológicas interactivas e isométricas en páginas HTML independientes, con mecanismos explorables y citas de las fuentes.
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills): Colección de habilidades para agentes de IA que investigan redes sociales mediante análisis de publicaciones, comentarios, transcripciones, competidores y anuncios con la API de ScrapeCreators.
 - [AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge): Sistema de agentes de IA para analizar mercados, evaluar riesgos y ejecutar operaciones en Solana.
