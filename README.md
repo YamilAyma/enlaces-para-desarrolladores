@@ -258,6 +258,14 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🖥️ Técnico:
 
+- [Olo](https://github.com/benmyles/olo): Entorno de escritorio Linux inspirado en BeOS, escrito en Rust y construido sobre Wayland con un conjunto compartido de componentes.
+
+- [TUI](https://github.com/vercel-labs/tui): Herramientas para crear aplicaciones de terminal en TypeScript compiladas a código nativo.
+
+- [iDroid](https://github.com/tiann/iDroid): Proyecto experimental que busca ejecutar sistemas de Apple en Android sin root ni emulación convencional.
+
+- [Openpilot](https://github.com/commaai/openpilot): Sistema operativo abierto para robótica aplicado a asistencia a la conducción en vehículos compatibles.
+
 - [Trino](https://github.com/trinodb/trino): Motor distribuido de consultas SQL para analizar datos de múltiples fuentes y almacenes.
 
 - [Madeira](https://github.com/willfaust/Madeira): Proyecto de compatibilidad para ejecutar juegos Windows x86-64 en iOS mediante emulación y capas de traducción.
