@@ -244,6 +244,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
+- [URL to Markdown (Apify)](https://apify.com/plainprobe/url-to-markdown): API y herramienta MCP alojada que convierte páginas web y archivos PDF, DOCX o PPTX en línea en Markdown limpio, con título, autor, fecha y número de tokens. Se cobra 1 USD por cada 1.000 páginas en Apify; las URL que fallan no se cobran.
 
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
 - [Da.gd](https://da.gd/): Acortador de URLs minimalista y potente con soporte para terminal.
