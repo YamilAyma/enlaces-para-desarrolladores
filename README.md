@@ -1748,6 +1748,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🏠 Self-Hosted (Autoalojado)
 
+- [VoidAuth](https://github.com/voidauth/voidauth): Solución de inicio de sesión único para centralizar la autenticación de servicios autoalojados.
+
+- [Apache Superset](https://github.com/apache/superset): Plataforma abierta de exploración y visualización de datos para construir consultas, gráficos y paneles analíticos.
+
 - [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
