@@ -419,6 +419,46 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Flashwright](https://github.com/xcodebeast/flashwright): Framework de pruebas end-to-end que se presenta como alternativa compatible con Playwright.
+
+- [Tinkerfont](https://tinkerfont.com/): Extensión para Chrome y Firefox que permite inspeccionar y probar tipografías directamente sobre sitios web.
+
+- [FaviconDL](https://favicondl.com/es/): Extractor de favicons que permite descargar el icono de un sitio web a partir de su dirección.
+
+- [ASC11](https://asc11.com/): Generador de arte ASCII a partir de imágenes, vídeos o cámara, con opciones de tramado y exportación.
+
+- [Astrobook](https://github.com/ocavue/astrobook): Alternativa minimalista a Storybook para explorar y documentar componentes de interfaz.
+
+- [Tailremote](https://github.com/LewisOrton/tailremote): Herramienta de escritorio remoto con cliente anfitrión nativo para macOS, Windows y Linux, orientada a conexiones por Tailscale o LAN.
+
+- [Postbird](https://github.com/Paxa/postbird): Cliente gráfico de código abierto para explorar y administrar bases de datos PostgreSQL desde el escritorio.
+
+- [Wakaru](https://github.com/pionxzh/wakaru): Descompilador de JavaScript orientado a recuperar estructuras legibles de código frontend empaquetado.
+
+- [Nudeps](https://github.com/nudeps/nudeps): Herramienta para gestionar dependencias JavaScript con una experiencia similar a la de un bundler.
+
+- [Npmchart](https://www.npmchart.com/): Consulta tendencias de descargas, versiones y actividad de repositorios de paquetes npm.
+
+- [Xtarter](https://github.com/agustinusnathaniel/xtarter): Conjunto de herramientas para iniciar proyectos JavaScript y TypeScript desde plantillas y aplicar configuraciones de calidad a proyectos existentes.
+
+- [X18n](https://github.com/x18n-dev/x18n): Utilidades independientes del framework para inspeccionar, validar y gestionar traducciones de aplicaciones.
+
+- [Pele](https://github.com/obsidianmd/pele): Herramienta de renderizado de diagramas Mermaid.
+
+- [Lunaria](https://github.com/lunariajs/lunaria): Herramientas para gestionar el estado de las traducciones en proyectos de código abierto.
+
+- [pgAdmin](https://github.com/pgadmin-org/pgadmin4): Plataforma gráfica de administración y desarrollo para PostgreSQL, con herramientas de consulta y gestión de objetos.
+
+- [Tear](https://github.com/anomalyco/tear): Herramienta de simulación determinista y pruebas basadas en modelos para verificar el comportamiento del software.
+
+- [Passenger](https://github.com/Zaneris/passenger): IDE abierto para C# y .NET construido con Avalonia, con editor Roslyn, depuración y perfilado.
+
+- [Trivy](https://github.com/aquasecurity/trivy): Escáner de vulnerabilidades, configuraciones inseguras y secretos en contenedores, repositorios e infraestructura, con generación de SBOM.
+
+- [Fframes](https://github.com/dmtrKovalenko/fframes): Framework de renderizado programático de vídeo para generar contenido audiovisual mediante código.
+
+- [ObsLite](https://github.com/25Dark25/ObsLite): Grabador de pantalla ligero para Windows y Linux con codificación H.264, audio de escritorio y atajos globales; proyecto independiente de OBS Studio.
+
 - [fastlane](https://github.com/fastlane/fastlane): Automatiza la compilación, firma y publicación de aplicaciones iOS y Android.
 - [minikube](https://github.com/kubernetes/minikube): Ejecuta clústeres locales de Kubernetes para aprender, desarrollar y probar aplicaciones.
 - [Stryker](https://github.com/stryker-mutator/stryker-js): Framework de pruebas de mutación para JavaScript y TypeScript que evalúa la capacidad de las pruebas para detectar cambios y fallos.
