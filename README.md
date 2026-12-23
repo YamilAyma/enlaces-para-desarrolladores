@@ -1855,6 +1855,20 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🤖 IA
 
+- [Check Files](https://claude.com/check-files): Servicio de Claude que examina archivos en busca de indicios de generación con Claude; no constituye una prueba concluyente de autoría.
+
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills): Colección de habilidades para agentes que trabajan con Obsidian y formatos abiertos como Markdown, Bases y JSON Canvas.
+
+- [Freefall](https://github.com/walidboulanouar/freefall): Agente abierto para macOS que combina voz y pantalla para interactuar con aplicaciones mediante distintos modelos.
+
+- [Demolab](https://github.com/google-gemini/demolab): Colección de habilidades, prompts y scripts utilizados para construir y reproducir demostraciones de modelos Gemini.
+
+- [Game Autoresearch Bench](https://github.com/gameautoresearch/gameautoresearch.github.io): Benchmark de investigación que evalúa agentes de IA al entrenar políticas de juego bajo presupuestos de cómputo.
+
+- [Decepticon](https://github.com/BitterSecurity/Decepticon): Agente de IA para investigación de seguridad ofensiva y ejercicios de red team en entornos expresamente autorizados.
+
+- [Cinetic](https://github.com/Leonxlnx/cinetic): Herramienta para crear vídeos de lanzamiento y piezas de motion design mediante código con asistencia de agentes.
+
 - [Anima](https://github.com/Garinmckayl/anima): Skill de Claude Code para generar figuras biológicas interactivas e isométricas en páginas HTML independientes, con mecanismos explorables y citas de las fuentes.
 
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills): Colección de habilidades para agentes de IA que investigan redes sociales mediante análisis de publicaciones, comentarios, transcripciones, competidores y anuncios con la API de ScrapeCreators.
