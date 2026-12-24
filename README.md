@@ -256,6 +256,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
 - [Data and APIs](https://dataandapis.com/es): APIs REST de datos públicos sobre feriados, empresas, geografía y otros temas, con una única clave de API. Ofrece un plan gratuito con un cupo mensual de tokens.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
+- [QCode](https://qcode.cc): Servicio de API independiente para herramientas de programación con IA como Claude Code y Codex CLI; una sola clave funciona con los endpoints Anthropic Messages y compatibles con OpenAI (Chat Completions / Responses). Planes personales desde $9 al mes y paquetes de pago por uso desde $4.
 
 ### 🖥️ Técnico:
 
