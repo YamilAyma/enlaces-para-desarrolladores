@@ -2278,6 +2278,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Pafolios](https://pafolios.com/): Galería de portafolios personales creativos y memorables para desarrolladores y diseñadores.
 - [OGImageGallery](https://www.ogimage.gallery/): Inspiración para el diseño de imágenes de Open Graph que capturan la atención en redes sociales.
 - [Land-book](https://land-book.com/): Galería de diseño web seleccionada a mano que destaca por su calidad visual y técnica.
+- [Refto Explore](https://refto.one/explore): Galería gratuita de sitios web para buscar referencias de diseño, con filtros por categoría, estilo y tema.
 - [Godly Infinite Scroll](https://recent.design/?ref=godly): Experiencia de exploración de sitios web sin fin para descubrir las últimas tendencias de diseño.
 - [SaaSpo](https://saaspo.com/): La mejor fuente de inspiración visual para el diseño de interfaces de aplicaciones SaaS modernas.
 - [Open Designs](http://www.opendesigns.org/): Repositorio veterano de plantillas de diseño de código abierto y recursos gratuitos para la web.
