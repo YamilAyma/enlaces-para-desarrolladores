@@ -199,6 +199,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): Colección de 754 habilidades estructuradas de ciberseguridad para agentes de IA (como Claude Code), mapeadas bajo marcos de la industria como MITRE ATT&CK y NIST.
 - [Turtletoy](https://turtletoy.net/): Plataforma para crear arte codificado a mano y trazable en línea mediante una API gráfica de JavaScript Turtle.
 -  [DebutPin](https://debutpin.com): Plataforma gratuita de lanzamiento para makers indie: publica tu producto, consigue votos y colecciona pins permanentes.
+- [CodeTrendy](https://codetrendy.com/): Directorio donde los makers publican y descubren nuevas startups, herramientas para desarrolladores y productos online.
 
 ### 📄 LISTAS
 
