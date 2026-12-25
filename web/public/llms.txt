@@ -98,6 +98,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [SkillsMP](https://skillsmp.com): Explora las habilidades del agente
 - [KawaiiLogos](https://github.com/SAWARATSUKI/KawaiiLogos): Versiones adorables y estilizadas de logos de empresas tecnológicas.
 - [Product Hunt](https://www.producthunt.com/): La plataforma de referencia para descubrir los lanzamientos de nuevos productos tech.
+- [FinderLaunch](https://finderlaunch.com/): Plataforma de lanzamiento y directorio de productos nuevos con votos, comentarios y ranking semanal. El lanzamiento gratuito se publica 65 días o más después del envío; incluye API REST y servidor MCP.
 - [TinyWidgets](https://tinywidgets.org/): Colección de widgets y componentes UI ligeros y reutilizables.
 - [DevOps Bash Tools](https://github.com/HariSekhon/DevOps-Bash-tools): Scripts de bash avanzados y utilidades para automatización en DevOps.
 - [Awesome CursorRules](https://github.com/PatrickJS/awesome-cursorrules): Recopilación de reglas y prompts optimizados para el editor de código Cursor.
@@ -1550,6 +1551,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Apache Superset](https://github.com/apache/superset): Plataforma abierta de exploración y visualización de datos para construir consultas, gráficos y paneles analíticos.
 - [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
+- [Nogon](https://github.com/asciimoo/nogon): Motor de búsqueda personal (antes Hister).
 - [Zoneless](https://github.com/zonelessdev/zoneless): Alternativa autoalojable a Stripe Connect orientada a pagos en USDC.
 - [ToolJet](https://github.com/ToolJet/ToolJet): Plataforma abierta para crear herramientas internas, paneles y flujos de trabajo.
 - [Payload](https://github.com/payloadcms/payload): Framework fullstack de Next.js con backend TypeScript, administración y CMS headless.
@@ -1998,6 +2000,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Pafolios](https://pafolios.com/): Galería de portafolios personales creativos y memorables para desarrolladores y diseñadores.
 - [OGImageGallery](https://www.ogimage.gallery/): Inspiración para el diseño de imágenes de Open Graph que capturan la atención en redes sociales.
 - [Land-book](https://land-book.com/): Galería de diseño web seleccionada a mano que destaca por su calidad visual y técnica.
+- [Refto Explore](https://refto.one/explore): Galería gratuita de sitios web para buscar referencias de diseño, con filtros por categoría, estilo y tema.
 - [Godly Infinite Scroll](https://recent.design/?ref=godly): Experiencia de exploración de sitios web sin fin para descubrir las últimas tendencias de diseño.
 - [SaaSpo](https://saaspo.com/): La mejor fuente de inspiración visual para el diseño de interfaces de aplicaciones SaaS modernas.
 - [Open Designs](http://www.opendesigns.org/): Repositorio veterano de plantillas de diseño de código abierto y recursos gratuitos para la web.
