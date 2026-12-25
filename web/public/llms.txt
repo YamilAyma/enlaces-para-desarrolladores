@@ -98,7 +98,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [SkillsMP](https://skillsmp.com): Explora las habilidades del agente
 - [KawaiiLogos](https://github.com/SAWARATSUKI/KawaiiLogos): Versiones adorables y estilizadas de logos de empresas tecnológicas.
 - [Product Hunt](https://www.producthunt.com/): La plataforma de referencia para descubrir los lanzamientos de nuevos productos tech.
-- [FinderLaunch](https://finderlaunch.com/): Plataforma de lanzamiento y directorio de productos nuevos con votos, comentarios y ranking semanal. El lanzamiento gratuito se publica 65 días o más después del envío; incluye API REST y servidor MCP.
+- [FinderLaunch](https://finderlaunch.com/): Plataforma de lanzamiento y directorio de productos nuevos con votos, comentarios y ranking semanal. La publicación gratuita requiere espera y no exige insignia; incluye API REST y servidor MCP.
 - [TinyWidgets](https://tinywidgets.org/): Colección de widgets y componentes UI ligeros y reutilizables.
 - [DevOps Bash Tools](https://github.com/HariSekhon/DevOps-Bash-tools): Scripts de bash avanzados y utilidades para automatización en DevOps.
 - [Awesome CursorRules](https://github.com/PatrickJS/awesome-cursorrules): Recopilación de reglas y prompts optimizados para el editor de código Cursor.
@@ -186,6 +186,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): Colección de 754 habilidades estructuradas de ciberseguridad para agentes de IA (como Claude Code), mapeadas bajo marcos de la industria como MITRE ATT&CK y NIST.
 - [Turtletoy](https://turtletoy.net/): Plataforma para crear arte codificado a mano y trazable en línea mediante una API gráfica de JavaScript Turtle.
 - [DebutPin](https://debutpin.com): Plataforma gratuita de lanzamiento para makers indie: publica tu producto, consigue votos y colecciona pins permanentes.
+- [CodeTrendy](https://codetrendy.com/): Directorio de startups, herramientas y productos digitales. La publicación gratuita requiere mostrar su insignia en el sitio y esperar; ofrece planes de pago.
 ## 📄 LISTAS
 
 - [ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes): Recopilación de extensiones de Chrome con guías en chino.
@@ -827,7 +828,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [docker-android](https://github.com/budtmo/docker-android): Entorno de emulación Android en contenedores Docker con soporte para noVNC, grabación de pruebas y automatización.
 - [pdfcraft](https://github.com/PDFCraftTool/pdfcraft): Toolkit de PDF de código abierto y privado que procesa archivos en el navegador mediante WebAssembly sin enviar datos al servidor.
 - [it-tools](https://github.com/CorentinTh/it-tools): Colección masiva de herramientas útiles para desarrolladores (conversores, generadores, criptografía) en una sola interfaz web ligera.
-- [Buidl Now!](https://buidlnow.com/): Colección gratuita de herramientas para desarrolladores en el navegador (formateo y conversión de JSON, YAML, SQL y XML, JWT, hashes, cron, UUID, QR) y utilidades para Ethereum, sin registro.
+- [Buidl Now!](https://buidl.pzza.works/): Colección gratuita de herramientas para desarrolladores en el navegador (formateo y conversión de JSON, YAML, SQL y XML, JWT, hashes, cron, UUID, QR) y utilidades para Ethereum, sin registro.
 - [Refero Styles](https://styles.refero.design/): Biblioteca curada de estilos visuales y patrones de diseño extraídos de productos reales para inspirar y guiar la creación de interfaces.
 - [Easy UI](https://github.com/DarkInventor/easy-ui): Colección de componentes y plantillas web premium construidos con TypeScript y MDX para acelerar el desarrollo frontend.
 - [TextLab](https://javii.tools/textlab): Generador de mockups precisos para redes sociales y mensajería como iMessage, WhatsApp e Instagram. Permite exportar capturas realistas de texto.
@@ -1329,6 +1330,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [RosenCharts](https://rosencharts.com/): Biblioteca de componentes de gráficos interactivos y altamente personalizables para Tailwind CSS, diseñada para integrarse sin esfuerzo y mejorar la visualización de datos en la web.
 - [Animal Island UI](https://guokaigdg.github.io/animal-island-ui/): Una preciosa librería de componentes UI interactivos inspirados en la estética lúdica y colorida del juego Animal Crossing.
 - [Hyperiux Vault](https://vault.hyperiux.com/): Colección de efectos de animación y componentes interactivos para Next.js, instalables mediante una CLI que copia el código fuente directamente en tu proyecto.
+- [ReactHive UI](https://reacthive.dev/): Componentes animados para React y Next.js, gratuitos y de código abierto (MIT): fondos, animaciones de scroll, sliders, galerías, transiciones de página y menús. Se instalan con la CLI de shadcn o copiando el archivo.
 ## 🧩 PLANTILLAS Y EJEMPLOS:
 
 - [Astro Shopify](https://github.com/Masoud-M/astro-shopify): Plantilla beta de comercio electrónico con Astro, Shopify headless y Decap CMS.
