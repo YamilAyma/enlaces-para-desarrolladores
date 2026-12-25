@@ -2032,6 +2032,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [skills](https://github.com/browser-act/skills): CLI de automatización de navegadores optimizado para agentes de IA.
 - [ODS](https://github.com/Osmantic/ODS): Transforma cualquier equipo en un servidor local de IA con soporte para LLMs y RAG.
 - [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server): Servidor MCP para manipular diagramas de Draw.io desde asistentes de IA.
+- [Matlack MCP](https://matlack.io/mcp): Conector alojado para preparar borradores de propuestas y solicitudes de firma de PDF desde clientes compatibles. Una persona revisa y confirma el envío en Matlack.
 - [skills](https://github.com/google/skills): Colección de habilidades para agentes de IA enfocadas en tecnologías y APIs de Google.
 - [palmier-pro](https://www.palmier.io/): Editor de video para macOS optimizado para flujos de trabajo con IA.
 - [Chat2DB](https://chat2db.ai/es-ES): Cliente de bases de datos relacionales y NoSQL con asistente SQL de IA.
