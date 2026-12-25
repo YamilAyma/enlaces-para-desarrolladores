@@ -13,6 +13,8 @@ He separado mi lista en categorías para que puedas buscarlo mejor.
 ⭐ Agrega una estrella a este repositorio, pronto habrán más enlaces 🚀.
 Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
+¿Quieres descubrir, rescatar o aclarar un recurso? [Contribuye a la colección](CONTRIBUTING.md).
+
 ### 📦 PACKS (Colección de recursos, prepara tiempo libre si quieres profundizar)
 
 - [UI Skills Directory](https://www.ui-skills.com/): Directorio de skills de accesibilidad, movimiento y calidad de interfaces.
@@ -1759,7 +1761,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Directus](https://github.com/directus/directus): Plataforma de datos y CMS autoalojable que expone bases de datos SQL mediante APIs REST y GraphQL; consultar sus condiciones de licencia.
 
 - [Databasus](https://github.com/databasus/databasus): Copias de seguridad para PostgreSQL, MySQL, MariaDB y MongoDB.
-- [Nogon](https://github.com/asciimoo/nogon) (antes Hister): Motor de búsqueda personal.
+- [Nogon](https://github.com/asciimoo/nogon): Motor de búsqueda personal (antes Hister).
 - [Zoneless](https://github.com/zonelessdev/zoneless): Alternativa autoalojable a Stripe Connect orientada a pagos en USDC.
 - [ToolJet](https://github.com/ToolJet/ToolJet): Plataforma abierta para crear herramientas internas, paneles y flujos de trabajo.
 - [Payload](https://github.com/payloadcms/payload): Framework fullstack de Next.js con backend TypeScript, administración y CMS headless.
