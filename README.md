@@ -2137,6 +2137,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
 - [Magic Hour MCP](https://magichour.ai/mcp): Servidor MCP de código abierto (Apache-2.0) con versión alojada (Streamable HTTP) para generar y editar video, imágenes y audio desde agentes de IA mediante la API de Magic Hour. Cuenta gratuita con créditos iniciales; planes de pago según uso.
 - [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto para descubrir APIs de datos públicos y consultar su documentación. Las llamadas a los endpoints requieren una clave de Data and APIs.
+- [MartLLM MCP](https://martllm.com/docs/mcp): Servidor MCP alojado (`https://api.martllm.com/mcp`) para que agentes de IA generen video, imágenes, música y voz con una sola clave de API de MartLLM. Servicio de pago con saldo prepago; las herramientas de consulta de precios y modelos (`https://api.martllm.com/mcp/public`) funcionan sin cuenta.
 
 #### 🧠 Modelos y Datos
 
