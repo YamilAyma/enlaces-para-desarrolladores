@@ -286,6 +286,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [FlightScnr Pi](https://github.com/yashmulgaonkar/FlightScnr_Pi): Radar de escritorio para visualizar aeronaves y embarcaciones en tiempo real mediante Raspberry Pi y una pantalla circular.
 
 - [Microduck RL](https://github.com/pollen-robotics/microduck_rl): Entornos de entrenamiento por refuerzo para Microduck.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks): Perro robot para imprimir en 3D con doce servos comunes y un ESP32. Un solo archivo de Python define las medidas y genera piezas, lista de compra y guía; la forma de caminar se busca en simulación.
 - [svelteesp32](https://github.com/BCsabaEngine/svelteesp32): Empaqueta aplicaciones Svelte, React, Angular o Vue en una cabecera C++ para servirlas desde ESP32 o ESP8266.
 
 - [Framework Benchmarks](https://github.com/lissy93/framework-benchmarks): Una misma aplicación implementada en distintos frameworks frontend para comparar rendimiento.
