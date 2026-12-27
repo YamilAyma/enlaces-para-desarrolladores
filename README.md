@@ -1171,6 +1171,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [json-difference](https://github.com/lukascivil/json-difference): Compara estructuras JSON y devuelve los valores añadidos, eliminados y modificados mediante rutas.
 
 - [pretty-ms](https://github.com/sindresorhus/pretty-ms): Convierte duraciones en milisegundos a formatos legibles, compactos o de cronómetro.
+- [string-width](https://github.com/sindresorhus/string-width): Librería de JavaScript para calcular el ancho visual de textos Unicode en columnas de terminal, incluyendo emojis y caracteres de ancho doble.
 
 - [Face Recognition SDK](https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK): SDK de detección facial y reconocimiento para Windows y Linux; requiere atención al consentimiento y tratamiento de datos biométricos.
 
