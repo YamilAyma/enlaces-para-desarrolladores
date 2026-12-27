@@ -972,6 +972,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Spoof Me](https://spoof-me.com/): Extensión para Chrome y Firefox que cambia el User-Agent, el idioma, la zona horaria y la pantalla del navegador para probar un sitio como lo vería un usuario de otro país o dispositivo.
 - [OnlineCompiler.io](https://onlinecompiler.io/es/compilador-online): Compilador online gratuito para 46 lenguajes, sin cuenta ni anuncios; el código se ejecuta en servidores externos, no en tu equipo. Incluye una API para ejecutar código y calificarlo con casos de prueba.
 - [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
+- [Zipline](https://zipline.fast): Ejecuta los jobs de GitHub Actions en máquinas Linux de 2 a 64 vCPU cambiando la línea `runs-on`. De pago por uso, con 12.000 minutos de vCPU gratis al mes; requiere cuenta de GitHub.
 
 #### Despliegue:
 
