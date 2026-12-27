@@ -1313,6 +1313,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [uFuzzy](https://github.com/leeoniya/uFuzzy): Motor ligero de búsqueda difusa para JavaScript que filtra y ordena resultados tolerando coincidencias parciales, ideal para autocompletado y buscadores locales.
 - [Rough Notation](https://roughnotation.com/): Librería de JavaScript para crear anotaciones animadas con aspecto de dibujo a mano sobre elementos HTML, como subrayados, círculos y resaltados.
 - [lossless-json](https://github.com/josdejong/lossless-json): Librería de JavaScript y TypeScript para analizar y serializar JSON conservando la precisión y el formato de números grandes, con soporte para BigInt y detección de claves duplicadas.
+- [fast-json-patch](https://github.com/Starcounter-Jack/JSON-Patch): Librería de JavaScript para comparar documentos JSON y generar, validar y aplicar operaciones JSON Patch (RFC 6902).
 - [p-queue](https://github.com/sindresorhus/p-queue): Librería de JavaScript para gestionar colas de promesas en memoria con límites de concurrencia, prioridades y control de frecuencia de ejecución.
 - [Watermelon UI](https://ui.watermelon.sh/home): Colección de componentes UI, paneles y bloques listos para aplicaciones React.
 - [sonner](https://sonner.emilkowal.ski/): Librería de notificaciones tipo toast elegante y ligera para aplicaciones React.
