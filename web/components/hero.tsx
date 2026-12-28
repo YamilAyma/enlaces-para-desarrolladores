@@ -65,7 +65,7 @@ export function Hero() {
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-900/90 border border-white/10 hover:border-white/20 hover:text-white transition-colors text-xs"
           >
             <PlusCircle className="h-3 w-3 text-emerald-400" />
-            <span>Proponer Recurso</span>
+            <span>Contribuir sin programar</span>
           </a>
         </div>
 
