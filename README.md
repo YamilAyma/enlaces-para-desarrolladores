@@ -247,7 +247,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [PostgREST](https://github.com/PostgREST/postgrest): Genera una API REST desde una base de datos PostgreSQL existente, con autenticación mediante JWT y documentación OpenAPI.
 
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
-- [Google Jobs Scraper (Apify)](https://apify.com/johnvc/Google-Jobs-Scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
+- [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
 - [URL to Markdown (Apify)](https://apify.com/plainprobe/url-to-markdown): API y herramienta MCP alojada que convierte páginas web y archivos PDF, DOCX o PPTX en línea en Markdown limpio, con título, autor, fecha y número de tokens. Se cobra 1 USD por cada 1.000 páginas en Apify; las URL que fallan no se cobran.
 
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
@@ -470,7 +470,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Fframes](https://github.com/dmtrKovalenko/fframes): Framework de renderizado programático de vídeo para generar contenido audiovisual mediante código.
 
-- [ObsLite](https://github.com/25Dark25/ObsLite): Grabador de pantalla ligero para Windows y Linux con codificación H.264, audio de escritorio y atajos globales; proyecto independiente de OBS Studio.
+- [Tinycorder](https://github.com/25Dark25/Tinycorder): Grabador de pantalla ligero para Windows y Linux (antes ObsLite), con codificación H.264, audio de escritorio y atajos globales; proyecto independiente de OBS Studio.
 
 - [fastlane](https://github.com/fastlane/fastlane): Automatiza la compilación, firma y publicación de aplicaciones iOS y Android.
 - [minikube](https://github.com/kubernetes/minikube): Ejecuta clústeres locales de Kubernetes para aprender, desarrollar y probar aplicaciones.
@@ -654,7 +654,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [PDF Fan — Extraer páginas de un PDF](https://pdf.fan/es/extraer-paginas-pdf/): Herramienta gratuita en español y sin registro para seleccionar páginas por miniatura o por rangos (por ejemplo, 2, 5–7). Permite previsualizar cada página y exporta la selección en el orden del documento original. El PDF original se procesa en el navegador y se sube una copia temporal del resultado para el enlace de descarga.
 - [zdoc](https://zdoc.app/es): Herramienta gratuita para traducir READMEs de GitHub a múltiples idiomas y mantenerlos actualizados.
 - [muJS](https://mujs.org/): Librería de navegación AJAX de 5KB como alternativa ligera a Turbo y htmx.
-- [Antra](https://github.com/anandprtp/Antra): Aplicación de escritorio para convertir enlaces de música en descargas locales etiquetadas.
+- [Antra](https://github.com/antraverse/Antra): Aplicación de escritorio para convertir enlaces de música en descargas locales etiquetadas.
 - [voice-pro](https://github.com/abus-aikorea/voice-pro): Interfaz web para síntesis de voz, clonación de voz y procesamiento de audio.
 - [gh-stack](https://docs.github.com/en/pull-requests/how-tos/stacked-pull-requests): Herramienta para la gestión y flujo de Pull Requests apilados en GitHub.
 - [letsseal](https://letsseal.org/): Estándar abierto para verificar la autenticidad e integridad de archivos digitales.
@@ -1365,7 +1365,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [BonBonButtons](https://simurai.com/archive/buttons/): Archivo de botones clásicos con una estética "caramelo" y efectos visuales únicos.
 - [Shadcn UI Expansions](https://shadcnui-expansions.typeart.cc/): Colección de componentes adicionales y extensiones para el ecosistema Shadcn.
 - [Bundui](https://bundui.io/): Librería de componentes ligeros y estilizados para acelerar el desarrollo frontend.
-- [Reshaped](https://www.reshaped.so/): Sistema de diseño profesional enfocado en la accesibilidad y la experiencia de desarrollo.
+- [Reshaped](https://reshaped.so/): Sistema de diseño profesional enfocado en la accesibilidad y la experiencia de desarrollo.
 - [SolidUI](https://www.solid-ui.com/): Conjunto de componentes de interfaz de alta fidelidad construidos específicamente para SolidJS.
 - [Snipzy](https://snipzy.dev/): Repositorio curado de snippets interactivos de HTML, CSS y JavaScript listos para usar.
 - [Kelp UI](https://kelpui.com/): Biblioteca de componentes moderna con un enfoque en la simplicidad y el rendimiento.
@@ -2035,7 +2035,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [skills](https://github.com/browser-act/skills): CLI de automatización de navegadores optimizado para agentes de IA.
 - [ODS](https://github.com/Osmantic/ODS): Transforma cualquier equipo en un servidor local de IA con soporte para LLMs y RAG.
 - [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server): Servidor MCP para manipular diagramas de Draw.io desde asistentes de IA.
-- [Matlack MCP](https://matlack.io/mcp): Conector alojado para preparar borradores de propuestas y solicitudes de firma de PDF desde clientes compatibles. Una persona revisa y confirma el envío en Matlack.
+- [Matlack MCP](https://matlack.io/mcp): Conector alojado para preparar borradores de propuestas y solicitudes de firma de PDF desde clientes compatibles. Requiere cuenta para guardar borradores; una persona revisa y confirma el envío en Matlack.
 - [skills](https://github.com/google/skills): Colección de habilidades para agentes de IA enfocadas en tecnologías y APIs de Google.
 - [palmier-pro](https://www.palmier.io/): Editor de video para macOS optimizado para flujos de trabajo con IA.
 - [Chat2DB](https://chat2db.ai/es-ES): Cliente de bases de datos relacionales y NoSQL con asistente SQL de IA.
@@ -2141,7 +2141,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp): Servidor MCP de código abierto (MIT), con versión alojada, que da a los agentes de IA datos de DEX en más de 30 blockchains: búsqueda de tokens, liquidez y volumen de pools, OHLCV e indicadores como RSI y MACD.
 - [Magic Hour MCP](https://magichour.ai/mcp): Servidor MCP de código abierto (Apache-2.0) con versión alojada (Streamable HTTP) para generar y editar video, imágenes y audio desde agentes de IA mediante la API de Magic Hour. Cuenta gratuita con créditos iniciales; planes de pago según uso.
 - [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto para descubrir APIs de datos públicos y consultar su documentación. Las llamadas a los endpoints requieren una clave de Data and APIs.
-- [MartLLM MCP](https://martllm.com/docs/mcp): Servidor MCP alojado (`https://api.martllm.com/mcp`) para que agentes de IA generen video, imágenes, música y voz con una sola clave de API de MartLLM. Servicio de pago con saldo prepago; las herramientas de consulta de precios y modelos (`https://api.martllm.com/mcp/public`) funcionan sin cuenta.
+- [MartLLM MCP](https://martllm.com/docs/mcp): Servidor MCP alojado (`https://api.martllm.com/mcp`) para generar video, imágenes, música y voz desde agentes de IA. Servicio de pago con saldo prepago; consulta pública de precios y modelos sin cuenta. Envía solicitudes a terceros y, según su política, conserva entradas de imagen y video durante 90 días.
 
 #### 🧠 Modelos y Datos
 
