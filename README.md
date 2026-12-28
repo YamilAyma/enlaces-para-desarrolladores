@@ -973,6 +973,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [OnlineCompiler.io](https://onlinecompiler.io/es/compilador-online): Compilador online gratuito para 46 lenguajes, sin cuenta ni anuncios; el código se ejecuta en servidores externos, no en tu equipo. Incluye una API para ejecutar código y calificarlo con casos de prueba.
 - [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
 
+- [Conversor SRT y VTT de Panawe](https://panawe.com/es/tools/srt-to-vtt): Convierte subtítulos entre SRT, WebVTT y texto y desplaza los tiempos, útil para el elemento `<track>` de HTML5. Funciona en el navegador, sin cuenta y sin subir el archivo; de TXT a SRT, los tiempos son estimados.
+
 #### Despliegue:
 
 - [FindHost](https://www.findhost.app/): Directorio comparativo de atributos de proveedores de alojamiento.
