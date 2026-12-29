@@ -1913,6 +1913,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🤖 IA
 
+- [Launch Video Skill](https://github.com/SiddDevZ/launch-video-skill): Skill con licencia MIT para crear vídeos de lanzamiento de productos con una composición que mantiene fijo el logotipo mientras alterna las escenas a su alrededor.
+
 - [Check Files](https://claude.com/check-files): Servicio de Claude que examina archivos en busca de indicios de generación con Claude; no constituye una prueba concluyente de autoría.
 
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills): Colección de habilidades para agentes que trabajan con Obsidian y formatos abiertos como Markdown, Bases y JSON Canvas.
