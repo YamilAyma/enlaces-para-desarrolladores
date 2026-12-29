@@ -1099,6 +1099,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Smooothy](https://github.com/vallafederico/smooothy): Biblioteca JavaScript y TypeScript para construir carruseles personalizables con arrastre, ajuste a diapositivas, bucles infinitos y control del movimiento mediante una API extensible.
+
 - [UIStacks](https://github.com/nazmijavier/uistacks): Componentes React animados para interfaces de agentes de IA, paneles y flujos de pago, con Tailwind CSS y Motion; incluye una colección gratuita bajo licencia MIT.
 
 - [UIArc](https://github.com/kuratlielia/uiarc): Componentes y bloques React de código abierto con animaciones integradas, instalables mediante la CLI de shadcn o copiando su código.
@@ -1117,7 +1119,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [ThumbHash](https://github.com/evanw/thumbhash): Representación compacta de imágenes que permite mostrar una previsualización borrosa mientras se carga el archivo original.
 
-- [OriginKit](https://www.originkit.dev/): Colección de componentes animados para sitios web, con código reutilizable, integración con Framer y acceso mediante MCP.
+- [OriginKit](https://www.originkit.dev/): Colección de componentes animados para sitios web, incluidos fondos, galerías y efectos de texto, con código React, integración con Framer y acceso mediante MCP sujeto a límites de uso.
 
 - [UISpace](https://github.com/zernonia/uispace): Componentes centrados en movimiento con un núcleo independiente del framework y adaptadores para React, Vue, Svelte, Solid, Angular y Web Components.
 
