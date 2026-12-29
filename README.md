@@ -1608,6 +1608,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 📚 DOCUMENTACIÓN UTIL
 
+- [50 Design Words — Isaac](https://x.com/isaacdsign/status/2136887219574939948): Publicación sobre vocabulario de diseño de interfaces para describir componentes y comunicar con mayor precisión la intención visual a herramientas de IA.
+
 - [AI Game Modding Guides](https://gitlab.com/trevaintdead/ai-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
 
 - [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
