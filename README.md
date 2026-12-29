@@ -1044,6 +1044,10 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🅰️ Iconos:
 
+- [Neat Icons](https://neaticons.com/): Colección de iconos en seis estilos sobre una cuadrícula de 24 px, con archivos Figma, SVG y componentes React y Vue. Ofrece un conjunto gratuito y un catálogo comercial con animaciones e integración MCP.
+
+- [Keyline Icons](https://github.com/keyline-icons/keyline-icons): Colección de iconos MIT para shadcn/ui con variantes de trazo, relleno y dos tonos, esquinas redondeadas o angulares y cuadrícula de 24 × 24.
+
 - [SVG/icons](https://svgicons.com/): Buscador de iconos SVG de colecciones abiertas con opciones de personalización y exportación a React y Vue.
 
 - [Logos Apps](https://github.com/ln-dev7/logos-apps): Colección abierta de logotipos SVG de aplicaciones, herramientas y marcas tecnológicas.
