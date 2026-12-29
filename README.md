@@ -2243,9 +2243,15 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 💫 INSPIRACIÓN
 
+- [Pretty DMG](https://prettydmg.com/): Galería de ventanas de instalación DMG capturadas de aplicaciones macOS reales, organizada por estilos visuales como ilustración, tipografía y minimalismo.
+
+- [Design no Koto](https://designnokoto.com/): Galería japonesa de diseño web con vistas de escritorio y móvil, filtros por color, tono, sector y elementos de diseño.
+
+- [Open UI](https://github.com/21ar/open-ui): Colección curada de interacciones reales, patrones de movimiento y guías de diseño para estudiar soluciones de interfaz.
+
 - [Skillry AI Videos](https://skillry.dev/ai-videos/opus-5-5): Galería de vídeos generados con IA y ejemplos de prompts de creación.
 
-- [Cue](https://www.cuedesign.space/): Colección comercial de referencias de componentes y prompts para diseño de interfaces.
+- [Cue](https://www.cuedesign.space/): Plataforma de componentes React y referencias de diseño de interfaces, con una selección gratuita en su [repositorio de GitHub](https://github.com/madewithcue/cuedesign) y un catálogo comercial ampliado.
 - [Dribbble](https://dribbble.com/): Comunidad y galería de trabajos de diseño visual.
 - [Swipefile](https://swipefile.com/category/copywriting): Ejemplos de redacción publicitaria y titulares para estudiar comunicación de productos.
 - [Mirin](https://miirriin.com/category/reaction/): Recursos de vídeo de reacción para proyectos audiovisuales; consultar las condiciones de cada recurso.
