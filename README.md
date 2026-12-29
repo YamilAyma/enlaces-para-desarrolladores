@@ -976,6 +976,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
 - [Zipline](https://zipline.fast): Ejecuta los jobs de GitHub Actions en máquinas Linux de 2 a 64 vCPU cambiando la línea `runs-on`. De pago por uso, con 12.000 minutos de vCPU gratis al mes; requiere cuenta de GitHub.
 
+- [Conversor SRT y VTT de Panawe](https://panawe.com/es/tools/srt-to-vtt): Convierte subtítulos entre SRT, WebVTT y texto y desplaza los tiempos, útil para el elemento `<track>` de HTML5. Funciona en el navegador, sin cuenta y sin subir el archivo; de TXT a SRT, los tiempos son estimados.
+
 #### Despliegue:
 
 - [FindHost](https://www.findhost.app/): Directorio comparativo de atributos de proveedores de alojamiento.
