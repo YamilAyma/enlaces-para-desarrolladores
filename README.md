@@ -260,6 +260,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [DexPaprika](https://dexpaprika.com/): API REST de datos de DEX en cadena (pools, precios de tokens, swaps, OHLCV y liquidez) en más de 30 blockchains, con streaming de precios por SSE. Funciona sin clave de API; hay planes de pago.
 - [Data and APIs](https://dataandapis.com/es): APIs REST de datos públicos sobre feriados, empresas, geografía y otros temas, con una única clave de API. Ofrece un plan gratuito con un cupo mensual de tokens.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
+- [Pepys API](https://pepys.co/docs/api): API REST y servidor MCP para transcribir grabaciones y recuperar texto con marcas de tiempo. Requiere cuenta y créditos; procesa audio en la nube con proveedores externos. Las grabaciones subidas se eliminan por defecto tras unos 30 días; las transcripciones permanecen hasta que se eliminen.
 
 ### 🖥️ Técnico:
 
@@ -1520,6 +1521,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Animal Island UI](https://guokaigdg.github.io/animal-island-ui/): Una preciosa librería de componentes UI interactivos inspirados en la estética lúdica y colorida del juego Animal Crossing.
 - [Hyperiux Vault](https://vault.hyperiux.com/): Colección de efectos de animación y componentes interactivos para Next.js, instalables mediante una CLI que copia el código fuente directamente en tu proyecto.
 - [ReactHive UI](https://reacthive.dev/): Componentes animados para React y Next.js, gratuitos y de código abierto (MIT): fondos, animaciones de scroll, sliders, galerías, transiciones de página y menús. Se instalan con la CLI de shadcn o copiando el archivo.
+- [WebGPU Storm Clouds](https://github.com/anriku-ventures/webgpu-storm-clouds): Renderizador MIT de nubes y tormentas en tiempo real con WebGPU, shaders WGSL y ejemplos interactivos; la animación contiene destellos.
 
 ### 🧩 PLANTILLAS Y EJEMPLOS:
 
@@ -1631,6 +1633,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Web Features Explorer](https://web-platform-dx.github.io/web-features-explorer/): Explorador visual de las características de la plataforma web y su estado de soporte en navegadores.
 - [GitHub Emoji Cheat Sheet](https://phw198.github.io/github-emoji-cheatsheet/): Lista categorizada e interactiva de todos los emojis oficiales de GitHub, ideal para enriquecer el diseño y la documentación en Markdown.
 - [First Contributions](https://github.com/firstcontributions/first-contributions): Una guía práctica y repositorio interactivo diseñado para ayudar a principiantes a realizar su primera contribución de código abierto en GitHub paso a paso.
+- [Anclajes de Markdown en GitHub](https://github.com/vayner0v/vayner0v/blob/main/examples/enlaces-talleres-es/README.md): Ejercicio en español que muestra cómo cambian los enlaces a títulos repetidos al reordenar secciones y cómo usar anclajes propios estables.
 
 ### 📒 CURSOS:
 
@@ -2143,6 +2146,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Magic Hour MCP](https://magichour.ai/mcp): Servidor MCP de código abierto (Apache-2.0) con versión alojada (Streamable HTTP) para generar y editar video, imágenes y audio desde agentes de IA mediante la API de Magic Hour. Cuenta gratuita con créditos iniciales; planes de pago según uso.
 - [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto para descubrir APIs de datos públicos y consultar su documentación. Las llamadas a los endpoints requieren una clave de Data and APIs.
 - [MartLLM MCP](https://martllm.com/docs/mcp): Servidor MCP alojado (`https://api.martllm.com/mcp`) para generar video, imágenes, música y voz desde agentes de IA. Servicio de pago con saldo prepago; consulta pública de precios y modelos sin cuenta. Envía solicitudes a terceros y, según su política, conserva entradas de imagen y video durante 90 días.
+- [Shuffle MCP](https://www.textshuffle.com/mcp): Conector alojado para preparar y programar publicaciones en redes sociales mediante agentes de IA. Requiere cuenta y autorización OAuth; publicar contenido propio es gratis y generar medios consume créditos. Puede acceder a contenido privado y publicar según los permisos concedidos.
 
 #### 🧠 Modelos y Datos
 
