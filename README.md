@@ -1096,6 +1096,34 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [UIStacks](https://github.com/nazmijavier/uistacks): Componentes React animados para interfaces de agentes de IA, paneles y flujos de pago, con Tailwind CSS y Motion; incluye una colección gratuita bajo licencia MIT.
+
+- [UIArc](https://github.com/kuratlielia/uiarc): Componentes y bloques React de código abierto con animaciones integradas, instalables mediante la CLI de shadcn o copiando su código.
+
+- [Skecher UI](https://github.com/CoDesign-Spa27/skecher-ui): Biblioteca de componentes animados distribuida mediante la CLI de shadcn.
+
+- [Winkfold](https://github.com/AdityaKodez/winkfold): Avatares SVG animados e interactivos para React, React Server Components y la web, sin dependencias.
+
+- [React Hot Toast](https://github.com/timolins/react-hot-toast): Biblioteca React para mostrar notificaciones breves y comunicar el resultado de acciones sin interrumpir el flujo de la interfaz.
+
+- [Uppy](https://github.com/transloadit/uppy): Cargador de archivos de código abierto para integrar flujos de subida en aplicaciones web.
+
+- [React Error Boundary](https://github.com/bvaughn/react-error-boundary): Componente reutilizable para capturar errores de renderizado en React y mostrar interfaces alternativas de recuperación.
+
+- [Zundo](https://github.com/charkour/zundo): Middleware para Zustand que incorpora historial de estado y operaciones de deshacer y rehacer.
+
+- [ThumbHash](https://github.com/evanw/thumbhash): Representación compacta de imágenes que permite mostrar una previsualización borrosa mientras se carga el archivo original.
+
+- [OriginKit](https://www.originkit.dev/): Colección de componentes animados para sitios web, con código reutilizable, integración con Framer y acceso mediante MCP.
+
+- [UISpace](https://github.com/zernonia/uispace): Componentes centrados en movimiento con un núcleo independiente del framework y adaptadores para React, Vue, Svelte, Solid, Angular y Web Components.
+
+- [Shifty](https://github.com/jeremyckahn/shifty): Motor de animación en TypeScript para interpolar valores y controlar transiciones mediante código.
+
+- [TweenJS](https://github.com/CreateJS/TweenJS): Biblioteca JavaScript de la suite CreateJS para interpolar propiedades y construir secuencias de animación.
+
+- [AffectUI](https://github.com/flohoeller/affectui): Componentes React abiertos para representar árboles de agentes, llamadas a herramientas, trazas, delegaciones y aprobaciones, instalables con shadcn o MCP.
+
 - [NJX CSS UI](https://github.com/njbSaab/njx-css-ui): Biblioteca CSS para crear landing pages con temas, componentes y clases utilitarias mediante una sola hoja de estilos.
 
 - [Evil Buttons](https://github.com/BreezyHQ/evil-buttons): Registro de shadcn/ui con botones animados e interacciones visuales de estética irreverente.
@@ -1376,7 +1404,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Untitled UI (React)](https://www.untitledui.com/react): Versión para React de uno de los sistemas de diseño más completos y populares.
 - [Effect](https://github.com/Effect-TS/effect): Ecosistema robusto de librerías para programación funcional en TypeScript y JavaScript.
 - [Pace UI](https://paceui.com/): Librería de componentes enfocada en la velocidad de desarrollo y diseños limpios.
-- [Smooth UI](https://smoothui.dev/): Colección de elementos de interfaz con animaciones suaves y un diseño moderno.
+- [Smooth UI](https://smoothui.dev/): Colección de componentes React con animaciones fluidas, construidos con Tailwind CSS, shadcn/ui y Motion. [Código fuente](https://github.com/educlopez/smoothui).
 - [AllShadcnUI](https://allshadcn.com/): Directorio exhaustivo que recopila casi todos los recursos del ecosistema Shadcn.
 - [Spectrum UI](https://ui.spectrumhq.in/): Librería de componentes inspirada en el diseño de Adobe para interfaces escalables.
 - [LLM React UI](https://llm-ui.com/): Componentes especializados para construir interfaces de usuario para modelos de lenguaje.
