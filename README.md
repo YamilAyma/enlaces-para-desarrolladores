@@ -434,6 +434,12 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 ### 🛠️ HERRAMIENTAS:
 
+- [Is Your Site Agent-Ready?](https://isitagentready.com/): Escáner de Cloudflare que evalúa la preparación de sitios web para agentes de IA mediante comprobaciones de descubrimiento, acceso al contenido, reglas de bots, MCP, OAuth y agent skills.
+
+- [Shotreel Studio](https://shotreel.app/studio): Editor web para convertir imágenes y clips en vídeos de presentación en bucle mediante plantillas de movimiento, composición 3D y ajustes de formato. Ofrece exportación gratuita con registro y funciones Pro.
+
+- [Slidshift](https://slidshift.com/): Biblioteca de diapositivas editables para Figma, PowerPoint, Keynote y Google Slides, con opciones para reutilizar diseños mediante asistentes de IA. Incluye una selección gratuita con registro y un catálogo Pro.
+
 - [Flashwright](https://github.com/xcodebeast/flashwright): Framework de pruebas end-to-end que se presenta como alternativa compatible con Playwright.
 
 - [Tinkerfont](https://tinkerfont.com/): Extensión para Chrome y Firefox que permite inspeccionar y probar tipografías directamente sobre sitios web.
