@@ -793,6 +793,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Easing Wizard](https://easingwizard.com/): Creador interactivo de funciones de suavizado (easing) personalizadas para animaciones CSS.
 - [Visprex](https://github.com/visprex/visprex): Herramienta de visualización de datos especializada en archivos CSV para análisis rápido.
 - [Hoppscotch](https://hoppscotch.com): Plataforma de desarrollo de APIs de código abierto, ligera y rápida (alternativa a Postman).
+- [Agent Parts](https://agentparts.dev/data/web-search-requests/): Genera ejemplos en cURL, Python y Node.js para buscar con Exa, Tavily o Brave. La vista previa no requiere cuenta. Para ejecutar las consultas se necesita una clave del proveedor y puede haber costes.
 - [Scira](https://scira.ai/): Motor de búsqueda potenciado por IA diseñado para consultas técnicas y de desarrollo.
 - [SVG Export](https://svgexport.io/): Extensión para extraer y descargar todos los archivos SVG de una página web con un clic.
 - [Eye Dropper](https://chromewebstore.google.com/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka): Extensión de cuentagotas para capturar cualquier color de un sitio web directamente.
