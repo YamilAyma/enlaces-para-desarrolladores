@@ -221,6 +221,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [PostgREST](https://github.com/PostgREST/postgrest): Genera una API REST desde una base de datos PostgreSQL existente, con autenticación mediante JWT y documentación OpenAPI.
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
+- [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi): Actor no oficial de Apify con API y MCP para buscar noticias por palabra clave, ubicación, idioma y periodo, y obtener resultados en JSON. De pago por uso; consulta su tarifa.
 - [URL to Markdown (Apify)](https://apify.com/plainprobe/url-to-markdown): API y herramienta MCP alojada que convierte páginas web y archivos PDF, DOCX o PPTX en línea en Markdown limpio, con título, autor, fecha y número de tokens. Se cobra 1 USD por cada 1.000 páginas en Apify; las URL que fallan no se cobran.
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
 - [Da.gd](https://da.gd/): Acortador de URLs minimalista y potente con soporte para terminal.
@@ -305,7 +306,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Docmd](https://github.com/docmd-io/docmd): Genera documentación minimalista, rápida y elegante a partir de Markdown. Sin React, sin código innecesario, solo contenido. Diseñado para desarrolladores.
 - [PixiJS](https://github.com/pixijs/pixijs): El motor de creación HTML5: Crea contenido digital atractivo con el renderizador WebGL 2D más rápido y flexible.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads): Auditoría integral de publicidad de pago y optimización para Claude Code. 186 comprobaciones en Google, Meta, YouTube, LinkedIn, TikTok y Microsoft Ads con puntuación ponderada, agentes paralelos y plantillas del sector.
-- [Theme Toggle](https://theme-toggle.rdsx.dev/): Efecto de alternancia de tema.
+- [Theme Toggle](https://www.arene.style/studio): Estudio interactivo de Arene para ajustar y copiar transiciones animadas entre modo claro y oscuro.
 - [SEO Audit Skill](https://github.com/seo-skills/seo-audit-skill): Una completa herramienta de línea de comandos para auditorías SEO con 108 reglas de auditoría en 12 categorías. Analiza cualquier sitio web para detectar las mejores prácticas de SEO, Core Web Vitals, encabezados de seguridad, datos estructurados, accesibilidad y mucho más
 - [Crashcat](https://github.com/isaac-mason/crashcat): Motor de física para JavaScript, diseñado para juegos, simulaciones y sitios web creativos.
 - [PayKit](https://paykit.sh/): El primer framework de facturación para TypeScript que gestiona planes, Stripe y webhooks directamente desde el código.
@@ -387,6 +388,9 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [oxipng](https://github.com/oxipng/oxipng): Optimizador de imágenes PNG multihilo.
 ## 🛠️ HERRAMIENTAS:
 
+- [Is Your Site Agent-Ready?](https://isitagentready.com/): Escáner de Cloudflare que evalúa la preparación de sitios web para agentes de IA mediante comprobaciones de descubrimiento, acceso al contenido, reglas de bots, MCP, OAuth y agent skills.
+- [Shotreel Studio](https://shotreel.app/studio): Editor web para convertir imágenes y clips en vídeos de presentación en bucle mediante plantillas de movimiento, composición 3D y ajustes de formato. Ofrece exportación gratuita con registro y funciones Pro.
+- [Slidshift](https://slidshift.com/): Biblioteca de diapositivas editables para Figma, PowerPoint, Keynote y Google Slides, con opciones para reutilizar diseños mediante asistentes de IA. Incluye una selección gratuita con registro y un catálogo Pro.
 - [Flashwright](https://github.com/xcodebeast/flashwright): Framework de pruebas end-to-end que se presenta como alternativa compatible con Playwright.
 - [Tinkerfont](https://tinkerfont.com/): Extensión para Chrome y Firefox que permite inspeccionar y probar tipografías directamente sobre sitios web.
 - [FaviconDL](https://favicondl.com/es/): Extractor de favicons que permite descargar el icono de un sitio web a partir de su dirección.
@@ -683,6 +687,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Easing Wizard](https://easingwizard.com/): Creador interactivo de funciones de suavizado (easing) personalizadas para animaciones CSS.
 - [Visprex](https://github.com/visprex/visprex): Herramienta de visualización de datos especializada en archivos CSV para análisis rápido.
 - [Hoppscotch](https://hoppscotch.com): Plataforma de desarrollo de APIs de código abierto, ligera y rápida (alternativa a Postman).
+- [Agent Parts](https://agentparts.dev/data/web-search-requests/): Genera ejemplos en cURL, Python y Node.js para buscar con Exa, Tavily o Brave. La vista previa no requiere cuenta. Para ejecutar las consultas se necesita una clave del proveedor y puede haber costes.
 - [Scira](https://scira.ai/): Motor de búsqueda potenciado por IA diseñado para consultas técnicas y de desarrollo.
 - [SVG Export](https://svgexport.io/): Extensión para extraer y descargar todos los archivos SVG de una página web con un clic.
 - [Eye Dropper](https://chromewebstore.google.com/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka): Extensión de cuentagotas para capturar cualquier color de un sitio web directamente.
@@ -718,6 +723,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Canva — Quitar fondo (antes remove.bg)](https://www.canva.com/es_es/funciones/quitar-fondo-imagen/): Elimina automáticamente el fondo de imágenes con IA. El servicio web de remove.bg se trasladó a Canva.
 - [Jimpl](https://jimpl.com/): Herramienta para visualizar y limpiar metadatos ocultos (EXIF) de tus fotografías.
 - [Metadata Remover](https://metadataremover.ai/metadata-viewer): Visualiza metadatos EXIF, GPS, XMP, IPTC y campos de IA compatibles directamente en el navegador, sin subir archivos ni crear una cuenta.
+- [RemoveAICleaner](https://www.removeaicleaner.com/): Inspector y eliminación selectiva de metadatos EXIF, GPS, IPTC, XMP y C2PA, con comprobación de la copia resultante. Según su documentación, funciona en el navegador sin subir fotos; conserva la información de procedencia cuando corresponda.
 - [Object Remover](https://objectremover.com/): Utilidad de IA para eliminar objetos no deseados de tus fotos de forma limpia.
 - [Website Planet Compressor](https://www.websiteplanet.com/webtools/imagecompressor/): Herramienta de compresión de imágenes online que mantiene la calidad visual.
 - [CompressImage Io](https://compressimage.io/): Compresor de imágenes rápido y eficiente para optimizar el rendimiento web.
@@ -923,6 +929,8 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Theatre.js](https://github.com/theatre-js/theatre): Una biblioteca de animación para JS que permite diseñar movimientos web complejos y cinemáticos en DOM, Three.js o Canvas mediante un editor visual e interactivo en tiempo real.
 ## 🅰️ Iconos:
 
+- [Neat Icons](https://neaticons.com/): Colección de iconos en seis estilos sobre una cuadrícula de 24 px, con archivos Figma, SVG y componentes React y Vue. Ofrece un conjunto gratuito y un catálogo comercial con animaciones e integración MCP.
+- [Keyline Icons](https://github.com/keyline-icons/keyline-icons): Colección de iconos MIT para shadcn/ui con variantes de trazo, relleno y dos tonos, esquinas redondeadas o angulares y cuadrícula de 24 × 24.
 - [SVG/icons](https://svgicons.com/): Buscador de iconos SVG de colecciones abiertas con opciones de personalización y exportación a React y Vue.
 - [Logos Apps](https://github.com/ln-dev7/logos-apps): Colección abierta de logotipos SVG de aplicaciones, herramientas y marcas tecnológicas.
 - [Master Icons](https://github.com/master-co/icons): Iconos de interfaz ajustados ópticamente para tamaños de 16, 20 y 24 píxeles, disponibles como SVG y componentes para varios frameworks.
@@ -970,6 +978,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Whimsically](https://www.whimsically.app/): Loaders bonitos y agradables con sonido que puedes copiar y pegar, con soporte de React.
 ## ⭐ PACKS DE COMPONENTES y LIBRERIAS:
 
+- [Smooothy](https://github.com/vallafederico/smooothy): Biblioteca JavaScript y TypeScript para construir carruseles personalizables con arrastre, ajuste a diapositivas, bucles infinitos y control del movimiento mediante una API extensible.
 - [UIStacks](https://github.com/nazmijavier/uistacks): Componentes React animados para interfaces de agentes de IA, paneles y flujos de pago, con Tailwind CSS y Motion; incluye una colección gratuita bajo licencia MIT.
 - [UIArc](https://github.com/kuratlielia/uiarc): Componentes y bloques React de código abierto con animaciones integradas, instalables mediante la CLI de shadcn o copiando su código.
 - [Skecher UI](https://github.com/CoDesign-Spa27/skecher-ui): Biblioteca de componentes animados distribuida mediante la CLI de shadcn.
@@ -979,7 +988,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [React Error Boundary](https://github.com/bvaughn/react-error-boundary): Componente reutilizable para capturar errores de renderizado en React y mostrar interfaces alternativas de recuperación.
 - [Zundo](https://github.com/charkour/zundo): Middleware para Zustand que incorpora historial de estado y operaciones de deshacer y rehacer.
 - [ThumbHash](https://github.com/evanw/thumbhash): Representación compacta de imágenes que permite mostrar una previsualización borrosa mientras se carga el archivo original.
-- [OriginKit](https://www.originkit.dev/): Colección de componentes animados para sitios web, con código reutilizable, integración con Framer y acceso mediante MCP.
+- [OriginKit](https://www.originkit.dev/): Colección de componentes animados para sitios web, incluidos fondos, galerías y efectos de texto, con código React, integración con Framer y acceso mediante MCP sujeto a límites de uso.
 - [UISpace](https://github.com/zernonia/uispace): Componentes centrados en movimiento con un núcleo independiente del framework y adaptadores para React, Vue, Svelte, Solid, Angular y Web Components.
 - [Shifty](https://github.com/jeremyckahn/shifty): Motor de animación en TypeScript para interpolar valores y controlar transiciones mediante código.
 - [TweenJS](https://github.com/CreateJS/TweenJS): Biblioteca JavaScript de la suite CreateJS para interpolar propiedades y construir secuencias de animación.
@@ -1390,6 +1399,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
 ## 📚 DOCUMENTACIÓN UTIL
 
+- [50 Design Words — Isaac](https://x.com/isaacdsign/status/2136887219574939948): Publicación sobre vocabulario de diseño de interfaces para describir componentes y comunicar con mayor precisión la intención visual a herramientas de IA.
 - [AI Game Modding Guides](https://gitlab.com/trevaintdead/ai-modding-guides): Guías de modificación de videojuegos con agentes de programación para proyectos autorizados.
 - [Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Referencia para agentes que analizan aplicaciones Android en entornos autorizados.
 - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book): Guía abierta y concisa para aprender TypeScript.
@@ -1657,6 +1667,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Feloxi](https://github.com/thesaadmirza/feloxi): Plataforma de monitoreo autoalojada y de código abierto para colas de tareas Celery. Escrita en Rust y Next.js, utiliza ClickHouse y no requiere SDK ni agentes.
 ## 🤖 IA
 
+- [Launch Video Skill](https://github.com/SiddDevZ/launch-video-skill): Skill con licencia MIT para crear vídeos de lanzamiento de productos con una composición que mantiene fijo el logotipo mientras alterna las escenas a su alrededor.
 - [Check Files](https://claude.com/check-files): Servicio de Claude que examina archivos en busca de indicios de generación con Claude; no constituye una prueba concluyente de autoría.
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills): Colección de habilidades para agentes que trabajan con Obsidian y formatos abiertos como Markdown, Bases y JSON Canvas.
 - [Freefall](https://github.com/walidboulanouar/freefall): Agente abierto para macOS que combina voz y pantalla para interactuar con aplicaciones mediante distintos modelos.
@@ -1687,6 +1698,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [HumanPen Skill](https://github.com/humanpen/humanpen-skill): Skill de código abierto para reescribir o traducir documentos conservando el formato. El servicio envía texto a proveedores de IA para procesarlo y, según su [política de privacidad](https://humanpen.net/legal/privacy), elimina archivos y resultados a los 7 días. La cuenta nueva incluye créditos de prueba.
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
 - [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
+- [LobbyClip](https://www.lobbyclip.com/): Compone dos retratos de personas o mascotas y genera videos de dúo con IA. Previsualización PNG gratuita en el navegador; videos de pago con prueba única limitada. Utiliza imágenes propias o autorizadas; al generar video envía las fotos a proveedores externos.
 - [Kite](https://kite.new/): Herramienta de diseño de interfaces compartida entre tu equipo y tus agentes de IA mediante un servidor MCP alojado; exporta a HTML, React o Tailwind.
 - [Fast Jev Compaction](https://github.com/tamaratran/fast-jev-compaction): Plugin de compactación de contexto para Claude Code que conserva resultados relevantes.
 - [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast): Proyecto de agente web orientado a reducir latencia y coste.
@@ -1949,8 +1961,11 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Listmonk](https://github.com/knadh/listmonk): Gestor de listas de correo y newsletters autónomo, independiente y rápido, escrito en Go y con panel en Vue.js.
 ## 💫 INSPIRACIÓN
 
+- [Pretty DMG](https://prettydmg.com/): Galería de ventanas de instalación DMG capturadas de aplicaciones macOS reales, organizada por estilos visuales como ilustración, tipografía y minimalismo.
+- [Design no Koto](https://designnokoto.com/): Galería japonesa de diseño web con vistas de escritorio y móvil, filtros por color, tono, sector y elementos de diseño.
+- [Open UI](https://github.com/21ar/open-ui): Colección curada de interacciones reales, patrones de movimiento y guías de diseño para estudiar soluciones de interfaz.
 - [Skillry AI Videos](https://skillry.dev/ai-videos/opus-5-5): Galería de vídeos generados con IA y ejemplos de prompts de creación.
-- [Cue](https://www.cuedesign.space/): Colección comercial de referencias de componentes y prompts para diseño de interfaces.
+- [Cue](https://www.cuedesign.space/): Plataforma de componentes React y referencias de diseño de interfaces, con una selección gratuita en su [repositorio de GitHub](https://github.com/madewithcue/cuedesign) y un catálogo comercial ampliado.
 - [Dribbble](https://dribbble.com/): Comunidad y galería de trabajos de diseño visual.
 - [Swipefile](https://swipefile.com/category/copywriting): Ejemplos de redacción publicitaria y titulares para estudiar comunicación de productos.
 - [Mirin](https://miirriin.com/category/reaction/): Recursos de vídeo de reacción para proyectos audiovisuales; consultar las condiciones de cada recurso.
