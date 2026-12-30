@@ -13,7 +13,7 @@ He separado mi lista en categorías para que puedas buscarlo mejor.
 ⭐ Agrega una estrella a este repositorio, pronto habrán más enlaces 🚀.
 Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
-¿Quieres descubrir, rescatar o aclarar un recurso? [Contribuye a la colección](CONTRIBUTING.md).
+¿Quieres descubrir, rescatar o aclarar un recurso? [Contribuye a la colección](CONTRIBUTING.md). No necesitas programar: puedes empezar por [comprobar un enlace y compartir lo que encuentres](https://github.com/YamilAyma/enlaces-para-desarrolladores/issues/140#issuecomment-8069047117).
 
 ### 📦 PACKS (Colección de recursos, prepara tiempo libre si quieres profundizar)
 
@@ -248,7 +248,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Meilisearch](https://github.com/meilisearch/meilisearch): Motor de búsqueda con API REST que combina búsqueda semántica y de texto completo, tolerancia a errores tipográficos, filtros y facetas.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper): API no oficial y herramienta MCP alojada que busca ofertas en Google Jobs por palabra clave y ubicación y las devuelve en JSON con empresa, ubicación, salario cuando aparece y enlaces para postular. Se cobra por página de resultados en Apify; el plan gratuito de Apify (sin tarjeta) incluye 5 USD de uso al mes.
-- [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi): API no oficial y herramienta MCP alojada que busca noticias en Google News por palabra clave, ubicación, idioma y rango de tiempo, y las devuelve en JSON con título, fuente, fecha, fragmento y enlace. Requiere cuenta de Apify y se cobra por página de resultados.
+- [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi): Actor no oficial de Apify con API y MCP para buscar noticias por palabra clave, ubicación, idioma y periodo, y obtener resultados en JSON. De pago por uso; consulta su tarifa.
 - [URL to Markdown (Apify)](https://apify.com/plainprobe/url-to-markdown): API y herramienta MCP alojada que convierte páginas web y archivos PDF, DOCX o PPTX en línea en Markdown limpio, con título, autor, fecha y número de tokens. Se cobra 1 USD por cada 1.000 páginas en Apify; las URL que fallan no se cobran.
 
 - [Awesome APIs](https://github.com/TonnyL/Awesome_APIs): Una lista curada de APIs asombrosas para todo tipo de funcionalidades.
@@ -352,7 +352,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Docmd](https://github.com/docmd-io/docmd): Genera documentación minimalista, rápida y elegante a partir de Markdown. Sin React, sin código innecesario, solo contenido. Diseñado para desarrolladores.
 - [PixiJS](https://github.com/pixijs/pixijs): El motor de creación HTML5: Crea contenido digital atractivo con el renderizador WebGL 2D más rápido y flexible.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads): Auditoría integral de publicidad de pago y optimización para Claude Code. 186 comprobaciones en Google, Meta, YouTube, LinkedIn, TikTok y Microsoft Ads con puntuación ponderada, agentes paralelos y plantillas del sector.
-- [Theme Toggle](https://theme-toggle.rdsx.dev/): Efecto de alternancia de tema.
+- [Theme Toggle](https://www.arene.style/studio): Estudio interactivo de Arene para ajustar y copiar transiciones animadas entre modo claro y oscuro.
 - [SEO Audit Skill](https://github.com/seo-skills/seo-audit-skill): Una completa herramienta de línea de comandos para auditorías SEO con 108 reglas de auditoría en 12 categorías. Analiza cualquier sitio web para detectar las mejores prácticas de SEO, Core Web Vitals, encabezados de seguridad, datos estructurados, accesibilidad y mucho más
 - [Crashcat](https://github.com/isaac-mason/crashcat): Motor de física para JavaScript, diseñado para juegos, simulaciones y sitios web creativos.
 - [PayKit](https://paykit.sh/): El primer framework de facturación para TypeScript que gestiona planes, Stripe y webhooks directamente desde el código.
@@ -829,6 +829,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Canva — Quitar fondo (antes remove.bg)](https://www.canva.com/es_es/funciones/quitar-fondo-imagen/): Elimina automáticamente el fondo de imágenes con IA. El servicio web de remove.bg se trasladó a Canva.
 - [Jimpl](https://jimpl.com/): Herramienta para visualizar y limpiar metadatos ocultos (EXIF) de tus fotografías.
 - [Metadata Remover](https://metadataremover.ai/metadata-viewer): Visualiza metadatos EXIF, GPS, XMP, IPTC y campos de IA compatibles directamente en el navegador, sin subir archivos ni crear una cuenta.
+- [RemoveAICleaner](https://www.removeaicleaner.com/): Inspector y eliminación selectiva de metadatos EXIF, GPS, IPTC, XMP y C2PA, con comprobación de la copia resultante. Según su documentación, funciona en el navegador sin subir fotos; conserva la información de procedencia cuando corresponda.
 - [Object Remover](https://objectremover.com/): Utilidad de IA para eliminar objetos no deseados de tus fotos de forma limpia.
 - [Website Planet Compressor](https://www.websiteplanet.com/webtools/imagecompressor/): Herramienta de compresión de imágenes online que mantiene la calidad visual.
 - [CompressImage Io](https://compressimage.io/): Compresor de imágenes rápido y eficiente para optimizar el rendimiento web.
@@ -1966,6 +1967,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 
 - [Ouroboros](https://github.com/Q00/ouroboros): Entorno para agentes con evaluación por etapas y evolución controlada por presupuesto.
 - [Toolcraft](https://github.com/pixel-point/toolcraft): Herramientas para construir aplicaciones de diseño asistidas por IA.
+- [LobbyClip](https://www.lobbyclip.com/): Compone dos retratos de personas o mascotas y genera videos de dúo con IA. Previsualización PNG gratuita en el navegador; videos de pago con prueba única limitada. Utiliza imágenes propias o autorizadas; al generar video envía las fotos a proveedores externos.
 - [Kite](https://kite.new/): Herramienta de diseño de interfaces compartida entre tu equipo y tus agentes de IA mediante un servidor MCP alojado; exporta a HTML, React o Tailwind.
 - [Fast Jev Compaction](https://github.com/tamaratran/fast-jev-compaction): Plugin de compactación de contexto para Claude Code que conserva resultados relevantes.
 - [Jev Ultrafast](https://github.com/browser-use/jev-ultrafast): Proyecto de agente web orientado a reducir latencia y coste.
