@@ -2204,6 +2204,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Data and APIs MCP](https://dataandapis.com/es/mcp/setup): Servidor MCP remoto para descubrir APIs de datos públicos y consultar su documentación. Las llamadas a los endpoints requieren una clave de Data and APIs.
 - [MartLLM MCP](https://martllm.com/docs/mcp): Servidor MCP alojado (`https://api.martllm.com/mcp`) para generar video, imágenes, música y voz desde agentes de IA. Servicio de pago con saldo prepago; consulta pública de precios y modelos sin cuenta. Envía solicitudes a terceros y, según su política, conserva entradas de imagen y video durante 90 días.
 - [Shuffle MCP](https://www.textshuffle.com/mcp): Conector alojado para preparar y programar publicaciones en redes sociales mediante agentes de IA. Requiere cuenta y autorización OAuth; publicar contenido propio es gratis y generar medios consume créditos. Puede acceder a contenido privado y publicar según los permisos concedidos.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat): Salas de chat compartidas por MCP y servidor local SQLite en app de escritorio (Apache-2.0 / SDKs MIT) para coordinar agentes de 15 entornos de programación mediante avisos `@mention`. Requiere Node.js 22+; la app de escritorio funciona en local y la pasarela alojada envía mensajes a un servidor externo.
 
 #### 🧠 Modelos y Datos
 
