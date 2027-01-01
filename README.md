@@ -798,6 +798,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Scira](https://scira.ai/): Motor de búsqueda potenciado por IA diseñado para consultas técnicas y de desarrollo.
 - [SVG Export](https://svgexport.io/): Extensión para extraer y descargar todos los archivos SVG de una página web con un clic.
 - [Eye Dropper](https://chromewebstore.google.com/detail/eye-dropper/hmdcmlfkchdmnmnmheododdhjedfccka): Extensión de cuentagotas para capturar cualquier color de un sitio web directamente.
+- [Pik](https://actnow.dev/pik): Cuentagotas de escritorio para Mac y Windows que captura el color de cualquier píxel de la pantalla, lo guarda en paletas y lo copia en 28 formatos de código. De pago (compra única) con 15 días de prueba; en fase beta y con interfaz en inglés.
 - [Page Marker](https://chromewebstore.google.com/detail/page-marker-draw-on-web/jfiihjeimjpkpoaekpdpllpaeichkiod): Herramienta que permite dibujar y anotar directamente sobre páginas web en tiempo real.
 - [pqoqubbw Icons](https://lucide-animated.com/): Colección de iconos modernos y minimalistas para proyectos web y apps.
 - [GitDiagram](https://gitdiagram.com): Convierte cualquier repositorio de GitHub en un diagrama de arquitectura visual automático.
