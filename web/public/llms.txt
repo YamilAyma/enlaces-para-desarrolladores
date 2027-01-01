@@ -234,6 +234,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Data and APIs](https://dataandapis.com/es): APIs REST de datos públicos sobre feriados, empresas, geografía y otros temas, con una única clave de API. Ofrece un plan gratuito con un cupo mensual de tokens.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
 - [Pepys API](https://pepys.co/docs/api): API REST y servidor MCP para transcribir grabaciones y recuperar texto con marcas de tiempo. Requiere cuenta y créditos; procesa audio en la nube con proveedores externos. Las grabaciones subidas se eliminan por defecto tras unos 30 días; las transcripciones permanecen hasta que se eliminen.
+- [BulkPublish](https://www.bulkpublish.com): API REST y servidor MCP para programar publicaciones y consultar métricas de redes sociales conectadas. Requiere cuenta, clave y permisos de publicación; plan gratuito con cuotas limitadas y créditos de pago para X.
 ## 🖥️ Técnico:
 
 - [Olo](https://github.com/benmyles/olo): Entorno de escritorio Linux inspirado en BeOS, escrito en Rust y construido sobre Wayland con un conjunto compartido de componentes.
@@ -635,7 +636,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Translate JS](https://github.com/xnx3/translate): Librería para traducir sitios web dinámicamente usando IA para i18n.
 - [GitHub Profile Header](https://leviarista.github.io/github-profile-header-generator/): Crea encabezados personalizados y profesionales para tu perfil de GitHub.
 - [Glass3D Card](https://glass3d.dev/): Generador de tarjetas con efecto "Glassmorphism" y estilo 3D moderno.
-- [ClipJS](https://clipjs.mohy.dev/): Herramienta para crear y editar clips de video directamente desde el navegador.
+- [ClipJS](https://github.com/mohyware/clip-js): Editor de video abierto (MIT) basado en Next.js, Remotion y FFmpeg WebAssembly para editar clips en el navegador; su repositorio documenta cómo ejecutarlo.
 - [Image Elf](https://www.image-elf.com/): Herramienta sencilla para crear imágenes de plantilla y placeholders rápidamente.
 - [Text to SVG](https://text-to-svg.com/): Conversor online de texto a trazados vectoriales SVG con soporte para varias fuentes.
 - [Try Venz](https://try.venz.dev/): Generador de gráficos y visualizaciones de datos a partir de números brutos.
@@ -867,6 +868,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Skir](https://skir.build/): Lenguaje declarativo para definir tipos de datos, constantes y API, de modo que puedas escribir tu esquema una sola vez en un archivo .skir y generar código idiomático y con tipado seguro en TypeScript, Python, Java, Go, C++ y más.
 - [CodeBoarding](https://www.codeboarding.org/): Herramienta de código abierto y extensión de VS Code que genera mapas visuales e interactivos de arquitecturas complejas usando análisis estático e IA.
 - [AudioMass](https://github.com/pkalogiros/AudioMass): Editor de audio y forma de onda web multipista, open-source y ultraligero (65 KB). Funciona 100% en el navegador vía Web Audio API, sin dependencias de backend.
+- [Two Game Audio Checks](https://seedcuestudio.itch.io/two-game-audio-checks): Compara solapamientos y cortes en sonidos breves de interfaz con ejemplos gratuitos o WAV propios procesados en la pestaña según su documentación. Prueba Pick up a 3 y 10 pulsaciones por segundo: el indicador cambia de ningún solapamiento a hasta 91 ms (incluyendo silencios); compara con Hover.
 - [SVG Gobbler](https://svggobbler.com/): Una extensión de navegador de código abierto que encuentra, optimiza y exporta contenido SVG de cualquier página web.
 - [pake](https://github.com/tw93/pake): Convierte cualquier página web en una aplicación de escritorio con un solo comando; compatible con macOS, Windows y Linux.
 - [Cate](https://cate.cero-ai.com/): Un lienzo con zoom infinito para programar. Paneles de editor, terminal y navegador en un espacio de trabajo espacial.
@@ -876,6 +878,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Spoof Me](https://spoof-me.com/): Extensión para Chrome y Firefox que cambia el User-Agent, el idioma, la zona horaria y la pantalla del navegador para probar un sitio como lo vería un usuario de otro país o dispositivo.
 - [OnlineCompiler.io](https://onlinecompiler.io/es/compilador-online): Compilador online gratuito para 46 lenguajes, sin cuenta ni anuncios; el código se ejecuta en servidores externos, no en tu equipo. Incluye una API para ejecutar código y calificarlo con casos de prueba.
 - [NoCert](https://nocert.io/es): Supervisa certificados TLS públicos e internos y avisa antes de que caduquen. Plan gratuito para uso profesional con 50 certificados activos; requiere cuenta.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench): Aplicación AGPL-3.0 y CLI para comprobar y gestionar proxies en redes y servicios autorizados. Los servidores públicos pertenecen a terceros: no utilizarlos para contraseñas, banca ni datos sensibles.
 - [Zipline](https://zipline.fast): Ejecuta los jobs de GitHub Actions en máquinas Linux de 2 a 64 vCPU cambiando la línea `runs-on`. De pago por uso, con 12.000 minutos de vCPU gratis al mes; requiere cuenta de GitHub.
 - [Conversor SRT y VTT de Panawe](https://panawe.com/es/tools/srt-to-vtt): Convierte subtítulos entre SRT, WebVTT y texto y desplaza los tiempos, útil para el elemento `<track>` de HTML5. Funciona en el navegador, sin cuenta y sin subir el archivo; de TXT a SRT, los tiempos son estimados.
 - [FindHost](https://www.findhost.app/): Directorio comparativo de atributos de proveedores de alojamiento.
@@ -884,6 +887,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Coolify](https://github.com/coollabsio/coolify): Alternativa de código abierto a Vercel, Netlify o Heroku. Permite alojar aplicaciones, bases de datos y servicios en tus propios servidores.
 - [Findfont](https://www.findfont.co/): Permite explorar y comparar más de 5000 fuentes gratuitas seleccionadas en más de 50 categorías, con la posibilidad de comparar hasta 10 fuentes en la misma vista.
 - [deed.page](https://deed.page): Hosting estático para agentes de IA y desarrolladores. Publica un HTML o una carpeta con una sola petición HTTP PUT o mediante un servidor MCP remoto y obtén una URL HTTPS en vivo. Plan gratuito sin registro: 25 sitios, 25 MB por sitio.
+- [Simafri VPS for Students](https://www.simafri.com/es/vps-gratis-para-estudiantes/): VPS gratis durante 10 meses (1 vCPU, 2 GB de RAM, 20 GB NVMe, acceso root por SSH) para estudiantes de escuelas asociadas a la Fondation Simafri; requiere matrícula confirmada y plazas disponibles.
 ## 🤗 RELAX:
 
 - [Spotube](https://github.com/team-spotube/spotube): Aplicación de música en streaming de código abierto disponible para escritorio y dispositivos móviles.
@@ -1397,6 +1401,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Mejores prácticas README](https://github.com/jehna/readme-best-practices): Mejores prácticas para archivos README.
 - [Tauri Tanstack Start React Template](https://github.com/kvnxiao/tauri-tanstack-start-react-template): Una plantilla Tauri 2.0 + TanStack Start React, con TailwindCSS, análisis de código con opiniones propias y GitHub Actions preconfigurado.
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
+- [Tu tienda online se ve mal pero no está caída](https://www.12hpy.com/es/blog/online-store-looks-broken-not-down): Una prueba con una tienda inventada, rota de siete maneras: qué detectan el código de estado, la búsqueda de un texto en el HTML y la comparación de capturas, y qué dos fallos no detecta ninguna de estas tres revisiones.
 ## 📚 DOCUMENTACIÓN UTIL
 
 - [50 Design Words — Isaac](https://x.com/isaacdsign/status/2136887219574939948): Publicación sobre vocabulario de diseño de interfaces para describir componentes y comunicar con mayor precisión la intención visual a herramientas de IA.
@@ -1592,6 +1597,7 @@ Este archivo proporciona un mapa de recursos optimizado para asistentes de IA y 
 - [Payload](https://github.com/payloadcms/payload): Framework fullstack de Next.js con backend TypeScript, administración y CMS headless.
 - [Twenty](https://github.com/twentyhq/twenty): CRM abierto alternativo a Salesforce.
 - [Netdata](https://github.com/netdata/netdata): Plataforma de observabilidad de infraestructura y aplicaciones.
+- [AibotOps Community](https://github.com/whatmryang/AibotOps-Community): Consola autoalojada Apache-2.0 para supervisar activos Linux, alertas y terminal SSH en equipos autorizados, desplegable con Docker Compose. Edición comunitaria gratuita con límite de activos; IA opcional envía datos al proveedor configurado y puede generar costes.
 - [Cycast](https://github.com/float64co/Cycast): Servidor de radio por Internet escrito en Python con optimizaciones en Cython.
 - [Job Ops](https://github.com/DaKheera47/job-ops): Sistema autoalojado para organizar, seguir y analizar postulaciones laborales.
 - [BookOrbit](https://github.com/bookorbit/bookorbit): Biblioteca autoalojada para libros electrónicos, PDF, audiolibros y cómics con sincronización del progreso de lectura.
