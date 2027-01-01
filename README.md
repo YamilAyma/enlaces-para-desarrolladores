@@ -1608,6 +1608,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Mejores prácticas README](https://github.com/jehna/readme-best-practices): Mejores prácticas para archivos README.
 - [Tauri Tanstack Start React Template](https://github.com/kvnxiao/tauri-tanstack-start-react-template): Una plantilla Tauri 2.0 + TanStack Start React, con TailwindCSS, análisis de código con opiniones propias y GitHub Actions preconfigurado.
 - [React SaaS Template](https://www.react-saas-template.com/): Ahorra meses a tu equipo al crear aplicaciones SaaS B2B y B2C con esta gratuita de la comunidad React Router. plantilla
+- [Tu tienda online se ve mal pero no está caída](https://www.12hpy.com/es/blog/online-store-looks-broken-not-down): Una prueba con una tienda inventada, rota de siete maneras: qué detectan el código de estado, la búsqueda de un texto en el HTML y la comparación de capturas, y qué dos fallos no detecta ninguna de estas tres revisiones.
 
 ### 📚 DOCUMENTACIÓN UTIL
 
