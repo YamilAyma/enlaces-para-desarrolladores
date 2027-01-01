@@ -93,7 +93,8 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Toolfolio](https://toolfolio.com/): Directorio de herramientas de productividad y utilidades para el ecosistema tech.
 - [YesIcon](https://yesicon.app): Buscador masivo de iconos con soporte para múltiples librerías populares.
 - [Vertex42 Templates](https://www.vertex42.com/): Plantillas profesionales para documentos de Word y hojas de cálculo.
-- [1001 Fonts](https://www.1001fonts.com/): Repositorio con miles de fuentes gratuitas listas para descargar y usar.
+- [1001 Fonts](https://www.1001fonts.com/): Repositorio con miles de fuentes gratuitas listas para descargar y usar.-
+-  [FreeFontGen](https://freefontgen.cool): Generador gratuito de fuentes para copiar y pegar texto elegante.
 - [3D Icons](https://www.3dicons.com/): Set de iconos 3D gratuitos y de alta calidad para interfaces modernas.
 - [Branding Website](https://www.brandingwebsite.com/): Galería de inspiración enfocada específicamente en sitios web de branding.
 - [Pixelums Wallpapers](https://www.pixelums.com/): Fondos de pantalla minimalistas y artísticos en alta resolución.
