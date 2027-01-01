@@ -262,6 +262,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Data and APIs](https://dataandapis.com/es): APIs REST de datos públicos sobre feriados, empresas, geografía y otros temas, con una única clave de API. Ofrece un plan gratuito con un cupo mensual de tokens.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Directorio sanitario de Vietnam con API, servidor MCP y calculadoras clínicas.
 - [Pepys API](https://pepys.co/docs/api): API REST y servidor MCP para transcribir grabaciones y recuperar texto con marcas de tiempo. Requiere cuenta y créditos; procesa audio en la nube con proveedores externos. Las grabaciones subidas se eliminan por defecto tras unos 30 días; las transcripciones permanecen hasta que se eliminen.
+- [BulkPublish](https://www.bulkpublish.com): API REST y servidor MCP para programar y publicar contenido en 15 redes sociales y consultar sus métricas. Requiere cuenta y clave; el plan gratuito incluye 3 cuentas y 10 solicitudes de API al día.
 
 ### 🖥️ Técnico:
 
