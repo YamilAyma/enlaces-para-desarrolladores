@@ -1000,6 +1000,7 @@ Recopilado por [Yamil Ayma](https://github.com/YamilAyma)
 - [Findfont](https://www.findfont.co/): Permite explorar y comparar más de 5000 fuentes gratuitas seleccionadas en más de 50 categorías, con la posibilidad de comparar hasta 10 fuentes en la misma vista.
 - [deed.page](https://deed.page): Hosting estático para agentes de IA y desarrolladores. Publica un HTML o una carpeta con una sola petición HTTP PUT o mediante un servidor MCP remoto y obtén una URL HTTPS en vivo. Plan gratuito sin registro: 25 sitios, 25 MB por sitio.
 - [Simafri VPS for Students](https://www.simafri.com/es/vps-gratis-para-estudiantes/): VPS gratis durante 10 meses (1 vCPU, 2 GB de RAM, 20 GB NVMe, acceso root por SSH) para estudiantes de escuelas asociadas a la Fondation Simafri; requiere matrícula confirmada y plazas disponibles.
+- [JustMac.app](https://justmac.app/es/): Alquiler de un Mac físico por días, semanas o meses para instalar Xcode y compilar apps de iOS, desde el navegador o por SSH. Es de pago y requiere cuenta. El código STUDENT10 descuenta un 10 % de un solo pago.
 
 ### 🤗 RELAX:
 
